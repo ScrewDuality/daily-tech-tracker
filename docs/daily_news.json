@@ -1,526 +1,506 @@
 {
-  "timestamp": "2026-11-28T14:47:21.241948+08:00",
-  "date": "2026-11-28",
+  "timestamp": "2026-11-29T14:08:26.463595+08:00",
+  "date": "2026-11-29",
   "articles": [
     {
-      "title": "黃仁勳回鍋輝達談話全紀錄：坦承不忠、檢討高壓管理、撇清白宮干預，五大重點直擊",
-      "url": "https://technews.tw/?p=1656859",
+      "title": "研究：飲酒前服用標準化「葛根萃取物」有助減少暴飲，停藥三個月仍見效",
+      "url": "https://technews.tw/?p=1655684",
       "source": "TechNews",
       "published_at": "",
-      "summary": "NVIDIA 黃仁勳在內部會議中坦承過去的管理風格，並強調公司將持續投入AI創新，同時撇清白宮對其中國市場策略的直接干預。",
+      "summary": "一項臨床試驗顯示，葛根萃取物有助於減少暴飲行為，且效果在停藥後仍能維持三個月。",
       "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "AI晶片",
-        "企業策略",
-        "地緣政治"
-      ],
-      "category": "Other",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "了解NVIDIA高層的內部談話與對外部環境的看法，有助於我們從宏觀角度理解其策略方向及潛在風險，尤其涉及地緣政治對晶片供應的影響。",
-      "action_suggestion": "持續關注NVIDIA的技術發布與市場動態，了解其對AI晶片及相關生態系的影響，但不需立即調整研發策略。"
-    },
-    {
-      "title": "奈米塑膠累積腸道成致癌推手，研究：破壞內壁結構並削弱局部免疫力",
-      "url": "https://technews.tw/?p=1655344",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "研究發現奈米塑膠在腸道內累積可能破壞內壁結構並削弱免疫力，進而增加致癌風險。",
-      "keywords": [
-        "奈米塑膠",
-        "環境健康",
-        "生醫研究",
-        "致癌風險"
+        "葛根",
+        "健康",
+        "醫學研究",
+        "暴飲"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "這是環境與健康議題的科學研究，與我們的硬體與嵌入式系統研發核心業務無直接關聯。",
-      "action_suggestion": "無需採取具體研發行動。"
+      "why_it_matters": "此新聞屬於生物醫學研究範疇，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤此類型的醫學研究，將資源集中於核心研發領域。"
     },
     {
-      "title": "ABB 推出全球首款整合 AI 功能智慧馬達，助力製造業人工智慧規模化應用",
-      "url": "https://technews.tw/?p=1655721",
+      "title": "美國空軍雲端平台 Cloud One 遭駭，應用程式更新與移轉受阻",
+      "url": "https://technews.tw/?p=1657154",
       "source": "TechNews",
       "published_at": "",
-      "summary": "ABB 正式發布全球首款整合AI功能的低壓智慧馬達Intelleqt，可自啟動即提供智慧監測與預測性維護功能，推動製造業AI應用規模化。",
+      "summary": "美國空軍的雲端平台 Cloud One 遭受駭客攻擊，導致軍方在系統升級與應用程式移轉方面遇到阻礙。",
       "keywords": [
-        "ABB",
-        "智慧馬達",
-        "AI整合",
-        "工業AI",
-        "終端應用",
-        "邊緣運算"
+        "雲端安全",
+        "網路攻擊",
+        "供應鏈安全",
+        "軍事科技"
       ],
-      "category": "AI",
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "這是一起針對雲端平台的資安事件，雖然資安對所有研發都重要，但此事件本身與硬體設計或嵌入式系統的技術研發無直接技術關聯。",
+      "action_suggestion": "持續關注雲端服務的資安趨勢，確保我們內部開發工具鏈與協作平台的安全性，但無需針對此事件本身進行特別研發行動。"
+    },
+    {
+      "title": "Monotype 為 Adobe 創意軟體推出「品牌字體工具」",
+      "url": "https://technews.tw/?p=1656948",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Monotype 宣布推出適用於 Adobe Illustrator、Photoshop 等創意軟體的品牌字體工具，提供字體管理與應用解決方案。",
+      "keywords": [
+        "字體設計",
+        "Adobe",
+        "創意軟體",
+        "品牌"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞主要關乎軟體應用和品牌行銷層面，與硬體、嵌入式系統研發無直接技術關聯。",
+      "action_suggestion": "無需追蹤。"
+    },
+    {
+      "title": "科學家打造禿頭救星「電子梳」，小鼠實驗 28 天毛髮再生率近 100%",
+      "url": "https://technews.tw/?p=1655958",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "中國科學家研發出一款「電子梳」，透過小鼠實驗證實其在 28 天內能達到近 100% 的毛髮再生率，有望成為禿頭治療新方案。",
+      "keywords": [
+        "電子梳",
+        "穿戴式裝置",
+        "生物醫學",
+        "硬體創新",
+        "健康科技"
+      ],
+      "category": "Hardware/Edge",
       "rd_relevance": "High",
       "impact": "Medium",
-      "why_it_matters": "說明AI技術如何從雲端走向終端，實際落地於傳統工業硬體，實現智慧監控與預測性維護，這是邊緣AI和嵌入式系統的重要發展方向。",
-      "action_suggestion": "研究ABB智慧馬達的AI功能實現方式、邊緣AI晶片選用、感測器整合及資料處理架構，評估其對我們開發智慧終端設備的啟發與潛在技術借鑒機會。"
+      "why_it_matters": "這代表了穿戴式硬體在健康醫療領域的創新應用，尤其是低功耗微電路、人機介面和生物刺激技術的結合，對我們開發類似醫療/健康穿戴裝置具有參考價值。",
+      "action_suggestion": "追蹤此類生物電刺激硬體的技術細節，研究其能量管理、材料選擇與安全性設計，評估未來在消費性健康或醫療輔助產品中的潛在應用。"
     },
     {
-      "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
-      "url": "https://technews.tw/?p=1657122",
+      "title": "生酮飲食是否助長發炎？小鼠研究：關鍵在吃哪種脂肪",
+      "url": "https://technews.tw/?p=1654930",
       "source": "TechNews",
       "published_at": "",
-      "summary": "隨著生成式AI與雲端運算需求激增，台積電的3奈米先進製程和CoWoS先進封裝產能雙雙吃緊，凸顯AI晶片產能爭奪戰白熱化。",
+      "summary": "小鼠研究發現，生酮飲食是否會助長發炎，關鍵在於攝取脂肪的種類，而非生酮飲食本身。",
       "keywords": [
-        "台積電",
-        "3奈米",
-        "CoWoS",
-        "AI晶片",
-        "供應鏈",
-        "產能吃緊",
-        "先進製程"
+        "生酮飲食",
+        "健康",
+        "醫學研究",
+        "營養"
       ],
-      "category": "Chip",
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞屬於生物醫學研究，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤此類醫學研究。"
+    },
+    {
+      "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
+      "url": "https://technews.tw/?p=1657169",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "OpenAI 向蘋果發起法律訴訟，指控蘋果竊取其商業機密並阻礙硬體製造商與 OpenAI 合作，意圖壟斷 AI 市場。",
+      "keywords": [
+        "OpenAI",
+        "蘋果",
+        "AI 競爭",
+        "商業機密",
+        "市場策略"
+      ],
+      "category": "AI/Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "此法律戰可能重塑 AI 產業的競爭格局，特別是 AI 模型提供商與終端硬體製造商之間的合作模式，這對我們未來整合 AI 服務到自有產品的策略具有間接影響。",
+      "action_suggestion": "密切關注此訴訟的發展，評估其對 AI 供應鏈和市場生態的潛在影響，檢視我們與 AI 夥伴的合作關係與契約條款，以規避潛在風險。"
+    },
+    {
+      "title": "穿戴式超音波貼片能助眠？受試者提早 43 分鐘進入快速動眼期",
+      "url": "https://technews.tw/?p=1652358",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美國研究團隊開發的穿戴式超音波貼片，經受試者實驗顯示能提早 43 分鐘進入快速動眼期，具備改善睡眠的潛力。",
+      "keywords": [
+        "穿戴式裝置",
+        "超音波",
+        "睡眠科技",
+        "生物刺激",
+        "低功耗硬體"
+      ],
+      "category": "Hardware/Edge",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "這展示了非侵入性穿戴式技術在生理調節方面的應用潛力，對於我們設計低功耗、高整合度且具有精確控制能力的健康穿戴裝置，提供了新的思路和技術方向。",
+      "action_suggestion": "深入研究穿戴式超音波技術的原理、實現方式及安全性，探索其在微型化、功耗管理上的挑戰，評估其是否可應用於我們未來的睡眠監測或改善產品線。"
+    },
+    {
+      "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
+      "url": "https://technews.tw/?p=1656760",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "語音 AI 新創 ElevenLabs 以 1 億美元收購日本語音 AI 公司 Kotoba，凸顯了處理複雜語言和「讀空氣」的語音模型具有極高技術門檻和市場價值。",
+      "keywords": [
+        "語音AI",
+        "自然語言處理",
+        "邊緣AI",
+        "日語模型",
+        "技術收購"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "此收購案突顯了特定複雜語言語音 AI 的技術挑戰與其在商業上的高價值，這對於我們在終端裝置上實現多語種、語境感知型的語音互動介面具有重要啟示，直接影響我們對 NPU/DSP 算力、記憶體及演算法優化的需求。",
+      "action_suggestion": "追蹤多語種語音 AI 模型在邊緣運算上的最新進展，評估其對硬體資源的實際需求，並考慮與專業語音 AI 技術供應商進行合作或技術評估，以支援我們產品的全球化部署。"
+    },
+    {
+      "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
+      "url": "https://technews.tw/?p=1653605",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "研究指出，AI 訪談分析工具雖能抓住資料大方向，但在合併概念時容易忽略細微的脈絡差異，導致分析不夠精確。",
+      "keywords": [
+        "AI 分析",
+        "資料處理",
+        "人工智慧限制",
+        "研究方法"
+      ],
+      "category": "AI/Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞主要針對 AI 在資料分析軟體層面的局限性，與硬體和嵌入式系統的技術研發無直接關聯。",
+      "action_suggestion": "無需針對此新聞採取研發行動，但可作為評估 AI 模型能力的參考。"
+    },
+    {
+      "title": "壓力荷爾蒙長期過高恐增心血管風險，專家揭六大 NG 習慣與三招降皮質醇關鍵",
+      "url": "https://technews.tw/?p=1656379",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "專家提醒，長期高壓導致的皮質醇升高會增加心血管疾病風險，並分享了降低皮質醇的習慣與方法。",
+      "keywords": [
+        "壓力",
+        "荷爾蒙",
+        "心血管健康",
+        "健康管理"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞為健康科普資訊，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤。"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "published_at": "2026-11-28T13:54:00+08:00",
+      "summary": "三星正在測試一項名為 Recompose 的 AI 相機功能，允許使用者在拍照後調整照片的拍攝角度，這項功能將整合到其 Photo Editor 應用中。",
+      "keywords": [
+        "三星",
+        "AI 相機",
+        "生成式AI",
+        "邊緣AI",
+        "圖像處理"
+      ],
+      "category": "AI/Edge",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "AI晶片的核心製程與封裝技術供應緊張，直接影響我們未來高端晶片設計的成本、時程與產能取得，是我們必須嚴肅面對的供應鏈風險。",
-      "action_suggestion": "立即評估未來晶片設計對3奈米及CoWoS的需求，與供應商保持密切溝通，探討替代方案或提前鎖定產能，並評估多供應商策略的可行性。"
+      "why_it_matters": "這證明了終端裝置上運行複雜生成式 AI 圖像處理的能力，對我們設計具備先進 AI 影像功能的硬體產品有重大啟示。它直接影響我們對 SoC 中 NPU/ISP 算力、記憶體需求和功耗管理的決策。",
+      "action_suggestion": "深入分析此類 AI 圖像重構功能所需的晶片效能和功耗模型，評估如何在我們的產品中整合類似的邊緣 AI 影像處理能力，並研究相關 AI 演算法的硬體加速優化方案。"
     },
     {
-      "title": "阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運",
-      "url": "https://technews.tw/?p=1651623",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "阿茲海默症研究正朝預防性治療方向轉變，各大藥廠積極投入試驗，期望在症狀出現前介入以改寫大腦退化命運。",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-11-28T10:16:00+08:00",
+      "summary": "此文提及在「RAM 危機」前，旗艦手機價格相對較低，暗示了關鍵零組件（如記憶體）的成本上漲是導致當前旗艦手機價格高昂的原因之一。",
       "keywords": [
-        "阿茲海默症",
-        "生物醫學",
-        "藥廠",
-        "預防性治療"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是生物醫學領域的進展，與我們的硬體與嵌入式系統研發無直接關聯。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "台積電宣布 A14 製程生態系就緒，0.9 版 PDK 登場並攜手兩大 EDA 廠完成驗證",
-      "url": "https://technews.tw/?p=1657128",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "台積電宣布其1.4奈米(A14)製程生態系已就緒，0.9版PDK已推出並完成與兩大EDA廠商的驗證，為未來超前緣晶片設計奠定基礎。",
-      "keywords": [
-        "台積電",
-        "A14製程",
-        "先進製程",
-        "PDK",
-        "EDA",
-        "晶片設計",
-        "生態系"
-      ],
-      "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "台積電新一代製程生態系的就緒，代表未來晶片設計的技術門檻與可能性。我們需要理解新製程的特性，以規劃未來的晶片架構與設計策略。",
-      "action_suggestion": "指派團隊深入研究A14製程的技術細節與PDK特性，評估其對我們未來產品線的潛在應用，並與EDA工具供應商討論相關設計流程的優化與支援。"
-    },
-    {
-      "title": "主動標示 AI、手寫 POP 留給店員！唐吉訶德如何靠「近藤愛」加速行銷，又不失招牌「店的味道」？",
-      "url": "https://technews.tw/?p=1656800",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "唐吉訶德運用AI虛擬員工「近藤愛」加速行銷活動，並結合店員手寫POP，在提升效率的同時保持品牌獨特風格。",
-      "keywords": [
-        "AI行銷",
-        "零售業",
-        "唐吉訶德",
-        "AI應用",
-        "數位轉型"
-      ],
-      "category": "AI",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是零售業利用AI提升營運效率的案例，但主要集中在軟體與服務層面，與我們的硬體研發核心焦點不太一致。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "正面撞擊腦傷風險最高降 83%，「複合金屬泡沫」成汽車輕量化防撞新解方",
-      "url": "https://technews.tw/?p=1655739",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "一項新研究指出，「複合金屬泡沫」（CMF）有望成為汽車輕量化防撞的新方案，能有效降低正面撞擊的腦傷風險。",
-      "keywords": [
-        "複合金屬泡沫",
-        "汽車輕量化",
-        "材料科學",
-        "防撞技術",
-        "硬體設計"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "新材料的應用突破有助於硬體產品的輕量化與安全性提升。儘管非晶片或嵌入式核心，但對高強度、輕量化硬體設計有啟發。",
-      "action_suggestion": "保持對新材料技術發展的關注，評估其在未來我們可能設計的產品外殼或結構中，能否應用於提升產品防護性或輕量化。"
-    },
-    {
-      "title": "渡邊太太搶日債、外資狂掃日股，日本股匯雙強行情要來了？",
-      "url": "https://technews.tw/?p=1656388",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "日本近期出現「渡邊太太」搶購國債及外資大舉掃入日股的罕見現象，市場預期日本股匯可能迎來雙強行情。",
-      "keywords": [
-        "日本經濟",
-        "股市",
-        "債市",
-        "國際金融",
-        "投資"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是金融市場動態分析，與我們的硬體與嵌入式系統研發無直接關聯。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "野村：Rubin 量產進度低於預期，雖短期出貨面臨修正但長期仍看漲",
-      "url": "https://technews.tw/?p=1657115",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "野村證券報告指出，NVIDIA次世代AI晶片Rubin的量產進度低於預期，短期出貨將面臨修正，但長期而言市場需求依然看漲。",
-      "keywords": [
-        "NVIDIA",
-        "Rubin",
-        "AI晶片",
-        "量產進度",
+        "記憶體危機",
+        "零組件成本",
         "供應鏈",
-        "出貨預期",
-        "晶片設計"
+        "晶片價格",
+        "旗艦手機"
       ],
-      "category": "Chip",
+      "category": "Chip/Supply Chain",
       "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "新聞中提及的「RAM 危機」直接指出了關鍵零組件的供應鏈不穩定和成本壓力，這對於我們的硬體 BOM (物料清單) 成本、產品定價策略及生產計劃有直接且顯著的影響。",
+      "action_suggestion": "密切追蹤記憶體 (RAM) 等關鍵晶片零組件的市場價格趨勢與供應鏈狀況，加強與供應商的溝通，評估庫存策略和可能的替代料件，並在產品設計階段考慮彈性化的零組件配置。"
+    },
+    {
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "source": "The Verge",
+      "published_at": "2026-11-28T11:11:00+08:00",
+      "summary": "印度警方據報對 Meta 辦公室外的抗議者使用水砲，這些抗議是針對 Meta 被指控審查反對黨內容。",
+      "keywords": [
+        "Meta",
+        "印度",
+        "抗議",
+        "政治",
+        "審查"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞屬於社會政治事件，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤。"
+    },
+    {
+      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "source": "The Verge",
+      "published_at": "2026-11-28T13:09:00+08:00",
+      "summary": "Alexa 智慧相框提供類似 Echo Show 的功能，但去除了某些可能不受歡迎的元素，專注於數位照片展示和智慧語音助理體驗。",
+      "keywords": [
+        "Alexa",
+        "智慧相框",
+        "智慧家庭",
+        "語音助理",
+        "嵌入式系統"
+      ],
+      "category": "Edge/Hardware",
+      "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "NVIDIA新一代AI晶片的量產延遲，可能影響整個AI產業的發展速度，包括我們在高端AI硬體解決方案的規劃與部署，需要密切關注其進度。",
-      "action_suggestion": "密切追蹤NVIDIA Rubin晶片的量產與出貨時程，評估對我們未來AI產品規劃的影響，並檢視是否有其他AI晶片方案可作為備用或補充選項。"
+      "why_it_matters": "這顯示了市場對輕量化、特定功能導向的智慧家庭終端裝置的需求。這類產品在硬體設計上需兼顧成本、顯示品質、語音處理能力與低功耗，對我們的智慧家庭產品線規劃有參考價值。",
+      "action_suggestion": "分析智慧相框這類產品的硬體架構、使用者介面設計及整合語音 AI 的方式，探索其在我們智慧家庭或智慧顯示產品線中的潛在應用或競爭策略。"
+    },
+    {
+      "title": "Here’s how to make that new Black Friday TV look its best",
+      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
+      "source": "The Verge",
+      "published_at": "2026-11-25T17:23:00+08:00",
+      "summary": "這篇指南教導消費者如何調整新電視的設定，以獲得最佳的觀看體驗，解決出廠預設可能過亮或顏色失真等問題。",
+      "keywords": [
+        "電視",
+        "設定",
+        "消費者指南",
+        "顯示技術"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞是針對消費者的產品使用指南，與硬體研發、晶片設計、供應鏈或 AI 終端應用的技術研究無直接關聯。",
+      "action_suggestion": "無需追蹤。"
     },
     {
       "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
       "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
       "source": "The Verge",
       "published_at": "2026-11-27T18:30:00+08:00",
-      "summary": "遊戲開發商Playtronic Games宣布Yooka-Laylee的免費升級版將在PS5、Switch 2和PC推出，但暫時不支援Xbox平台。",
+      "summary": "遊戲《Yooka-Laylee》的免費升級將在 PlayStation 5、Switch 2 和 PC 平台推出，但會跳過 Xbox 平台。",
       "keywords": [
         "遊戲",
-        "軟體更新",
-        "Xbox",
-        "PlayStation",
-        "Switch"
+        "更新",
+        "平台",
+        "軟體"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "這是遊戲產業的軟體發布消息與平台策略，與我們的硬體與嵌入式系統研發無關。",
-      "action_suggestion": "無需採取具體研發行動。"
+      "why_it_matters": "此新聞屬於遊戲軟體發行與更新資訊，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤。"
     },
     {
       "title": "Allstate has been suffering an outage since Monday",
       "url": "https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday",
       "source": "The Verge",
       "published_at": "2026-11-27T16:52:00+08:00",
-      "summary": "Allstate自週一以來一直遭遇服務中斷，影響其網站、行動應用程式及路邊援助服務。",
+      "summary": "美國保險公司 Allstate 自週一以來一直遭遇系統中斷，影響了其網站、手機應用程式和道路救援服務。",
       "keywords": [
-        "服務中斷",
-        "網路斷線",
-        "IT營運",
+        "系統中斷",
+        "服務穩定性",
+        "網路服務",
         "資訊安全"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "這是服務供應商的IT系統問題，與我們的硬體與嵌入式系統研發無關。",
-      "action_suggestion": "無需採取具體研發行動。"
+      "why_it_matters": "此新聞為一般企業服務中斷事件，與硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤。"
     },
     {
       "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
       "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
       "source": "The Verge",
       "published_at": "2026-11-27T15:48:00+08:00",
-      "summary": "Akai持續開放其MPC音樂製作平台，透過MPC Sample 1.4韌體更新，鼓勵社群開發客製化韌體和效果，豐富使用者體驗。",
+      "summary": "Akai 持續開放其音樂製作平台，推出 MPC Sample 1.4 韌體更新，並擁抱模組化社群，支援客製化韌體和效果。",
       "keywords": [
         "MPC",
         "韌體",
-        "嵌入式系統",
-        "音樂硬體",
-        "開發者社群",
-        "SDK"
+        "SDK",
+        "開放平台",
+        "音樂硬體"
       ],
-      "category": "Embedded",
+      "category": "Hardware/Software",
       "rd_relevance": "Medium",
       "impact": "Low",
-      "why_it_matters": "說明廠商對硬體平台開放韌體開發的趨勢，可供我們在設計未來可客製化或擴展性強的嵌入式硬體時參考，以提升使用者參與度。",
-      "action_suggestion": "研究Akai開放韌體的機制與社群互動模式，思考如何將類似的開放性設計理念應用於我們的產品，特別是提升使用者自定義能力和產品生命週期。"
+      "why_it_matters": "此新聞展示了開放硬體平台韌體和 SDK 對社群創造力的激勵作用。這對考慮產品生態系建設和使用者客製化選項的團隊具有參考價值，但對核心硬體設計和晶片研發影響較小。",
+      "action_suggestion": "研究開放硬體生態系的成功案例，評估在特定產品線中開放部分韌體或提供 SDK 的可行性，以提升產品的長期生命力與社群參與度。"
     },
     {
       "title": "The best Black Friday deals on our favorite smart home gear",
       "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
       "source": "The Verge",
       "published_at": "2026-11-27T22:03:00+08:00",
-      "summary": "黑色星期五期間，多款智慧家庭產品如掃地機器人、視訊門鈴、智慧鎖和恆溫器等都推出優惠折扣。",
+      "summary": "這篇報導盤點了黑色星期五期間智慧家庭裝置的最佳優惠，涵蓋掃地機器人、視訊門鈴、智慧鎖和恆溫器等產品。",
       "keywords": [
-        "黑色星期五",
         "智慧家庭",
         "促銷",
-        "消費性電子"
+        "消費電子",
+        "市場趨勢"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "這是消費性產品的促銷資訊，與我們的硬體研發核心業務無關。",
-      "action_suggestion": "無需採取具體研發行動。"
+      "why_it_matters": "此新聞屬於市場促銷資訊，與硬體研發、晶片設計、供應鏈或 AI 終端應用的技術研究無直接關聯。",
+      "action_suggestion": "無需追蹤。"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "source": "The Verge",
       "published_at": "2026-11-25T16:43:00+08:00",
-      "summary": "Android推出DIY小工具功能，讓使用者能客製化桌面小工具，結合AI功能提供實時資訊，提升個人化體驗。",
+      "summary": "Android 系統結合 Gemini AI 推出 DIY 小工具功能，讓使用者能透過 AI 創造即時、個人化的自定義小工具，提升智慧手機體驗。",
       "keywords": [
         "Android",
-        "AI",
-        "應用程式",
-        "軟體開發",
-        "使用者體驗"
+        "Gemini AI",
+        "AI 應用",
+        "使用者體驗",
+        "邊緣AI"
       ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是行動作業系統層面的AI應用與使用者體驗提升，主要為軟體功能，與我們的硬體與嵌入式系統研發無直接關聯。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "This gaming mouse should be a Logitech-killer, but it has one big flaw",
-      "url": "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions",
-      "source": "The Verge",
-      "published_at": "2026-11-25T23:32:00+08:00",
-      "summary": "Keychron G6 HE電競滑鼠採用磁性霍爾效應開關實現可調點擊深度，有望挑戰Logitech，但仍存在一個明顯缺陷。",
-      "keywords": [
-        "電競滑鼠",
-        "硬體設計",
-        "Hall Effect",
-        "輸入裝置",
-        "磁性開關",
-        "人機介面"
-      ],
-      "category": "Hardware",
+      "category": "AI/Edge",
       "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "磁性霍爾效應開關的應用代表了硬體輸入裝置設計的創新方向，為提升產品效能和用戶體驗提供了新思路。",
-      "action_suggestion": "觀察這種新穎開關技術的市場反響及可靠性，評估其在未來我們可能開發的輸入或人機介面產品中的應用潛力，考慮其優勢與挑戰。"
+      "impact": "Medium",
+      "why_it_matters": "此新聞揭示了 AI 在終端裝置上實現高度個人化與智慧化使用者介面的潛力，透過 AI 自動生成和優化小工具，能顯著提升使用者體驗。這對我們未來產品的人機介面設計和 AI 整合策略有重要啟發。",
+      "action_suggestion": "關注 Google Gemini 和 Android 生態系在邊緣 AI 上的進展，特別是其對硬體資源的優化需求，思考如何在我們的智慧裝置產品中引入類似的 AI 輔助客製化功能，提升使用者互動體驗。"
     },
     {
-      "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published_at": "2026-11-26T12:15:00+08:00",
-      "summary": "MacBook Neo在黑色星期五期間罕見地獲得100美元折扣，適用於不同儲存容量和顏色版本。",
-      "keywords": [
-        "MacBook",
-        "筆記型電腦",
-        "促銷",
-        "Apple",
-        "消費性電子"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是消費性電子產品的促銷活動，與硬體研發無直接關聯。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "Android app developers will soon have to share their address publicly",
-      "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-      "source": "The Verge",
-      "published_at": "2026-11-26T13:19:00+08:00",
-      "summary": "Google宣布從明年起，許多Android應用程式開發者將被要求公開其電話號碼和地址，以符合歐盟的數位服務法規。",
-      "keywords": [
-        "Android",
-        "應用程式開發者",
-        "隱私權",
-        "歐盟法規",
-        "政策變動"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是應用程式開發者政策變動，主要影響軟體開發者群體，與我們的硬體與嵌入式系統研發無關。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "Samsung’s R95H TV shows what RGB LED is capable of",
-      "url": "https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review",
-      "source": "The Verge",
-      "published_at": "2026-11-25T17:05:00+08:00",
-      "summary": "三星R95H電視展示了RGB LED技術的巨大潛力，在色彩、亮度和性能方面有顯著提升，使RGB LED電視在2026年變得更具價格競爭力。",
-      "keywords": [
-        "Samsung",
-        "RGB LED",
-        "電視",
-        "顯示技術",
-        "硬體創新",
-        "顯示器"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "RGB LED顯示技術的進步代表了硬體顯示面板的創新，對未來產品的視覺體驗設計有參考價值，尤其是在色彩表現與亮度提升方面。",
-      "action_suggestion": "關注新型顯示技術的發展趨勢，了解其在色彩、亮度、效能方面的優勢與挑戰，作為未來產品顯示器選型與人機介面設計的參考。"
-    },
-    {
-      "title": "X is finally getting its first parental controls",
-      "url": "https://www.theverge.com/news/1043078/x-parental-controls-features",
-      "source": "The Verge",
-      "published_at": "2026-11-26T05:45:00+08:00",
-      "summary": "X平台（原Twitter）終於推出家長控制功能，允許父母管理青少年的帳戶，包括設定使用時間、審核追蹤者等。",
-      "keywords": [
-        "X平台",
-        "社群媒體",
-        "家長控制",
-        "軟體功能",
-        "使用者管理"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是社群媒體平台的功能更新，主要涉及軟體功能與內容管理，與硬體與嵌入式系統研發無關。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "Repurposing Lava Lamps To Cook Dinner",
-      "url": "https://hackaday.com/?p=1430480",
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "url": "https://hackaday.com/?p=1431024",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "一位創客進行實驗，嘗試利用熔岩燈的熱量來烹飪食物，展示了非傳統設備的創意用途。",
-      "keywords": [
-        "DIY",
-        "熔岩燈",
-        "創意實驗",
-        "熱能應用",
-        "自製"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是個人趣味實驗與創意發想，與我們的硬體研發核心業務或策略方向無關。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
-      "url": "https://hackaday.com/?p=1430789",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "詳細分析了2021年德州電力危機的原因與過程，指出電網營運商雖然避免了全面崩潰，但也耗盡了所有應急措施。",
-      "keywords": [
-        "電網",
-        "能源危機",
-        "電力系統",
-        "基礎設施",
-        "韌性"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是對電力系統危機的分析，雖與基礎設施的穩定性相關，但非我們硬體與嵌入式系統研發的直接焦點。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "ESP32 Remote Access Done Light",
-      "url": "https://hackaday.com/?p=1430479",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "針對ESP32等資源受限的微控制器，開發團隊成功實現了輕量級、安全的遠端存取方案，有效優化了RAM使用效率。",
+      "summary": "有創客將廣受歡迎的 ESP32 DevKit 轉化為復古風格的桌面小工具，展示其在嵌入式專案中的多功能性。",
       "keywords": [
         "ESP32",
+        "開發板",
         "嵌入式系統",
-        "遠端存取",
-        "RAM優化",
-        "微控制器",
-        "物聯網"
+        "DIY",
+        "創客"
       ],
-      "category": "Embedded",
+      "category": "Hardware/Edge",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "ESP32 作為成本效益高、功能強大的微控制器，在快速原型開發和嵌入式應用中扮演重要角色。此案例展示了現有硬體平台的廣泛應用潛力。",
+      "action_suggestion": "持續關注主流開發板如 ESP32、Raspberry Pi 的生態系發展和社群創新應用，汲取靈感，但對核心產品研發策略影響較小。"
+    },
+    {
+      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+      "url": "https://hackaday.com/?p=1430935",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "一份教學展示了如何在配備官方 AI 加速器的 Raspberry Pi 5 上運行本地化的 Copilot 編碼 AI 模型，實現邊緣 AI 推理。",
+      "keywords": [
+        "Raspberry Pi 5",
+        "AI 加速器",
+        "邊緣AI",
+        "本地推理",
+        "晶片設計"
+      ],
+      "category": "AI/Chip/Edge",
       "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "針對ESP32等資源受限嵌入式平台優化遠端存取方案，對我們開發低功耗、高效率的物聯網終端設備具有重要的參考價值，特別是在資源管理方面。",
-      "action_suggestion": "深入研究該輕量級遠端存取方案的技術細節與實作方式，評估其在我們現有或未來ESP32專案中應用的可行性，特別是針對資源受限的物聯網裝置。"
+      "impact": "High",
+      "why_it_matters": "此新聞直接驗證了在低成本嵌入式平台上實現本地 AI 推理的可行性，特別是結合專用 AI 加速器後。這對我們設計具備高效能、低功耗邊緣 AI 運算能力的產品至關重要，影響我們的晶片選型和系統架構決策。",
+      "action_suggestion": "立即組織團隊深入研究 Raspberry Pi 5 及其 AI 加速器的硬體規格、性能表現和開發工具鏈，評估其在我們產品中實現本地 AI 功能的潛力，並探討不同 AI 加速器方案在效能與成本之間的權衡。"
     },
     {
-      "title": "How to Make a Nixie Tube",
-      "url": "https://hackaday.com/?p=1430772",
+      "title": "Exploring the Nuts and Bolts of Pinball Machines",
+      "url": "https://hackaday.com/?p=1431044",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "一位創客在兩週內成功自製Nixie管，展示了復古電子元件的製作過程與挑戰。",
+      "summary": "這篇文章深入探討了彈珠機的機械和電子結構，回顧了這種經典遊戲機的技術細節。",
       "keywords": [
-        "Nixie管",
-        "DIY電子",
-        "復古技術",
-        "自製元件"
+        "彈珠機",
+        "機械結構",
+        "電子控制",
+        "復古遊戲"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "這是關於復古電子元件製作的趣味性DIY專案，與我們的硬體研發策略無關。",
-      "action_suggestion": "無需採取具體研發行動。"
+      "why_it_matters": "此新聞是對傳統機械電子裝置的技術回顧，與當前硬體研發、晶片設計、供應鏈或 AI 終端應用無直接關聯。",
+      "action_suggestion": "無需追蹤。"
     },
     {
-      "title": "PS3 Boomerang Controller Concept Flies Back Into Your Hands",
-      "url": "https://hackaday.com/?p=1430670",
+      "title": "FARTing Packets Over the Mountains with LinHT SDR",
+      "url": "https://hackaday.com/?p=1430887",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "回顧2005年E3展上PS3曾發布的「迴力鏢」造型控制器概念，該設計在當時引起了廣泛討論。",
+      "summary": "有駭客使用手持式 Linux 軟體定義無線電 (LinHT SDR) 在山區進行長距離封包傳輸，甚至用於玩 Quake 遊戲。",
       "keywords": [
-        "PS3",
-        "遊戲控制器",
-        "硬體設計歷史",
-        "概念產品"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是對過去遊戲機硬體設計歷史的回顧，與當前研發方向無關。",
-      "action_suggestion": "無需採取具體研發行動。"
-    },
-    {
-      "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-      "url": "https://hackaday.com/?p=1430631&preview=true&preview_id=1430631",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "Hackaday Podcast探討了機器人手、機械錶的內部運作以及3D掃描技術的最新發展和真相。",
-      "keywords": [
-        "機器人手",
-        "機械錶",
-        "3D掃描",
-        "硬體研發",
-        "技術趨勢",
-        "精密機械"
+        "SDR",
+        "無線電",
+        "通訊技術",
+        "開源硬體",
+        "長距離傳輸"
       ],
       "category": "Hardware",
       "rd_relevance": "Medium",
       "impact": "Low",
-      "why_it_matters": "涵蓋機器人硬體、精密機械和3D掃描等廣泛領域，可作為我們了解一般硬體技術趨勢的參考，但不具直接策略性影響。",
-      "action_suggestion": "鼓勵團隊成員聆聽此類技術Podcast，以擴展技術視野和發想，但無需立即採取具體研發行動。"
+      "why_it_matters": "此新聞展示了軟體定義無線電 (SDR) 在靈活通訊應用中的潛力，對於開發需要特殊無線通訊能力或在惡劣環境下工作的嵌入式裝置，提供了一定的啟發性。",
+      "action_suggestion": "關注 SDR 技術的發展和應用案例，評估其在特定場景（如物聯網遠距離通訊、特殊頻譜應用）中，是否能作為未來產品的通訊模組選項。"
     },
     {
-      "title": "uCompute Junior is an Easy Entry to the Embedded Platform",
-      "url": "https://hackaday.com/?p=1430486",
+      "title": "Solid-State Thruster has High Hopes and No Moving Parts",
+      "url": "https://hackaday.com/?p=1430888",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "uCompute Junior被介紹為一個易於入門的模組化微控制器硬體平台，有助於簡化嵌入式系統的開發流程。",
+      "summary": "離子推進器作為一種固態推進器，透過高電壓移動空氣產生推力，且無任何移動部件，研究人員正努力提升其效率以實現實際應用。",
       "keywords": [
-        "uCompute",
-        "嵌入式平台",
-        "微控制器",
-        "模組化硬體",
-        "硬體開發",
-        "原型設計"
+        "固態推進器",
+        "離子推進器",
+        "硬體創新",
+        "無人機",
+        "高效能"
       ],
-      "category": "Embedded",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "模組化嵌入式硬體平台的發展有助於加速原型開發與產品迭代，降低開發複雜度，對於我們設計和開發新的嵌入式產品具有參考價值。",
-      "action_suggestion": "團隊應研究uCompute Junior的模組化設計理念、硬體架構及開發工具鏈，評估其是否能應用於加速我們內部原型開發、概念驗證或教育訓練，以提升效率。"
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "固態推進器代表了無移動部件、高效率推進技術的創新方向。對於開發微型飛行器、無人機或需要超低噪音推進的特殊嵌入式產品，這是一個值得關注的技術突破。",
+      "action_suggestion": "追蹤離子推進器技術在微型化、能源效率和推力密度上的進展，評估其是否能應用於未來需要極低噪音或特殊推進方式的嵌入式產品設計，但這是一個相對小眾的應用領域。"
+    },
+    {
+      "title": "Happy Hacksgiving!*",
+      "url": "https://hackaday.com/?p=1430856",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "Hackaday 社群發布感恩節祝賀，表達對全球駭客社群的感謝。",
+      "keywords": [
+        "社群",
+        "駭客",
+        "感恩節"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞為社群節日祝賀，與硬體研發、晶片設計、供應鏈或 AI 終端應用的技術研究無直接關聯。",
+      "action_suggestion": "無需追蹤。"
+    },
+    {
+      "title": "Robot Jellyfish Swims On Solar Power",
+      "url": "https://hackaday.com/?p=1430483",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "一位創客成功打造出一個太陽能驅動的仿生機器水母，模擬水母獨特的游泳方式。",
+      "keywords": [
+        "機器人",
+        "仿生學",
+        "太陽能",
+        "嵌入式系統",
+        "硬體設計"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "太陽能供電的仿生機器人案例展示了在有限能源下實現自主運作的可能性，對於我們開發需要長時間野外部署、自給自足的感測器節點或特殊環境下作業的嵌入式裝置有啟發性。",
+      "action_suggestion": "關注仿生機器人設計、太陽能微型化與高效能量轉換技術的發展，探索其在特殊環境監測或物聯網節點上的應用潛力。"
     }
   ]
 }
