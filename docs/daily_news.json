@@ -1,513 +1,534 @@
 {
-  "timestamp": "2026-11-30T14:49:12.123734+08:00",
-  "date": "2026-11-30",
+  "timestamp": "2026-12-01T22:52:37.459864+08:00",
+  "date": "2026-12-01",
   "articles": [
     {
-      "title": "不只核二、核三，公投過關後台灣還有多少核電籌碼？",
-      "url": "https://technews.tw/?p=1657538",
+      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+      "url": "https://technews.tw/?p=1658354",
       "source": "TechNews",
-      "published_at": null,
-      "summary": "台灣廢除非核家園公投通過後，核能發展再次受關注，專家認為政府應加速核二、核三重啟並評估更多核電選項。",
-      "keywords": [
-        "核能",
-        "台灣能源",
-        "核電重啟",
-        "能源政策"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "能源政策的變化可能影響未來電力供應穩定性與成本，對於依賴穩定電力供應的製造業與研發設施而言是長期考量。",
-      "action_suggestion": "保持對台灣整體能源政策的關注，特別是電力供應穩定性與成本趨勢。"
-    },
-    {
-      "title": "AI 資料中心祭高薪搶工班 美營建業缺工加劇",
-      "url": "https://technews.tw/?p=1657528",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "美國AI資料中心大量興建，導致營建業缺工問題加劇，科技大廠願支付高薪加速完工，對產業鏈形成壓力。",
-      "keywords": [
-        "AI資料中心",
-        "營建業",
-        "缺工",
-        "供應鏈壓力",
-        "基礎設施"
-      ],
-      "category": "AI",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "AI資料中心基礎設施的快速建設是支撐AI硬體發展的關鍵，其建設速度與成本波動會間接影響AI技術的普及與我們的研發資源配置。",
-      "action_suggestion": "關注AI資料中心擴建速度與相關產業鏈的發展，了解對未來AI算力供應的潛在影響。"
-    },
-    {
-      "title": "帳號遭誤判停權？Google 將擴大簡訊驗證機制",
-      "url": "https://technews.tw/?p=1657545",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "為解決 Google 帳號被誤判停權問題，Google 將擴大簡訊驗證機制，提升帳號安全性與恢復流程。",
-      "keywords": [
-        "Google",
-        "帳號安全",
-        "簡訊驗證",
-        "身份驗證",
-        "軟體服務"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "確保團隊使用的雲端服務帳號安全至關重要，但這屬於IT營運範疇，非硬體研發核心。",
-      "action_suggestion": "提醒團隊成員注意個人及工作帳號安全，遵守公司資安規範。"
-    },
-    {
-      "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
-      "url": "https://technews.tw/?p=1657521",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "受美國通膨及AI應用佔用關鍵零組件產能影響，MLCC（積層陶瓷電容器）合約價漲勢預計將延續到2027年第一季。",
-      "keywords": [
-        "MLCC",
-        "供應鏈",
-        "零組件價格",
-        "AI應用",
-        "消費性電子"
-      ],
-      "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "MLCC價格持續上漲且供應受AI需求排擠，直接影響我們硬體產品的物料成本和供應穩定性，可能需要調整零組件選型或供應商策略。",
-      "action_suggestion": "立即評估MLCC供應商庫存與未來合約價，與採購部合作提前鎖定關鍵料件，並探索替代或規格調整方案以降低成本與供應風險。"
-    },
-    {
-      "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
-      "url": "https://technews.tw/?p=1657527",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "馬斯克旗下SpaceX與特斯拉據傳可能合併，預計需溢價20%且面臨監管挑戰，可能最快在今年底或明年初達成協議。",
-      "keywords": [
-        "SpaceX",
-        "Tesla",
-        "合併",
-        "馬斯克",
-        "商業策略"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "兩家科技巨頭的合併是重大商業新聞，但對我們硬體與嵌入式系統研發的直接影響不大。",
-      "action_suggestion": "保持一般商業新聞的了解即可。"
-    },
-    {
-      "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
-      "url": "https://technews.tw/?p=1657524",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "三星電子預計明年CES展示首款人型機器人原型，其中手指精細控制是最大的技術挑戰。",
-      "keywords": [
-        "三星",
-        "人型機器人",
-        "CES",
-        "機器人技術",
-        "精細控制"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "人型機器人的發展趨勢與其面臨的精細控制挑戰，反映了未來嵌入式系統在精密機電整合、感測器融合與即時控制方面的需求。",
-      "action_suggestion": "追蹤三星人型機器人技術細節，特別是其在精密致動器、感測與控制演算法上的突破，思考未來在我們產品中導入類似精細控制的可能性。"
-    },
-    {
-      "title": "「AI 破解 RSA」傳聞未獲證實，21 名密碼學家成立審查小組因應",
-      "url": "https://technews.tw/?p=1657343",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "關於AI破解RSA加密的傳聞未獲證實，但已促使21名密碼學家組成審查小組，應對潛在的資安威脅。",
-      "keywords": [
-        "AI",
-        "RSA加密",
-        "密碼學",
-        "資安威脅",
-        "量子計算"
-      ],
-      "category": "AI",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "若AI或量子計算未來能破解現有加密技術，將對我們產品中嵌入式系統的資料安全、韌體保護和通訊協議構成重大威脅，需提前關注後量子密碼學發展。",
-      "action_suggestion": "密切關注密碼學界對AI及量子破解的最新研究與防禦進展，評估後量子密碼學在未來產品中的應用可能性。"
-    },
-    {
-      "title": "Monotype 擴充 Inkwell 字體家族，新增四款手寫風格",
-      "url": "https://technews.tw/?p=1656955",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "全球字體品牌 Monotype 宣布擴充 Inkwell 字體家族，新增四款手寫風格字體。",
-      "keywords": [
-        "字體設計",
-        "Monotype",
-        "介面設計",
-        "使用者體驗"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "雖然字體影響產品使用者介面，但這屬於設計層面，非我們硬體與嵌入式系統研發的核心關注點。",
-      "action_suggestion": "了解即可，無需採取特定行動。"
-    },
-    {
-      "title": "10 月製造業景氣燈號續亮黃紅燈，AI 投資回報疑慮牽動後市",
-      "url": "https://technews.tw/?p=1657476",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "台灣10月製造業景氣燈號持續呈現黃紅燈，分數略增，但市場對AI資本支出回報的疑慮升溫，影響廠商後市信心。",
-      "keywords": [
-        "製造業景氣",
-        "AI投資",
-        "經濟展望",
-        "產業信心",
-        "台灣經濟"
-      ],
-      "category": "Other",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "製造業景氣與AI投資回報疑慮可能影響公司整體策略和預算配置，進而間接影響我們的研發資源。",
-      "action_suggestion": "關注宏觀經濟數據和AI產業投資趨勢，了解對公司未來營運策略的潛在影響，並在研發規劃中考慮經濟不確定性。"
-    },
-    {
-      "title": "搶進 AI 高速訂單直達明年第二季！智賦科技預計 12/1 正式登錄興櫃",
-      "url": "https://technews.tw/?p=1657501",
-      "source": "TechNews",
-      "published_at": null,
-      "summary": "智賦科技因搶進AI高速傳輸訂單，業務已看到明年第二季，預計12月1日正式登錄興櫃，顯示高速連接解決方案需求旺盛。",
-      "keywords": [
-        "AI高速傳輸",
-        "智賦科技",
-        "PCIe Gen5",
-        "興櫃",
-        "連接器"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "AI時代對高速傳輸介面的需求劇增，PCIe Gen5/Gen6等技術是我們開發高性能硬體和嵌入式系統的關鍵考量，智賦科技的成功反映了這一趨勢。",
-      "action_suggestion": "密切追蹤PCIe Gen5/Gen6及其他高速傳輸技術的最新發展與供應鏈情況，評估其在我們未來產品架構中的應用潛力與導入時程。"
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge",
-      "published_at": "2026-11-29T16:43:00+08:00",
-      "summary": "Nvidia CEO Jensen Huang將在本週向美國國會作證，Nvidia總法律顧問也將出席閉門會議，討論AI相關議題。",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "Nvidia執行長黃仁勳撤換財務長的傳聞，經外媒查證後真實性存疑，應為不實消息。",
       "keywords": [
         "Nvidia",
-        "Jensen Huang",
-        "國會作證",
-        "AI監管",
-        "科技政策"
-      ],
-      "category": "AI",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "Nvidia作為AI硬體領導者，其CEO向國會作證可能涉及AI政策、技術發展方向及國際合作等敏感議題，影響AI晶片供應與市場規範。",
-      "action_suggestion": "關注證詞內容及後續可能出台的AI相關政策，特別是任何可能影響AI晶片供應鏈或技術標準的規定。"
-    },
-    {
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "source": "The Verge",
-      "published_at": "2026-11-29T15:02:00+08:00",
-      "summary": "遊戲《RuneScape》開發商Jagex系統遭未經授權訪問，導致數百萬玩家的電子郵件及潛在加密密碼洩露，已建議玩家立即修改密碼。",
-      "keywords": [
-        "資料洩露",
-        "網路安全",
-        "遊戲安全",
-        "密碼安全"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "網路安全事件提醒我們資安的重要性，但此案例與我們研發方向無直接關聯。",
-      "action_suggestion": "再次提醒團隊注意個人及工作帳號安全。"
-    },
-    {
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "published_at": "2026-11-29T16:54:00+08:00",
-      "summary": "Qobuz 音樂串流服務在 Cyber Monday 期間提供折扣優惠，包括串流禮品卡及專輯下載。",
-      "keywords": [
-        "音樂串流",
-        "Qobuz",
-        "Cyber Monday",
-        "優惠活動"
+        "黃仁勳",
+        "財務長",
+        "人事異動",
+        "傳聞"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "消費性電子產品優惠活動，與硬體與嵌入式系統研發無直接關聯。",
-      "action_suggestion": "無需採取行動。"
+      "why_it_matters": "該新聞為Nvidia內部高層的人事傳聞且已被查證為真實性存疑，對我方硬體研發、晶片設計、供應鏈或AI終端應用等核心業務無直接影響。",
+      "action_suggestion": "持續關注Nvidia官方消息，但此類未經證實的內部傳聞無須投入研發資源分析。"
     },
     {
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+      "url": "https://technews.tw/?p=1658346",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "Nvidia正將AI資料中心推向模組化，由鴻海在美國率先投產DSX POD，以提高AI算力基礎設施的部署效率。",
+      "keywords": [
+        "Nvidia",
+        "AI工廠",
+        "模組化",
+        "鴻海",
+        "DSX POD",
+        "資料中心",
+        "供應鏈"
+      ],
+      "category": "AI",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "Nvidia與鴻海合作推動AI基礎設施的模組化與量產，這代表AI硬體標準化趨勢，直接影響我們在AI伺服器或邊緣AI硬體架構設計時對模組化、標準化介面及供應鏈合作夥伴的考量。",
+      "action_suggestion": "密切追蹤Nvidia DSX POD的設計規範與互操作性，評估其模組化架構對我們未來AI硬體產品設計的啟發，並評估與鴻海等大廠在AI硬體製造上的合作機會。"
+    },
+    {
+      "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+      "url": "https://technews.tw/?p=1658339",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "HTC持續擴展實體AI產品線，繼智慧眼鏡後將推出全新產品VIVEE，預計12月3日在台灣上市。",
+      "keywords": [
+        "HTC",
+        "VIVEE",
+        "實體AI產品",
+        "AI硬體",
+        "終端應用",
+        "邊緣AI"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "HTC作為消費電子廠商不斷推出AI實體產品，反映市場對AI終端應用的需求與多樣性，我們需關注此類產品的市場定位與技術實現，從中汲取邊緣AI產品設計的經驗。",
+      "action_suggestion": "研究VIVEE的產品規格、所採用的AI晶片或算力架構，以及其主要應用場景，分析其在邊緣AI領域的差異化策略，作為我們產品開發的參考。"
+    },
+    {
+      "title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+      "url": "https://technews.tw/?p=1658334",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "AWS將在re:Invent 2026推出AI原生辦公工具，直接與微軟和Google在雲端辦公軟體領域競爭。",
+      "keywords": [
+        "AWS",
+        "AI原生",
+        "辦公工具",
+        "雲端AI",
+        "軟體服務",
+        "競爭"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞主要聚焦於雲端軟體服務的競爭，對我們的硬體研發、晶片設計無直接影響，但了解雲端AI的趨勢有助於判斷未來邊緣AI產品與雲端整合的可能性。",
+      "action_suggestion": "持續關注主要雲端服務商在AI領域的發展，特別是其對邊緣運算和混合雲架構的支援，以評估未來潛在的合作或整合機會。"
+    },
+    {
+      "title": "智慧汽車資安要求升級，康舒取得國際車用資安驗證",
+      "url": "https://technews.tw/?p=1658304",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "康舒科技通過德國TÜV NORD的ISO/SAE 21434車用網路安全驗證，凸顯智慧汽車資安標準日趨嚴格。",
+      "keywords": [
+        "智慧汽車",
+        "資安",
+        "ISO/SAE 21434",
+        "車用電子",
+        "康舒",
+        "嵌入式系統"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "智慧汽車對嵌入式系統的資安要求持續提升，ISO/SAE 21434已成為關鍵標準。這對我們在設計車用或其他安全關鍵領域的硬體、韌體及軟體時，必須嚴格遵循相關資安規範，並將安全架構與測試驗證納入設計初期。",
+      "action_suggestion": "深入研究ISO/SAE 21434標準的具體要求，評估其對我們現有或未來產品的影響，並將其作為嵌入式系統安全設計與開發流程的強制性準則。"
+    },
+    {
+      "title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
+      "url": "https://technews.tw/?p=1658301",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "白宮的全息投影聖誕樹在活動中發生故障熄滅，凸顯技術應用仍存在穩定性挑戰。",
+      "keywords": [
+        "全息投影",
+        "技術故障",
+        "顯示技術",
+        "穩定性"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "這是一則關於單一裝置故障的趣聞，對我方硬體研發沒有直接技術指導或策略影響，但作為所有硬體產品，穩定性及可靠度永遠是重要課題。",
+      "action_suggestion": "無直接行動建議，但可作為內部提醒，任何創新技術的商業化應用都需嚴格的穩定性測試。"
+    },
+    {
+      "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+      "url": "https://technews.tw/?p=1658300",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "牛津大學出版社將「slopaganda」（AI垃圾宣傳）選為年度代表詞彙，指出生成式AI被濫用於製造低品質內容的現象。",
+      "keywords": [
+        "AI",
+        "生成式AI",
+        "內容品質",
+        "資訊污染",
+        "Slopaganda",
+        "倫理"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "該詞反映AI內容生成的品質挑戰與潛在負面社會影響，雖然不直接影響硬體研發，但提醒我們在設計AI終端應用時，需考量內容過濾機制，避免成為「slopaganda」的製造者或傳播者。",
+      "action_suggestion": "在設計AI相關應用時，應考慮如何加入內容品質評估或過濾機制，並關注AI倫理與負責任AI發展的趨勢。"
+    },
+    {
+      "title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
+      "url": "https://technews.tw/?p=1658258",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "NANO Nuclear公司宣布其微型核反應爐KAIROS預計於2027年下半年動工，加速小型核反應爐的商業化進程。",
+      "keywords": [
+        "微型核反應爐",
+        "SMR",
+        "能源",
+        "核能",
+        "NANO Nuclear"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "微型核反應爐的發展是重要的能源技術變革，長期可能影響大型資料中心或工業級嵌入式系統的供電成本與穩定性，但目前對我方硬體研發無直接影響。",
+      "action_suggestion": "持續關注新能源技術的發展趨勢，但目前無須立即採取研發行動。"
+    },
+    {
+      "title": "以基因定序破解未知感染導入全台 50 家醫院！亞洲準譯 12 月登錄興櫃",
+      "url": "https://technews.tw/?p=1658282",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "亞洲準譯透過基因定序技術成功破解未知感染源，已在全台50家醫院導入應用，並計劃於12月登錄興櫃。",
+      "keywords": [
+        "基因定序",
+        "醫療科技",
+        "感染症",
+        "生物科技",
+        "AI醫療"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞聚焦於醫療生物科技的突破，雖展現AI與高精密感測技術在特定領域的應用潛力，但與我方硬體與嵌入式系統的核心研發領域距離較遠。",
+      "action_suggestion": "無直接行動建議，但可作為跨領域應用AI技術的案例參考。"
+    },
+    {
+      "title": "台灣大擴大 5G SA 優惠，免費使用門檻降至 1,399 元",
+      "url": "https://technews.tw/?p=1658288",
+      "source": "TechNews",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "summary": "台灣大哥大降低5G SA服務的免費使用門檻，加速推廣5G獨立組網服務，以鼓勵用戶使用。",
+      "keywords": [
+        "5G SA",
+        "台灣大",
+        "電信服務",
+        "網路架構",
+        "低延遲",
+        "邊緣運算"
+      ],
+      "category": "Other",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "5G SA的普及是實現超低延遲和高可靠性邊緣AI與物聯網應用的基礎。門檻降低有助於加速其商用部署，為我們開發需要高速、穩定無線連接的嵌入式系統提供更好的基礎設施環境。",
+      "action_suggestion": "持續關注5G SA網路的覆蓋率、服務品質及相關模組技術，評估其對我們未來邊緣AI裝置及物聯網產品的設計和應用場景的潛在影響。"
+    },
+    {
+      "title": "This car really sucks",
+      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+      "source": "The Verge",
+      "published_at": "2026-12-01T06:28:00+08:00",
+      "summary": "Tesla重新設計的Roadster跑車透過多模風扇和地面密封系統產生吸力，以大幅增加下壓力。",
+      "keywords": [
+        "Tesla",
+        "Roadster",
+        "電動車",
+        "空氣動力學",
+        "下壓力",
+        "汽車技術"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "Tesla在汽車空氣動力學上的創新，透過主動風扇系統產生下壓力，展示了精密機械與電子控制整合的潛力。這類創新設計思維，或其背後的感測與控制技術，可能啟發我們在散熱、流體控制或特定環境穩定性方面的硬體設計。",
+      "action_suggestion": "研究這項主動空氣動力學技術的原理和工程實現，評估是否有潛在的跨領域應用啟發，例如在高密度運算硬體散熱或特定環境下的穩定平台控制。"
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "source": "The Verge",
+      "published_at": "2026-12-01T06:48:00+08:00",
+      "summary": "Valve因大量AI生成內容品質低落且數量龐大，取消了原訂的Steam Next Fest活動，並將改進其內容審核流程。",
+      "keywords": [
+        "Valve",
+        "Steam",
+        "AI內容",
+        "遊戲產業",
+        "內容審核",
+        "Slopaganda"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞再次印證AI生成內容的品質挑戰，與新聞7有相似的提醒意義。雖然不直接影響硬體研發，但促使我們在開發具備AI生成或整合內容功能的終端產品時，需更加警惕內容品質問題。",
+      "action_suggestion": "在設計涉及AI生成或整合內容的產品時，應審慎考慮內容的篩選、驗證機制，並關注主要內容平台對AI內容的規範與趨勢。"
+    },
+    {
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "source": "The Verge",
+      "published_at": "2026-11-30T14:14:00+08:00",
+      "summary": "Ikea推出新款藍牙喇叭Kulturell，以其獨特的彎曲雕塑感外觀設計，擴展其消費性電子產品系列。",
+      "keywords": [
+        "Ikea",
+        "藍牙喇叭",
+        "消費電子",
+        "設計美學",
+        "物聯網"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞主要關於消費性電子產品的設計美學，對我們的硬體研發、晶片設計無直接技術影響，但可作為產品外觀設計和使用者體驗的參考。",
+      "action_suggestion": "無直接行動建議，但可提醒我們在產品開發中考慮工業設計與用戶體驗的重要性。"
+    },
+    {
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
       "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "source": "The Verge",
-      "published_at": "2026-11-29T16:43:00+08:00",
-      "summary": "Cyber Monday 期間，部分電競筆電提供優惠，但因RAM危機和新GPU發布延遲，市場現況對消費者不利。",
+      "published_at": "2026-11-30T23:20:00+08:00",
+      "summary": "儘管Nvidia自2025年後未推出新GPU，Cyber Monday仍有搭載最新CPU和較好價格GPU的遊戲筆電，但記憶體成本有所上漲。",
       "keywords": [
-        "電競筆電",
+        "Nvidia",
         "GPU",
-        "RAM",
+        "遊戲筆電",
         "供應鏈",
-        "消費性電子"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "報導中提到的「RAMageddon」（記憶體危機）與GPU市場狀況，反映了關鍵硬體零組件供應的不穩定性與成本壓力，這對我們高性能嵌入式系統的開發成本與時程有潛在影響。",
-      "action_suggestion": "關注記憶體與GPU市場的供應與價格趨勢，評估其對我們高性能產品BOM成本和供應鏈的潛在影響，並與採購部門協調。"
-    },
-    {
-      "title": "How GoPro built a better action camera at the exact right time",
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "source": "The Verge",
-      "published_at": "2026-11-29T12:14:00+08:00",
-      "summary": "GoPro 在網際網路和社群媒體興起之際，成功打造出更好的運動攝影機，成為典型的矽谷創業成功故事。",
-      "keywords": [
-        "GoPro",
-        "運動攝影機",
-        "創業故事",
-        "產品創新",
-        "市場時機"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "這是關於產品創新和市場時機的商業案例，對於我們的研發方向無直接關聯，但可作為產品策略的參考。",
-      "action_suggestion": "無需採取行動，可作為產業知識了解。"
-    },
-    {
-      "title": "Iran reportedly used Starlink in war with US",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "source": "The Verge",
-      "published_at": "2026-11-29T12:46:00+08:00",
-      "summary": "據報導，伊朗在與美國的戰爭初期使用Starlink衛星來支援對美軍基地的攻擊，導致Elon Musk憤怒並實施更嚴格的身分驗證措施。",
-      "keywords": [
-        "Starlink",
-        "衛星通訊",
-        "地緣政治",
-        "軍事應用",
-        "身份驗證"
-      ],
-      "category": "Other",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "Starlink在軍事衝突中的應用，凸顯了衛星通訊技術的戰略重要性及資訊安全、使用者身份驗證的極端挑戰，對我們嵌入式系統在敏感應用中的安全性設計有參考價值。",
-      "action_suggestion": "關注衛星通訊技術發展及其地緣政治影響，思考在我們產品中導入通訊模組時，如何強化身份驗證與資安防護機制。"
-    },
-    {
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "source": "The Verge",
-      "published_at": "2026-11-29T09:50:00+08:00",
-      "summary": "Cyber Monday 期間，多款智慧家庭產品持續提供優惠，是採購掃地機器人等智慧裝置的好時機。",
-      "keywords": [
-        "智慧家庭",
-        "Cyber Monday",
-        "掃地機器人",
-        "消費性電子",
-        "優惠活動"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "消費性電子產品優惠活動，與硬體與嵌入式系統研發無直接關聯。",
-      "action_suggestion": "無需採取行動。"
-    },
-    {
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "source": "The Verge",
-      "published_at": "2026-11-25T14:08:00+08:00",
-      "summary": "AO3 服務中斷導致同人小說社群混亂，突顯了網路服務穩定性的重要性。",
-      "keywords": [
-        "網站中斷",
-        "網路服務",
-        "穩定性",
-        "資安事件"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "網路服務中斷的案例，提醒基礎設施穩定性對於任何產品的重要性，但非直接研發重點。",
-      "action_suggestion": "無需採取行動。"
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "published_at": "2026-11-28T13:54:00+08:00",
-      "summary": "三星正在測試一項名為 Recompose 的新功能，允許用戶在拍照後調整照片角度，該功能基於其Photo Editor應用程式開發。",
-      "keywords": [
-        "三星",
-        "AI相機",
-        "照片編輯",
-        "Recompose",
-        "圖像處理"
-      ],
-      "category": "AI",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "AI在圖像處理中的應用持續深化，這類「事後調整」功能通常需要強大的邊緣運算能力，值得我們關注其硬體加速和演算法集成方案。",
-      "action_suggestion": "追蹤三星AI相機功能及相關邊緣AI晶片的發展，評估其在未來產品中引入先進圖像處理或AI增強功能的可能性。"
-    },
-    {
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published_at": "2026-11-28T10:16:00+08:00",
-      "summary": "旗艦手機價格因RAM危機而大幅上漲，但Pixel 11 Pro在促銷中仍能以較實惠的價格購買。",
-      "keywords": [
-        "Pixel",
-        "旗艦手機",
-        "RAM危機",
-        "價格上漲",
-        "消費性電子"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "再次強調了「RAM危機」對消費性電子產品成本的影響，對我們規劃高性能嵌入式產品的物料成本和供應鏈風險有重要提醒。",
-      "action_suggestion": "持續監控記憶體市場狀況，與採購和供應商緊密合作，制定應對零組件價格上漲和供應緊張的策略。"
-    },
-    {
-      "title": "Pneumatically-Morphing Display Makes Waves",
-      "url": "https://hackaday.com/?p=1430839",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "[Soiboi soft] 開發了一系列氣動變形顯示器，利用真空腔使矽膠段凹陷，展現新穎的顯示技術。",
-      "keywords": [
-        "氣動顯示",
-        "變形介面",
-        "新穎顯示",
-        "軟體機器人",
-        "HMI"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "這種氣動變形顯示器代表了人機介面和物理交互的新方向，可激發我們在特殊環境或創新產品中設計使用者介面的靈感。",
-      "action_suggestion": "追蹤此類新型顯示技術的發展，評估其在特定嵌入式產品或創新概念驗證中的潛在應用。"
-    },
-    {
-      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
-      "url": "https://hackaday.com/?p=1430481",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "一位開發者利用ESP32升級了他太太不喜歡的鬧鐘，打造出功能更符合需求的定制化智慧鬧鐘。",
-      "keywords": [
-        "ESP32",
-        "嵌入式系統",
-        "開源硬體",
-        "物聯網",
-        "DIY"
-      ],
-      "category": "Embedded",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "這是基於ESP32的開源專案，展示了微控制器在物聯網和智慧裝置中的實用應用，對團隊成員的快速原型開發和專案實作有參考價值。",
-      "action_suggestion": "鼓勵團隊成員關注開源硬體專案，利用常見微控制器進行概念驗證或技能提升。"
-    },
-    {
-      "title": "Hackaday Links: November 29, 2026",
-      "url": "https://hackaday.com/?p=1431101&preview=true&preview_id=1431101",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "這是一篇 Hackaday 的連結合集，其中提到 NASA 於 2022 年實施 DART 任務，成功撞擊 Dimorphos 行星，以測試行星防禦能力。",
-      "keywords": [
-        "NASA",
-        "DART任務",
-        "行星防禦",
-        "太空科技",
-        "科學探索"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "雖然是工程相關，但行星防禦任務與我們的硬體與嵌入式系統研發領域無直接關聯。",
-      "action_suggestion": "無需採取行動。"
-    },
-    {
-      "title": "How to Safely Add a Charge Port to Your Human",
-      "url": "https://hackaday.com/?p=1431201",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "隨著植入人體的電子設備增加，人們從核電池轉向可充電設備，這篇文章探討如何安全地為人體植入物增加充電端口。",
-      "keywords": [
-        "醫療植入物",
-        "無線充電",
-        "生物相容性",
-        "生醫電子",
-        "電源管理"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "探討人體植入式設備的充電技術，這涉及生物相容性、低功耗設計和無線充電等尖端硬體與嵌入式系統技術，對我們未來產品的電源管理和特殊應用場景設計有啟發。",
-      "action_suggestion": "關注生物醫學電子與無線充電技術的最新進展，評估其在極低功耗或人機介面產品中的應用潛力。"
-    },
-    {
-      "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
-      "url": "https://hackaday.com/?p=1431003",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "Z2RAM 是一種分層的雙晶體管 DRAM 設計，旨在解決傳統1T-1C DRAM 配置中電容器不斷縮小的挑戰。",
-      "keywords": [
-        "DRAM",
-        "記憶體技術",
-        "晶片設計",
+        "記憶體價格",
         "半導體",
-        "Z2RAM"
+        "成本控制"
       ],
       "category": "Chip",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "記憶體技術的創新，如Z2RAM，直接關係到未來晶片設計中DRAM的密度、功耗和效能，對我們高性能嵌入式系統的記憶體選型和整體架構有重大影響。",
-      "action_suggestion": "深入研究Z2RAM或其他新型記憶體技術的設計原理與潛力，評估其對未來晶片設計和我們產品性能提升的影響。"
+      "why_it_matters": "Nvidia缺乏新一代GPU產品以及記憶體價格上漲，直接影響我們在設計高算力AI硬體時的晶片選擇、供應鏈穩定性及整體產品成本。這要求我們更精準地預估物料成本和供應週期。",
+      "action_suggestion": "密切關注記憶體市場的價格與供應預期，與供應商建立良好關係，提前進行關鍵零組件（如DRAM）的採購規劃，並在產品設計時考慮替代方案或成本優化策略。"
     },
     {
-      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
-      "url": "https://hackaday.com/?p=1431071",
-      "source": "Hackaday",
-      "published_at": null,
-      "summary": "3DCarParts.org 提供汽車零件的STL文件，供使用者3D列印自行維修車輛。",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge",
+      "published_at": "2026-11-30T15:32:00+08:00",
+      "summary": "College Board聲稱其SAT考生數據遭到洩露，攻擊者可能利用了「複雜的AI工具」來進行入侵。",
       "keywords": [
-        "3D列印",
-        "汽車維修",
-        "開源設計",
-        "製造技術",
-        "STL文件"
+        "數據洩露",
+        "資安攻擊",
+        "AI工具",
+        "網路安全",
+        "SAT",
+        "AI倫理"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "此事件證明AI技術不僅可用於創造價值，也可能被惡意利用進行資安攻擊。這提醒我們在開發任何具有AI功能的嵌入式系統時，必須將AI驅動的資安威脅納入考量，並強化對抗這類攻擊的防禦措施。",
+      "action_suggestion": "審查並強化我們嵌入式系統和AI應用中的資安防護設計，特別是針對AI輔助的潛在攻擊向量，投入資源研究AI資安防禦技術。"
+    },
+    {
+      "title": "Get into vinyl for less with these Cyber Monday deals",
+      "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+      "source": "The Verge",
+      "published_at": "2026-11-30T16:59:00+08:00",
+      "summary": "Cyber Monday提供黑膠唱片機的優惠，讓更多人有機會以較低成本體驗黑膠音樂的樂趣。",
+      "keywords": [
+        "黑膠唱片",
+        "音響",
+        "消費電子",
+        "優惠"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "雖然3D列印是重要的製造技術，但此應用主要針對個人汽車維修，非我們硬體與嵌入式系統研發的主要關注點。",
-      "action_suggestion": "無需採取行動。"
+      "why_it_matters": "此新聞為消費性產品促銷資訊，與我方硬體研發、晶片設計、供應鏈變化或AI終端應用無直接關聯。",
+      "action_suggestion": "無。"
     },
     {
-      "title": "3D Printed Pocket Watch For People With Big Pockets",
-      "url": "https://hackaday.com/?p=1431028",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "published_at": "2026-11-30T14:14:00+08:00",
+      "summary": "OpenAI反訴Apple竊取其商業機密，指控Apple透過前員工獲取機密資訊並阻礙市場競爭。",
+      "keywords": [
+        "OpenAI",
+        "Apple",
+        "商業機密",
+        "法律訴訟",
+        "AI競爭",
+        "智慧財產權"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞揭示AI領域的激烈競爭與商業機密保護的重要性。雖然不直接影響硬體研發，但提醒我們在與合作夥伴或外部團隊協作時，需嚴格把關智慧財產權與商業機密。",
+      "action_suggestion": "審查並加強內部知識產權保護政策，確保與外部合作方的契約條款能有效保護我方商業機密與研發成果。"
+    },
+    {
+      "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+      "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+      "source": "The Verge",
+      "published_at": "2026-11-30T11:42:00+08:00",
+      "summary": "iFixit拆解改版Nintendo Switch 2，發現其電池更容易更換，大幅提升了產品的可維修性。",
+      "keywords": [
+        "Nintendo Switch 2",
+        "iFixit",
+        "可維修性",
+        "電池更換",
+        "硬體設計",
+        "產品生命週期"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "產品的可維修性，特別是電池等易耗品的更換難易度，直接影響用戶體驗、產品生命週期和永續性。Switch 2的改進為我們在設計新硬體產品時，將「易於維修」作為核心設計目標提供了重要的參考與啟發。",
+      "action_suggestion": "將「可維修性設計 (Design for Repairability)」納入我們的硬體設計規範中，特別是在電源模組、感測器或其他可能需要定期維護/更換的組件上，以延長產品壽命並提升客戶滿意度。"
+    },
+    {
+      "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
+      "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
+      "source": "The Verge",
+      "published_at": "2026-11-30T11:10:00+08:00",
+      "summary": "Apple Music Replay 2026推出全新的「All Time」儀表板，讓用戶回顧完整的聽歌歷史記錄。",
+      "keywords": [
+        "Apple Music",
+        "個人化服務",
+        "數據分析",
+        "使用者體驗"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞為軟體服務功能更新，與我方硬體研發、晶片設計、供應鏈變化或AI終端應用無直接關聯。",
+      "action_suggestion": "無。"
+    },
+    {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge",
+      "published_at": "2026-11-30T10:15:00+08:00",
+      "summary": "Apple透過與多家新聞出版商簽訂授權協議，旨在提升Siri AI回應的準確性和即時性，提供更可靠的資訊。",
+      "keywords": [
+        "Apple",
+        "Siri",
+        "AI回應",
+        "新聞授權",
+        "內容來源",
+        "AI品質"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "Apple為提升Siri的資訊品質而積極尋求內容授權，這說明AI應用若要提供「準確且即時」的資訊，必須有可靠且合法的數據來源。這對我們未來開發具備資訊提供功能的邊緣AI產品時，是重要的考量點。",
+      "action_suggestion": "在設計需要資料庫或外部資訊輸入的AI終端應用時，應提前規劃內容來源的合法性、準確性和更新機制，確保AI輸出的品質與可靠性。"
+    },
+    {
+      "title": "Air Quality Monitor Runs For Months On Batteries",
+      "url": "https://hackaday.com/?p=1431533",
       "source": "Hackaday",
       "published_at": null,
-      "summary": "[Nerd3D] 設計了一款尺寸巨大的3D列印懷錶，展示3D列印在個人化製造中的應用。",
+      "summary": "一款空氣品質監測器能以電池供電持續運行數月，展現卓越的低功耗設計。",
       "keywords": [
-        "3D列印",
-        "懷錶",
-        "個人化製造",
-        "機械設計"
+        "空氣品質監測",
+        "電池續航",
+        "低功耗",
+        "嵌入式系統",
+        "物聯網",
+        "邊緣設備"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "長續航電池供電是邊緣物聯網（IoT）和各類無線感測器設備的關鍵設計目標。此案例展示了在實際應用中達成數月續航的可能性，為我們的低功耗硬體設計提供了具體參考和技術方向。",
+      "action_suggestion": "深入分析該空氣品質監測器所採用的低功耗設計方案，包括晶片選型、電源管理、韌體優化等，將其最佳實踐應用於我們自己的嵌入式產品設計中，以提升電池續航能力。"
+    },
+    {
+      "title": "Repairing a Much-Abused Sony Zoom Lens",
+      "url": "https://hackaday.com/?p=1431368",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一篇關於如何維修一個受損的Sony變焦鏡頭的技術文章。",
+      "keywords": [
+        "維修",
+        "鏡頭",
+        "電子產品",
+        "DIY",
+        "攝影器材"
       ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "另一個3D列印的創意應用案例，對我們研發的直接影響不大。",
-      "action_suggestion": "無需採取行動。"
+      "why_it_matters": "此新聞主要為維修技術分享，與我方硬體研發的核心關注點（新技術、晶片、供應鏈、AI應用）無直接關聯，但提醒設計時的耐用性與可維修性。",
+      "action_suggestion": "無直接行動建議。"
+    },
+    {
+      "title": "Reading Jeep ECUs With AI And Arduino",
+      "url": "https://hackaday.com/?p=1431531",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一個將AI與Arduino結合，用於讀取Jeep汽車ECU數據的開源專案。",
+      "keywords": [
+        "Jeep",
+        "ECU",
+        "AI",
+        "Arduino",
+        "汽車診斷",
+        "嵌入式系統",
+        "邊緣AI"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "此專案展示了低成本嵌入式平台（如Arduino）與邊緣AI技術結合在汽車診斷和數據分析上的潛力。這對於我們設計開放、可客製化介面的嵌入式系統，並結合AI進行實時數據採集與分析，具有重要的啟發意義。",
+      "action_suggestion": "評估將低成本、開源硬體平台與邊緣AI技術結合，用於特定行業（如汽車、工業設備）的監測、診斷與預測性維護應用的可行性，探索相關產品線。"
+    },
+    {
+      "title": "Track the Cargo Ships Riding the Wind",
+      "url": "https://hackaday.com/?p=1431430",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一個關於追蹤利用風力作為輔助動力的貨船的應用或專案。",
+      "keywords": [
+        "貨船",
+        "風力航行",
+        "追蹤系統",
+        "物聯網",
+        "航海"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞涉及物聯網追蹤應用，但核心重點是風力船隻，與我方主要研發方向（硬體、晶片、AI終端）無直接關聯。",
+      "action_suggestion": "無直接行動建議。"
+    },
+    {
+      "title": "3D Plotting on Legacy Handhelds",
+      "url": "https://hackaday.com/?p=1431265",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一個在老舊手持設備上實現3D繪圖功能的軟體開發專案。",
+      "keywords": [
+        "舊設備",
+        "3D繪圖",
+        "軟體開發",
+        "復古",
+        "優化"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞聚焦於舊硬體上的軟體優化與復古應用，對我方當前新硬體開發、晶片設計或AI終端應用無直接技術指導意義。",
+      "action_suggestion": "無直接行動建議。"
+    },
+    {
+      "title": "Prius Air Conditioner Compressor Drives Cable Winch",
+      "url": "https://hackaday.com/?p=1431235",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一個利用Toyota Prius的空調壓縮機改裝驅動電纜絞盤的DIY專案。",
+      "keywords": [
+        "DIY",
+        "改裝",
+        "汽車零件",
+        "應用",
+        "機械"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞為DIY改裝專案，雖然展示了工程創意，但與我方硬體研發、晶片設計、供應鏈或AI終端應用的核心業務無直接關聯。",
+      "action_suggestion": "無直接行動建議。"
+    },
+    {
+      "title": "Ship Tracking On The Commodore 128",
+      "url": "https://hackaday.com/?p=1431219",
+      "source": "Hackaday",
+      "published_at": null,
+      "summary": "一個在Commodore 128老舊電腦上實現船舶自動識別系統（AIS）追蹤功能的專案。",
+      "keywords": [
+        "AIS",
+        "船舶追蹤",
+        "Commodore 128",
+        "舊設備",
+        "復古運算"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "此新聞聚焦於舊電腦上的特殊應用，對我方新硬體開發、晶片設計或AI終端應用無直接技術指導意義。",
+      "action_suggestion": "無直接行動建議。"
     }
   ]
 }
