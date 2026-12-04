@@ -1,96 +1,150 @@
 {
-  "timestamp": "2026-12-03T04:34:25.486989+08:00",
-  "date": "2026-12-03",
+  "timestamp": "2026-12-04T08:10:06.879211+08:00",
+  "date": "2026-12-04",
   "articles": [
     {
-      "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
-      "url": "https://technews.tw/?p=1659023",
+      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
+      "url": "https://technews.tw/?p=1659784",
       "source": "TechNews",
       "published_at": "",
-      "summary": "AWS 推出搭載 Arm 架構 Graviton5 處理器的雲端服務，推動 Arm 伺服器市占率在年底上看 60%。",
+      "summary": "AI 硬體新創 Great Sky 與 imec 結盟，整合超導電路與商用 CMOS 技術共同開發次世代超導 AI 晶片。",
       "keywords": [
-        "Arm",
-        "Graviton5",
-        "AWS",
-        "伺服器晶片"
+        "超導電路",
+        "CMOS",
+        "AI晶片",
+        "imec"
       ],
       "category": "Chip",
       "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "雲端巨頭持續深化自研 Arm 晶片並擴大市占，反映出架構轉移已成定局，對我們在邊緣運算與伺服器端的晶片選型及軟體相容性策略具有重大指導意義。",
-      "action_suggestion": "評估團隊專案在 Arm 架構下的相容性與效能優勢，並追蹤高階運算晶片的供應鏈變化。"
-    },
-    {
-      "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
-      "url": "https://technews.tw/?p=1659013",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "DeepSeek 開源 DeepInfer 推理框架最佳化程式碼，助攻中國 AI 應用轉向本土昇騰等算力平台。",
-      "keywords": [
-        "DeepSeek",
-        "DeepInfer",
-        "推理框架",
-        "軟硬整合"
-      ],
-      "category": "Software",
-      "rd_relevance": "High",
       "impact": "Medium",
-      "why_it_matters": "開源推理框架與本土晶片的深度整合，展示了軟體演進如何繞過或適應特定硬體限制，對於我們優化 AI 模型在不同硬體上的推理效率有極高參考價值。",
-      "action_suggestion": "深入研究 DeepInfer 的最佳化策略，作為我們未來跨平台 AI 推理引擎加速的參考。"
+      "why_it_matters": "超導電路與 CMOS 的結合可能帶來突破性的低功耗與高效能運算架構，值得關注其在邊緣或資料中心晶片的應用潛力。",
+      "action_suggestion": "需追蹤超導 AI 晶片的製程技術路線與其商業化落地時程。"
     },
     {
-      "title": "西門子與輝達打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
-      "url": "https://technews.tw/?p=1658917",
+      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺挺台系設備與檢測商機",
+      "url": "https://technews.tw/?p=1659757",
       "source": "TechNews",
       "published_at": "",
-      "summary": "西門子、輝達與 STULZ 合作推出 100 MW 超大規模 AI 資料中心參考架構，大幅縮短電力與冷卻部署時間。",
+      "summary": "因應生成式 AI 與 HBM 整合需求，台積電推動先進封裝如 CoPoS，帶動面板級聚醯亞胺材料及檢測設備商機。",
       "keywords": [
-        "AI資料中心",
-        "輝達",
-        "西門子",
-        "電力部署"
+        "先進封裝",
+        "CoPoS",
+        "聚醯亞胺",
+        "台積電"
       ],
       "category": "Hardware",
-      "rd_relevance": "Medium",
+      "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "AI 算力擴張面臨嚴峻的能耗與散熱挑戰，此類標準化參考架構顯示硬體基礎設施正朝高效率、模組化方向快速演進。",
-      "action_suggestion": "關注高功耗 AI 硬體的散熱與電源管理設計趨勢，評估對高階嵌入式系統設計的影響。"
+      "why_it_matters": "先進封裝與材料的演進直接影響高階晶片的設計規範、散熱與供應鏈成本，對硬體研發團隊的架構規劃至關重要。",
+      "action_suggestion": "評估團隊在高階運算硬體設計中對先進封裝技術的相容性與供應鏈風險。"
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge",
-      "published_at": "2026-12-02T14:01:00+08:00",
-      "summary": "Google 發布反應速度快三倍的 Gemini 4 Live 語音模型，並向開發者提供主動式視訊串流分析功能。",
+      "title": "無人僚機邁向服役，美國空軍中將擔心飛行員被資料淹沒",
+      "url": "https://technews.tw/?p=1659768",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美國空軍協同作戰航空器（CCA）進入生產階段，但軍方擔憂海量感測器資料會造成飛行員資訊過載。",
       "keywords": [
-        "Gemini 4",
-        "語音AI",
-        "Edge AI",
-        "即時互動"
+        "無人僚機",
+        "CCA",
+        "邊緣運算",
+        "AI應用"
       ],
       "category": "Edge",
       "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "極低延遲的語音與多模態互動能力是次世代 AI 終端產品的核心競爭力，直接影響我們對智慧終端人機介面（UI/UX）的硬體規格定義。",
-      "action_suggestion": "評估新一代語音與多模態 AI 對端側運算能力（NPU）及記憶體頻寬的需求，以調整硬體規格路線圖。"
+      "impact": "Medium",
+      "why_it_matters": "凸顯了在邊緣端（如無人載具）進行即時資料過濾、AI 特徵提取與智慧決策支援系統的迫切需求。",
+      "action_suggestion": "研究邊緣端 AI 模型在處理高頻寬感測器數據時的即時性與輕量化優化方案。"
     },
     {
-      "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
-      "url": "https://hackaday.com/?p=1431532",
+      "title": "Gemini 代理新增「電商購物」與「代打電話」，擴大 AI 代理場景",
+      "url": "https://technews.tw/?p=1658328",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Google 升級 Gemini 代理功能，擴大其在電商購物與語音通話等真實場景的應用。",
+      "keywords": [
+        "Gemini",
+        "AI Agent",
+        "端側AI",
+        "智慧助理"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "AI 代理正從純文字互動轉向能夠執行複雜任務的實體應用，對軟硬體協同設計（如低功耗喚醒與語音處理）提出新要求。",
+      "action_suggestion": "評估團隊在終端裝置整合高階 AI 代理功能的軟體架構與運算資源需求。"
+    },
+    {
+      "title": "Looking at the Revised Switch 2 the EU Forced on Nintendo",
+      "url": "https://hackaday.com/?p=1431892",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "一塊僅 10 美元的微控制器板成功模擬超過 15 種經典系統，展現低成本硬體的極致效能。",
+      "summary": "任天堂因應歐盟即將生效的全新消費性裝置電池法規，推出了針對歐盟市場修改設計的 Switch 2 遊戲主機。",
       "keywords": [
-        "微控制器",
-        "硬體模擬",
-        "嵌入式系統",
-        "MCU"
+        "Nintendo Switch 2",
+        "電池法規",
+        "歐盟",
+        "硬體設計"
       ],
       "category": "Hardware",
       "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "歐盟嚴格的電池法規與環保標準正直接迫使硬體大廠修改產品設計，這對所有外銷歐洲的硬體團隊皆具警示效果。",
+      "action_suggestion": "審視團隊現有硬體產品的電池可維修性與法規合規性，特別是針對歐盟市場。"
+    },
+    {
+      "title": "A Robot Dog For The Rest Of Us",
+      "url": "https://hackaday.com/?p=1432180",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開源與自製機器狗專案的普及，讓一般開發者也能低成本打造具備運動控制能力的四足機器人。",
+      "keywords": [
+        "機器狗",
+        "開源硬體",
+        "嵌入式系統",
+        "機器人"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
       "impact": "Low",
-      "why_it_matters": "展示了現代低成本 MCU 在資源極度受限下的強大處理能力與軟體虛擬化潛力，對成本敏感型嵌入式專案有啟發性。",
-      "action_suggestion": "作為內部工程師技術交流與極限開源硬體應用的參考案例。"
+      "why_it_matters": "反映出邊緣機器人硬體與開源控制演算法的成熟度提高，可作為快速原型驗證（PoC）的參考。",
+      "action_suggestion": "關注低成本機器人平台的控制板卡設計與感測器整合模式。"
+    },
+    {
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "source": "The Verge",
+      "published_at": "2026-12-03T16:59:00+08:00",
+      "summary": "Nvidia 執行長黃仁勳出席美國參議院銀行委員會聽證會，面臨國家安全、晶片走私及合規問題的質詢。",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "供應鏈管制",
+        "地緣政治"
+      ],
+      "category": "Other",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "高階 AI 晶片的地緣政治風險與出口管制持續收緊，直接牽動全球半導體供應鏈與採購策略。",
+      "action_suggestion": "持續監控美中科技戰與晶片出口管制政策，評估關鍵零組件的供應鏈韌性。"
+    },
+    {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge",
+      "published_at": "2026-12-03T16:08:00+08:00",
+      "summary": "Google 推出基於 Gemini 4 模型的實驗性 AI 遊戲共創工具 Pillowfort，支援 2D 與 3D 遊戲開發。",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "AI協作",
+        "軟體開發"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "展示了大型語言模型在多模態與專業領域（如遊戲引擎及內容生成）的協同開發潛力。",
+      "action_suggestion": "評估團隊內部導入 AI 輔助開發工具（如程式碼生成與自動化測試）的效益。"
     }
   ]
 }
