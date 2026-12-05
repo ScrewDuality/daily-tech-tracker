@@ -1,150 +1,186 @@
 {
-  "timestamp": "2026-12-04T08:10:06.879211+08:00",
-  "date": "2026-12-04",
+  "timestamp": "2026-12-05T14:33:14.839092+08:00",
+  "date": "2026-12-05",
   "articles": [
     {
-      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
-      "url": "https://technews.tw/?p=1659784",
+      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
+      "url": "https://technews.tw/?p=1660659",
       "source": "TechNews",
       "published_at": "",
-      "summary": "AI 硬體新創 Great Sky 與 imec 結盟，整合超導電路與商用 CMOS 技術共同開發次世代超導 AI 晶片。",
+      "summary": "台積電於美國亞利桑那州舉行第五座晶圓廠動土典禮，並持續擴大在地先進製程與供應鏈佈局。",
       "keywords": [
-        "超導電路",
-        "CMOS",
-        "AI晶片",
-        "imec"
+        "台積電",
+        "晶圓代工",
+        "半導體供應鏈",
+        "先進製程"
       ],
       "category": "Chip",
       "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "超導電路與 CMOS 的結合可能帶來突破性的低功耗與高效能運算架構，值得關注其在邊緣或資料中心晶片的應用潛力。",
-      "action_suggestion": "需追蹤超導 AI 晶片的製程技術路線與其商業化落地時程。"
+      "impact": "High",
+      "why_it_matters": "反映出地緣政治對半導體供應鏈的深遠影響，先進製程產能分佈與成本結構將直接牽動硬體產品的晶片取得策略。",
+      "action_suggestion": "持續評估高階晶片在地緣政治變動下的供應鏈風險與成本變化。"
     },
     {
-      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺挺台系設備與檢測商機",
-      "url": "https://technews.tw/?p=1659757",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "因應生成式 AI 與 HBM 整合需求，台積電推動先進封裝如 CoPoS，帶動面板級聚醯亞胺材料及檢測設備商機。",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "published_at": "2026-12-04T17:57:00+08:00",
+      "summary": "台積電在亞利桑那州舉行第五座晶片廠動土典禮，包含蘋果、AMD、博通與高通等科技巨頭高層皆出席。",
       "keywords": [
-        "先進封裝",
-        "CoPoS",
-        "聚醯亞胺",
-        "台積電"
+        "TSMC",
+        "Semiconductor",
+        "3nm",
+        "Supply Chain"
       ],
-      "category": "Hardware",
+      "category": "Chip",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "先進封裝與材料的演進直接影響高階晶片的設計規範、散熱與供應鏈成本，對硬體研發團隊的架構規劃至關重要。",
-      "action_suggestion": "評估團隊在高階運算硬體設計中對先進封裝技術的相容性與供應鏈風險。"
+      "why_it_matters": "美國本土3nm等先進製程產能的推進，將改變全球主要IC設計與硬體終端廠商的晶片採購與合作生態。",
+      "action_suggestion": "追蹤美系晶片供應商在本土廠區的產能釋出時程，以規劃次世代硬體規格。"
     },
     {
-      "title": "無人僚機邁向服役，美國空軍中將擔心飛行員被資料淹沒",
-      "url": "https://technews.tw/?p=1659768",
+      "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
+      "url": "https://technews.tw/?p=1660647",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美國空軍協同作戰航空器（CCA）進入生產階段，但軍方擔憂海量感測器資料會造成飛行員資訊過載。",
+      "summary": "輝達執行長黃仁勳將再次出席美國國會聽證會，面對政界對AI晶片與市場壟斷的監督。",
       "keywords": [
-        "無人僚機",
-        "CCA",
-        "邊緣運算",
-        "AI應用"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "凸顯了在邊緣端（如無人載具）進行即時資料過濾、AI 特徵提取與智慧決策支援系統的迫切需求。",
-      "action_suggestion": "研究邊緣端 AI 模型在處理高頻寬感測器數據時的即時性與輕量化優化方案。"
-    },
-    {
-      "title": "Gemini 代理新增「電商購物」與「代打電話」，擴大 AI 代理場景",
-      "url": "https://technews.tw/?p=1658328",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "Google 升級 Gemini 代理功能，擴大其在電商購物與語音通話等真實場景的應用。",
-      "keywords": [
-        "Gemini",
-        "AI Agent",
-        "端側AI",
-        "智慧助理"
+        "Nvidia",
+        "黃仁勳",
+        "AI晶片",
+        "地緣政治"
       ],
       "category": "AI",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "AI 代理正從純文字互動轉向能夠執行複雜任務的實體應用，對軟硬體協同設計（如低功耗喚醒與語音處理）提出新要求。",
-      "action_suggestion": "評估團隊在終端裝置整合高階 AI 代理功能的軟體架構與運算資源需求。"
+      "why_it_matters": "美國對AI硬體巨頭的監管動向，可能影響高階AI晶片的全球供應配額與出口管制政策。",
+      "action_suggestion": "密切關注聽證會後的政策走向，評估AI加速器取得的不確定性。"
     },
     {
-      "title": "Looking at the Revised Switch 2 the EU Forced on Nintendo",
-      "url": "https://hackaday.com/?p=1431892",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "published_at": "2026-12-04T13:45:00+08:00",
+      "summary": "美國總統川普對輝達執行長黃仁勳的國會聽證與營運模式發表看法，凸顯AI硬體政策的政治敏感性。",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "Policy",
+        "AI Hardware"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "政壇對AI領導廠商的態度反覆，增添了高階運算硬體市場的政策變數。",
+      "action_suggestion": "納入總體政經風險評估中，不需立即調整現行技術開發。"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "published_at": "2026-12-04T12:11:00+08:00",
+      "summary": "DoorDash 透露其系統在 11 月遭到駭客利用「自動化 AI 工具」攻擊，導致用戶資料外洩。",
+      "keywords": [
+        "Cybersecurity",
+        "AI Tools",
+        "Data Breach",
+        "Security"
+      ],
+      "category": "Software",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "駭客利用自動化AI工具進行攻擊已成趨勢，對嵌入式系統與雲端後端整合的資安防護提出更高要求。",
+      "action_suggestion": "全面檢視研發團隊內部系統與韌體更新機制的資安防禦，防範自動化AI攻擊。"
+    },
+    {
+      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
+      "url": "https://hackaday.com/?p=1432403",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "任天堂因應歐盟即將生效的全新消費性裝置電池法規，推出了針對歐盟市場修改設計的 Switch 2 遊戲主機。",
+      "summary": "開發者將矩陣式光達感測器與六軸慣性測量單元（IMU）整合至單一低成本電路板上。",
       "keywords": [
-        "Nintendo Switch 2",
-        "電池法規",
-        "歐盟",
-        "硬體設計"
+        "LiDAR",
+        "IMU",
+        "PCB Design",
+        "Sensor Integration"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "展示了高度整合的空間感知硬體設計方案，對於邊緣端空間定位與AI視覺應用的硬體架構具參考價值。",
+      "action_suggestion": "評估將多感測器融合（Sensor Fusion）模組進一步高密度整合的可行性。"
+    },
+    {
+      "title": "Optimizing an ePaper-based Device’s Software",
+      "url": "https://hackaday.com/?p=1432302",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者透過軟體優化，讓電子紙（ePaper）手持裝置成功實現高達 30 FPS 的顯示效能並降低功耗。",
+      "keywords": [
+        "ePaper",
+        "Software Optimization",
+        "Low Power",
+        "Embedded System"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "對於需要極低功耗的嵌入式終端設備，軟體驅動優化是突破硬體限制關鍵。",
+      "action_suggestion": "借鏡其低功耗顯示驅動優化技巧，應用於我方穿戴式或低功耗終端產品開發。"
+    },
+    {
+      "title": "A Look at the TMC2208 Stepper Driver Die",
+      "url": "https://hackaday.com/?p=1432284",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "透過晶粒（Die）分析，深入探討經典步進馬達驅動晶片 TMC2208 的靜音運作等硬體設計精髓。",
+      "keywords": [
+        "Stepper Driver",
+        "IC Design",
+        "Hardware Analysis",
+        "TMC2208"
       ],
       "category": "Hardware",
       "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "歐盟嚴格的電池法規與環保標準正直接迫使硬體大廠修改產品設計，這對所有外銷歐洲的硬體團隊皆具警示效果。",
-      "action_suggestion": "審視團隊現有硬體產品的電池可維修性與法規合規性，特別是針對歐盟市場。"
+      "impact": "Low",
+      "why_it_matters": "有助於硬體研發團隊理解混合訊號IC與馬達控制的底層電路設計思維。",
+      "action_suggestion": "可作為內部硬體工程師進行晶片內部架構與熱設計分析的教材。"
     },
     {
-      "title": "A Robot Dog For The Rest Of Us",
-      "url": "https://hackaday.com/?p=1432180",
-      "source": "Hackaday",
+      "title": "新店垃圾焚化廠導入 MaiDAS 系統，靠 AI 自動控制燃燒、穩定蒸汽量",
+      "url": "https://technews.tw/?p=1660666",
+      "source": "TechNews",
       "published_at": "",
-      "summary": "開源與自製機器狗專案的普及，讓一般開發者也能低成本打造具備運動控制能力的四足機器人。",
+      "summary": "三菱重工與達和環保合作，在新店焚化廠導入 AI 自動控制系統 MaiDAS 以優化燃燒製程。",
       "keywords": [
-        "機器狗",
-        "開源硬體",
-        "嵌入式系統",
-        "機器人"
+        "AI Control",
+        "Edge AI",
+        "Automation",
+        "Industrial IoT"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "體現了AI技術在傳統工業自動化與控制迴路中的實際落地案例。",
+      "action_suggestion": "關注工業控制領域中AI演算法與PLC/嵌入式控制器結合的導入模式。"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "published_at": "2026-12-05T01:21:00+08:00",
+      "summary": "智慧家庭設備大廠 Chamberlain 更新服務條款，賦予自己永久授權使用用戶數據來訓練AI的權利。",
+      "keywords": [
+        "Smart Home",
+        "AI Training",
+        "Data Privacy",
+        "IoT"
       ],
       "category": "Edge",
       "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "反映出邊緣機器人硬體與開源控制演算法的成熟度提高，可作為快速原型驗證（PoC）的參考。",
-      "action_suggestion": "關注低成本機器人平台的控制板卡設計與感測器整合模式。"
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "The Verge",
-      "published_at": "2026-12-03T16:59:00+08:00",
-      "summary": "Nvidia 執行長黃仁勳出席美國參議院銀行委員會聽證會，面臨國家安全、晶片走私及合規問題的質詢。",
-      "keywords": [
-        "Nvidia",
-        "黃仁勳",
-        "供應鏈管制",
-        "地緣政治"
-      ],
-      "category": "Other",
-      "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "高階 AI 晶片的地緣政治風險與出口管制持續收緊，直接牽動全球半導體供應鏈與採購策略。",
-      "action_suggestion": "持續監控美中科技戰與晶片出口管制政策，評估關鍵零組件的供應鏈韌性。"
-    },
-    {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge",
-      "published_at": "2026-12-03T16:08:00+08:00",
-      "summary": "Google 推出基於 Gemini 4 模型的實驗性 AI 遊戲共創工具 Pillowfort，支援 2D 與 3D 遊戲開發。",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "AI協作",
-        "軟體開發"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
       "impact": "Medium",
-      "why_it_matters": "展示了大型語言模型在多模態與專業領域（如遊戲引擎及內容生成）的協同開發潛力。",
-      "action_suggestion": "評估團隊內部導入 AI 輔助開發工具（如程式碼生成與自動化測試）的效益。"
+      "why_it_matters": "凸顯了Edge AI與智慧聯網設備在收集用戶數據進行模型訓練時，面臨的隱私規範與法律合規挑戰。",
+      "action_suggestion": "在規劃AI終端產品時，需提前審視數據隱私政策與用戶授權機制的合規性。"
     }
   ]
 }
