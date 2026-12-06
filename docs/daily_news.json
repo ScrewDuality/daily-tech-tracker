@@ -1,186 +1,114 @@
 {
-  "timestamp": "2026-12-05T14:33:14.839092+08:00",
-  "date": "2026-12-05",
+  "timestamp": "2026-12-06T14:19:37.033952+08:00",
+  "date": "2026-12-06",
   "articles": [
     {
-      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
-      "url": "https://technews.tw/?p=1660659",
+      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶,華碩部分出貨喊停",
+      "url": "https://technews.tw/?p=1660695",
       "source": "TechNews",
       "published_at": "",
-      "summary": "台積電於美國亞利桑那州舉行第五座晶圓廠動土典禮，並持續擴大在地先進製程與供應鏈佈局。",
+      "summary": "受美國持續收緊先進 AI 晶片出口管制影響，Nvidia 向美國證監會提交文件，導致台灣 AI 伺服器供應鏈部分出貨受阻。",
       "keywords": [
-        "台積電",
-        "晶圓代工",
-        "半導體供應鏈",
-        "先進製程"
+        "AI伺服器",
+        "出口管制",
+        "Nvidia",
+        "供應鏈"
       ],
-      "category": "Chip",
+      "category": "SupplyChain",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "反映出地緣政治對半導體供應鏈的深遠影響，先進製程產能分佈與成本結構將直接牽動硬體產品的晶片取得策略。",
-      "action_suggestion": "持續評估高階晶片在地緣政治變動下的供應鏈風險與成本變化。"
+      "why_it_matters": "地緣政治與出口合規對高階 AI 硬體出貨造成直接衝擊，影響整體研發專案的排程與供應鏈佈局。",
+      "action_suggestion": "需全面盤點目前專案中高階 AI 晶片與伺服器的合規風險，並制定替代料號與出貨備案。"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published_at": "2026-12-05T14:52:00+08:00",
+      "summary": "OpenAI 與 Anthropic 聯合聲明指出，雙方獨立發現了支撐網際網路安全的密碼學基礎數學漏洞，並已通報美國政府。",
+      "keywords": [
+        "密碼學",
+        "資安漏洞",
+        "AI安全",
+        "基礎設施"
+      ],
+      "category": "Software",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "底層網際網路加密機制的數學漏洞可能影響所有連網嵌入式裝置與雲端通訊的安全性。",
+      "action_suggestion": "需追蹤資安公告，評估團隊內部韌體更新機制與通訊協定的抗弱點能力。"
     },
     {
       "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
       "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
       "source": "The Verge",
       "published_at": "2026-12-04T17:57:00+08:00",
-      "summary": "台積電在亞利桑那州舉行第五座晶片廠動土典禮，包含蘋果、AMD、博通與高通等科技巨頭高層皆出席。",
+      "summary": "台積電美國亞利桑那州廠舉行第五期工程動土典禮，包含蘋果、AMD、博通與高通執行長皆親自出席。",
       "keywords": [
-        "TSMC",
-        "Semiconductor",
-        "3nm",
-        "Supply Chain"
+        "台積電",
+        "晶片設計",
+        "半導體",
+        "供應鏈"
       ],
       "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "美國本土3nm等先進製程產能的推進，將改變全球主要IC設計與硬體終端廠商的晶片採購與合作生態。",
-      "action_suggestion": "追蹤美系晶片供應商在本土廠區的產能釋出時程，以規劃次世代硬體規格。"
-    },
-    {
-      "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
-      "url": "https://technews.tw/?p=1660647",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "輝達執行長黃仁勳將再次出席美國國會聽證會，面對政界對AI晶片與市場壟斷的監督。",
-      "keywords": [
-        "Nvidia",
-        "黃仁勳",
-        "AI晶片",
-        "地緣政治"
-      ],
-      "category": "AI",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "美國對AI硬體巨頭的監管動向，可能影響高階AI晶片的全球供應配額與出口管制政策。",
-      "action_suggestion": "密切關注聽證會後的政策走向，評估AI加速器取得的不確定性。"
+      "why_it_matters": "先進製程（如 3nm）在地緣政治下的產能分佈變化，將直接牽動未來高階晶片設計與成本結構。",
+      "action_suggestion": "持續追蹤海外晶圓代工廠的產能開出時程與良率表現，以作為未來晶片下線（Tape-out）策略的參考。"
     },
     {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "source": "The Verge",
-      "published_at": "2026-12-04T13:45:00+08:00",
-      "summary": "美國總統川普對輝達執行長黃仁勳的國會聽證與營運模式發表看法，凸顯AI硬體政策的政治敏感性。",
+      "published_at": "2026-12-05T09:09:00+08:00",
+      "summary": "Odyssey 執行長談論利用世界模型（World Models）來控制現實世界中的機器人與機械設備。",
       "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "Policy",
-        "AI Hardware"
+        "世界模型",
+        "機器人",
+        "AI 終端應用",
+        "自動化"
       ],
-      "category": "AI",
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "世界模型在邊緣運算與機器人控制領域的應用正快速發展，是未來具備自主決策能力的嵌入式系統重要趨勢。",
+      "action_suggestion": "評估團隊在邊緣 AI 運算架構中導入世界模型或先進感知演算法的可行性。"
+    },
+    {
+      "title": "Supermicro 的 DCBBS 架構結合 AI 驅動的軟體及服務，統一管理資料中心基礎設施及日常營運",
+      "url": "https://technews.tw/?p=1658631",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Supermicro 開始大批量生產及交付擴充後的資料中心模組化解決方案，結合 AI 軟體統一管理基礎設施。",
+      "keywords": [
+        "資料中心",
+        "AI 伺服器",
+        "基礎設施",
+        "模組化架構"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "資料中心硬體朝向高度模組化與 AI 集中管理發展，影響企業級伺服器與硬體架構設計。",
+      "action_suggestion": "關注資料中心模組化電源與散熱管理設計，作為內部硬體架構設計的參考標竿。"
+    },
+    {
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "url": "https://hackaday.com/?p=1432585",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者成功利用舊智慧型手機主機板結合一般飛行控制器，成功控制遙控飛機飛行。",
+      "keywords": [
+        "嵌入式系統",
+        "手機主機板",
+        "硬體重用",
+        "開源硬體"
+      ],
+      "category": "Hardware",
       "rd_relevance": "Low",
-      "impact": "Medium",
-      "why_it_matters": "政壇對AI領導廠商的態度反覆，增添了高階運算硬體市場的政策變數。",
-      "action_suggestion": "納入總體政經風險評估中，不需立即調整現行技術開發。"
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "published_at": "2026-12-04T12:11:00+08:00",
-      "summary": "DoorDash 透露其系統在 11 月遭到駭客利用「自動化 AI 工具」攻擊，導致用戶資料外洩。",
-      "keywords": [
-        "Cybersecurity",
-        "AI Tools",
-        "Data Breach",
-        "Security"
-      ],
-      "category": "Software",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "駭客利用自動化AI工具進行攻擊已成趨勢，對嵌入式系統與雲端後端整合的資安防護提出更高要求。",
-      "action_suggestion": "全面檢視研發團隊內部系統與韌體更新機制的資安防禦，防範自動化AI攻擊。"
-    },
-    {
-      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
-      "url": "https://hackaday.com/?p=1432403",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "開發者將矩陣式光達感測器與六軸慣性測量單元（IMU）整合至單一低成本電路板上。",
-      "keywords": [
-        "LiDAR",
-        "IMU",
-        "PCB Design",
-        "Sensor Integration"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "展示了高度整合的空間感知硬體設計方案，對於邊緣端空間定位與AI視覺應用的硬體架構具參考價值。",
-      "action_suggestion": "評估將多感測器融合（Sensor Fusion）模組進一步高密度整合的可行性。"
-    },
-    {
-      "title": "Optimizing an ePaper-based Device’s Software",
-      "url": "https://hackaday.com/?p=1432302",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "開發者透過軟體優化，讓電子紙（ePaper）手持裝置成功實現高達 30 FPS 的顯示效能並降低功耗。",
-      "keywords": [
-        "ePaper",
-        "Software Optimization",
-        "Low Power",
-        "Embedded System"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "對於需要極低功耗的嵌入式終端設備，軟體驅動優化是突破硬體限制關鍵。",
-      "action_suggestion": "借鏡其低功耗顯示驅動優化技巧，應用於我方穿戴式或低功耗終端產品開發。"
-    },
-    {
-      "title": "A Look at the TMC2208 Stepper Driver Die",
-      "url": "https://hackaday.com/?p=1432284",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "透過晶粒（Die）分析，深入探討經典步進馬達驅動晶片 TMC2208 的靜音運作等硬體設計精髓。",
-      "keywords": [
-        "Stepper Driver",
-        "IC Design",
-        "Hardware Analysis",
-        "TMC2208"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
       "impact": "Low",
-      "why_it_matters": "有助於硬體研發團隊理解混合訊號IC與馬達控制的底層電路設計思維。",
-      "action_suggestion": "可作為內部硬體工程師進行晶片內部架構與熱設計分析的教材。"
-    },
-    {
-      "title": "新店垃圾焚化廠導入 MaiDAS 系統，靠 AI 自動控制燃燒、穩定蒸汽量",
-      "url": "https://technews.tw/?p=1660666",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "三菱重工與達和環保合作，在新店焚化廠導入 AI 自動控制系統 MaiDAS 以優化燃燒製程。",
-      "keywords": [
-        "AI Control",
-        "Edge AI",
-        "Automation",
-        "Industrial IoT"
-      ],
-      "category": "AI",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "體現了AI技術在傳統工業自動化與控制迴路中的實際落地案例。",
-      "action_suggestion": "關注工業控制領域中AI演算法與PLC/嵌入式控制器結合的導入模式。"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
-      "published_at": "2026-12-05T01:21:00+08:00",
-      "summary": "智慧家庭設備大廠 Chamberlain 更新服務條款，賦予自己永久授權使用用戶數據來訓練AI的權利。",
-      "keywords": [
-        "Smart Home",
-        "AI Training",
-        "Data Privacy",
-        "IoT"
-      ],
-      "category": "Edge",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "凸顯了Edge AI與智慧聯網設備在收集用戶數據進行模型訓練時，面臨的隱私規範與法律合規挑戰。",
-      "action_suggestion": "在規劃AI終端產品時，需提前審視數據隱私政策與用戶授權機制的合規性。"
+      "why_it_matters": "展示了高度整合的行動晶片平台（SoC）在非典型嵌入式控制領域的應用潛力。",
+      "action_suggestion": "作為團隊內部進行舊有晶片再利用或極限嵌入式測試的趣味啟發。"
     }
   ]
 }
