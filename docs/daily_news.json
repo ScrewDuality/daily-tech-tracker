@@ -1,203 +1,96 @@
 {
-  "timestamp": "2026-12-10T21:30:05.524695+08:00",
-  "date": "2026-12-10",
+  "timestamp": "2026-12-11T22:01:15.251241+08:00",
+  "date": "2026-12-11",
   "articles": [
     {
-      "title": "創浦擴大台灣團隊！與 ASML 深化 EUV 合作，技術藍圖直指 8~10 年",
-      "url": "https://technews.tw/?p=1664564",
+      "title": "英飛凌拓展 SiC 供應版圖，印度規劃斥資 1.41 億美元建廠",
+      "url": "https://technews.tw/?p=1665271",
       "source": "TechNews",
       "published_at": "",
-      "summary": "全球工業雷射領導廠商創浦與 ASML 深化 EUV 合作，在台擴大團隊並布局 8 至 10 年技術藍圖。",
+      "summary": "功率半導體大廠英飛凌與印度 CUMI 合作，計畫斥資 1.41 億美元擴建碳化矽（SiC）產能。",
       "keywords": [
-        "ASML",
-        "EUV",
-        "半導體設備",
-        "創浦"
+        "英飛凌",
+        "SiC",
+        "供應鏈",
+        "功率半導體"
       ],
       "category": "Chip",
-      "rd_relevance": "High",
+      "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "先進製程微影技術的長期演進將直接影響高階晶片設計與下世代硬體效能上限。",
-      "action_suggestion": "持續追蹤半導體先進製程與微影技術藍圖，評估未來高階晶片流片可行性。"
+      "why_it_matters": "顯示全球功率半導體與第三代半導體（SiC）供應鏈正加速地理多元化佈局，有助於未來車用與高功率硬體設計的料源穩定。",
+      "action_suggestion": "持續追蹤 SiC 供應商的擴產進度與成本結構變化，評估未來電源模組導入的可行性。"
     },
     {
-      "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
-      "url": "https://technews.tw/?p=1664547",
+      "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
+      "url": "https://technews.tw/?p=1665112",
       "source": "TechNews",
       "published_at": "",
-      "summary": "今年 1~11 月中國汽車出口量達 1,030.3 萬輛，年增 62.4%，首次突破千萬輛大關。",
+      "summary": "美國擴大限制中國企業透過海外資料中心遠端存取先進 AI 晶片，導致東南亞多項資料中心建設暫停。",
       "keywords": [
-        "汽車出口",
-        "車用電子",
+        "AI 晶片",
+        "地緣政治",
+        "資料中心",
         "供應鏈"
       ],
-      "category": "Edge",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "反映全球車用市場與供應鏈版圖變動，對車用嵌入式系統與 AI 終端應用的需求具指標意義。",
-      "action_suggestion": "關注車用硬體市場需求成長，評估車規級晶片與系統方案的商機。"
-    },
-    {
-      "title": "聯發科11月營收月增30.0%",
-      "url": "https://technews.tw/2026/12/10/mtk-2454-202611-financial-report/",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "聯發科公布 11 月合併營收 715.05 億元，較 10 月顯著成長 30.0%。",
-      "keywords": [
-        "聯發科",
-        "晶片設計",
-        "營收",
-        "半導體"
-      ],
-      "category": "Chip",
+      "category": "Hardware",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "晶片設計大廠營收大幅彈升，顯示行動與 AI 終端晶片市場需求強勁。",
-      "action_suggestion": "分析主流晶片廠的產品出貨動向，作為我方 Edge AI 晶片選型與軟體適配的參考。"
+      "why_it_matters": "地緣政治與合規審查對硬體部署與雲端架構的影響持續加劇，直接牽動跨境伺服器與邊緣運算硬體的佈建策略。",
+      "action_suggestion": "檢視現有與潛在合作夥伴的雲端硬體合規性，防範地緣政治帶來的供應鏈與運算資源中斷風險。"
     },
     {
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "source": "The Verge",
-      "published_at": "2026-12-10T07:39:00+08:00",
-      "summary": "Nvidia 正式推出旨在降低全系列 RTX GPU 延遲的 Reflex 2 技術。",
+      "published_at": "2026-12-10T16:28:00+08:00",
+      "summary": "輝達執行長黃仁勳表示，為防止晶片走私與違規轉移，輝達將對區域雲端供應商的 AI 系統採取「保留所有權」的新合規政策。",
       "keywords": [
         "Nvidia",
-        "Reflex 2",
-        "GPU",
-        "低延遲"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "端到端延遲優化技術對高效能運算、即時渲染及邊緣互動系統有重要參考價值。",
-      "action_suggestion": "研究 Reflex 2 的低延遲架構，評估其在即時影像處理或邊緣互動系統中的應用潛力。"
-    },
-    {
-      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "source": "The Verge",
-      "published_at": "2026-12-09T16:30:00+08:00",
-      "summary": "Baseus 推出結合太陽能板與充電電池的 4K 智慧行車記錄器，可支援長時間駐車監控。",
-      "keywords": [
-        "太陽能",
-        "智慧硬體",
-        "行車記錄器",
-        "低功耗"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "展示了邊緣端設備在「低功耗管理」與「微型能源採集（Energy Harvesting）」上的成熟落地。",
-      "action_suggestion": "借鏡其電源管理與太陽能整合設計，納入我方戶外低功耗嵌入式設備的研發考量。"
-    },
-    {
-      "title": "Kodak brings back microfilm as a backup against digital data loss",
-      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-      "source": "The Verge",
-      "published_at": "2026-12-09T13:19:00+08:00",
-      "summary": "面對資安威脅與量子運算隱憂，柯達重啟微縮膠片（Microfilm）業務以提供實體數位備份。",
-      "keywords": [
-        "資料備份",
-        "資安",
-        "微縮膠片",
-        "實體防護"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "反映業界對極端資安風險與量子運算破壞現有密碼學的深度焦慮。",
-      "action_suggestion": "關注後量子密碼學（PQC）的發展，但對此實體備份新聞保持觀望即可。"
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "source": "The Verge",
-      "published_at": "2026-12-09T12:34:00+08:00",
-      "summary": "隨著 NSA 與科技巨頭警告，全球向後量子密碼學（PQC）過渡的急迫性升高，但標準與實施路徑仍具混亂。",
-      "keywords": [
-        "後量子密碼學",
-        "PQC",
-        "資安",
-        "加密標準"
-      ],
-      "category": "Software",
-      "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "未來連網硬體與嵌入式系統將強制面臨韌體加密與通訊協議升級至 PQC 標準的壓力。",
-      "action_suggestion": "評估團隊長期產品藍圖中，韌體安全與通訊協議是否需納入後量子加密（PQC）相容性設計。"
-    },
-    {
-      "title": "The 6G hype cycle has just begun",
-      "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
-      "source": "The Verge",
-      "published_at": "2026-12-09T12:07:00+08:00",
-      "summary": "美國 FCC 與各大行動通訊商正式啟動 6G 創新系列活動，宣告 6G 炒作週期與前瞻研發起跑。",
-      "keywords": [
-        "6G",
-        "通訊技術",
-        "無線通訊",
-        "FCC"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "6G 將深度融合 AI 與感測技術，牽動未來邊緣運算與通訊硬體的技術規格轉型。",
-      "action_suggestion": "納入前瞻技術雷達，追蹤 6G 標準制定與硬體整合趨勢。"
-    },
-    {
-      "title": "Faradaic Printer Extrudes, Electroplates",
-      "url": "https://hackaday.com/?p=1433627",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "開發者打造結合氣動、電解液分配與電鍍功能的創新 3D 列印機，實現列印同時電鍍。",
-      "keywords": [
-        "3D列印",
-        "電鍍",
-        "硬體創新",
-        "製造工藝"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "展示了硬體原型製作（Prototyping）與先進製造工藝結合的新可能性。",
-      "action_suggestion": "可作為內部硬體團隊在快速原型開發與特殊結構件製作時的創新靈感參考。"
-    },
-    {
-      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
-      "url": "https://hackaday.com/?p=1433593",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "模型火箭團隊將 Raspberry Pi RP2350 微控制器應用於火箭鼻錐中作為導航與控制腦。",
-      "keywords": [
-        "RP2350",
-        "微控制器",
-        "嵌入式系統",
-        "航太"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "驗證了新一代微控制器（如 RP2350）在高動態、嚴苛環境下的嵌入式運算與控制能力。",
-      "action_suggestion": "評估新一代微控制器（如 RP2350）在我方低成本、高效能嵌入式控制專案中的導入價值。"
-    },
-    {
-      "title": "The Trials and Tribulations of Designing an ASIC in a Short Time",
-      "url": "https://hackaday.com/?p=1433498",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "探討在短時間內設計客製化特殊應用積體電路（ASIC）過程中所面臨的挑戰與實務經驗。",
-      "keywords": [
-        "ASIC",
-        "晶片設計",
-        "硬體設計",
-        "半導體"
+        "AI 晶片",
+        "合規政策",
+        "雲端系統"
       ],
       "category": "Chip",
       "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "高階 AI 硬體的取得與商業模式正受到極嚴格的法規限制，未來取得算力硬體的方式可能從單純買賣轉為服務或租賃模式。",
+      "action_suggestion": "評估未來 AI 訓練與邊緣運算開發所需的硬體取得成本及合規限制，調整研發資源配置。"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "published_at": "2026-12-10T16:59:00+08:00",
+      "summary": "蘋果最新智慧顯示器軟體更新開放整合 ChatGPT、Gemini 與 Claude 等第三方 AI 語音助理。",
+      "keywords": [
+        "AI 終端",
+        "智慧顯示器",
+        "語音助理",
+        "軟體整合"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "消費性 AI 終端設備正迅速走向多模型整合（Multi-model integration），為智慧硬體的人機互動介面設計帶來新標準。",
+      "action_suggestion": "研究邊緣裝置如何以模組化架構對接多種主流 LLM 服務，提升我們在 AI 終端產品上的互動體驗。"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "published_at": "2026-12-10T14:46:00+08:00",
+      "summary": "Google 在 Gemini App 中內建全新音訊轉錄模型，提供更高的準確度並支援自訂詞彙。",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "語音轉錄",
+        "AI 模型"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "對有志於自研晶片（ASIC）或優化硬體加速器的團隊來說，提供極具價值的時程管理與避坑經驗。",
-      "action_suggestion": "分享該案例於晶片設計團隊，檢視目前內部 ASIC 開發流程與時程控管機制。"
+      "why_it_matters": "語音處理與即時轉錄能力的輕量化與高精度提升，有助於評估其是否能應用於智慧硬體的語音控制與本地互動功能。",
+      "action_suggestion": "關注 Google 相關音訊 AI 模型在嵌入式或邊緣端的執行效率與 API 整合可能性。"
     }
   ]
 }
