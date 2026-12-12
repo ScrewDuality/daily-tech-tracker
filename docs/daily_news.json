@@ -1,96 +1,492 @@
 {
-  "timestamp": "2026-12-11T22:01:15.251241+08:00",
-  "date": "2026-12-11",
+  "timestamp": "2026-12-12T21:59:08.755594+08:00",
+  "date": "2026-12-12",
   "articles": [
     {
-      "title": "英飛凌拓展 SiC 供應版圖，印度規劃斥資 1.41 億美元建廠",
-      "url": "https://technews.tw/?p=1665271",
+      "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
+      "url": "https://technews.tw/?p=1665331",
       "source": "TechNews",
       "published_at": "",
-      "summary": "功率半導體大廠英飛凌與印度 CUMI 合作，計畫斥資 1.41 億美元擴建碳化矽（SiC）產能。",
+      "summary": "美國德州先進核能辦公室透過基金向 14 項專案補助 3.45 億美元，全面加速先進核能產業發展。",
       "keywords": [
-        "英飛凌",
-        "SiC",
-        "供應鏈",
-        "功率半導體"
+        "核能",
+        "能源發展",
+        "美國德州",
+        "永續能源"
       ],
-      "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "顯示全球功率半導體與第三代半導體（SiC）供應鏈正加速地理多元化佈局，有助於未來車用與高功率硬體設計的料源穩定。",
-      "action_suggestion": "持續追蹤 SiC 供應商的擴產進度與成本結構變化，評估未來電源模組導入的可行性。"
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "雖屬巨型基建與能源政策，但對硬體與晶片研發團隊的直接技術衝擊有限。",
+      "action_suggestion": "無須採取立即行動，持續關注全球綠能政策對整體供應鏈成本的長遠影響即可。"
     },
     {
-      "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
-      "url": "https://technews.tw/?p=1665112",
+      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
+      "url": "https://technews.tw/?p=1661107",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美國擴大限制中國企業透過海外資料中心遠端存取先進 AI 晶片，導致東南亞多項資料中心建設暫停。",
+      "summary": "瑞典林雪平大學利用 AI 從舊文獻挖掘出 33 種 MXene 並再造 11 種新材料，有助於儲能與磁性科技發展。",
       "keywords": [
-        "AI 晶片",
-        "地緣政治",
-        "資料中心",
-        "供應鏈"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "地緣政治與合規審查對硬體部署與雲端架構的影響持續加劇，直接牽動跨境伺服器與邊緣運算硬體的佈建策略。",
-      "action_suggestion": "檢視現有與潛在合作夥伴的雲端硬體合規性，防範地緣政治帶來的供應鏈與運算資源中斷風險。"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "published_at": "2026-12-10T16:28:00+08:00",
-      "summary": "輝達執行長黃仁勳表示，為防止晶片走私與違規轉移，輝達將對區域雲端供應商的 AI 系統採取「保留所有權」的新合規政策。",
-      "keywords": [
-        "Nvidia",
-        "AI 晶片",
-        "合規政策",
-        "雲端系統"
-      ],
-      "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "高階 AI 硬體的取得與商業模式正受到極嚴格的法規限制，未來取得算力硬體的方式可能從單純買賣轉為服務或租賃模式。",
-      "action_suggestion": "評估未來 AI 訓練與邊緣運算開發所需的硬體取得成本及合規限制，調整研發資源配置。"
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "published_at": "2026-12-10T16:59:00+08:00",
-      "summary": "蘋果最新智慧顯示器軟體更新開放整合 ChatGPT、Gemini 與 Claude 等第三方 AI 語音助理。",
-      "keywords": [
-        "AI 終端",
-        "智慧顯示器",
-        "語音助理",
-        "軟體整合"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "消費性 AI 終端設備正迅速走向多模型整合（Multi-model integration），為智慧硬體的人機互動介面設計帶來新標準。",
-      "action_suggestion": "研究邊緣裝置如何以模組化架構對接多種主流 LLM 服務，提升我們在 AI 終端產品上的互動體驗。"
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "published_at": "2026-12-10T14:46:00+08:00",
-      "summary": "Google 在 Gemini App 中內建全新音訊轉錄模型，提供更高的準確度並支援自訂詞彙。",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "語音轉錄",
-        "AI 模型"
+        "AI",
+        "材料科學",
+        "MXene",
+        "儲能技術"
       ],
       "category": "AI",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "語音處理與即時轉錄能力的輕量化與高精度提升，有助於評估其是否能應用於智慧硬體的語音控制與本地互動功能。",
-      "action_suggestion": "關注 Google 相關音訊 AI 模型在嵌入式或邊緣端的執行效率與 API 整合可能性。"
+      "why_it_matters": "展示了 AI 在硬體底層材料科學（如散熱、儲能、電磁屏蔽）上的強大加速能力，未來可應用於新世代晶片封裝或載板材料。",
+      "action_suggestion": "評估團隊是否可引入類似的 AI 文獻探勘工具，以加速硬體研發中的材料選型與特性分析。"
+    },
+    {
+      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
+      "url": "https://technews.tw/?p=1661344",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "MIT 調查指出 AI 快速進展突破數學難題，讓近八成青年學者開始重新思考其學術與研究職涯規劃。",
+      "keywords": [
+        "AI",
+        "學術職涯",
+        "數學突破",
+        "MIT"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "反映 AI 演進速度對高階知識領域的衝擊，但對嵌入式系統與硬體研發實務的直接關聯較低。",
+      "action_suggestion": "無需特別動作，關注 AI 工具在自動化演算法設計與數學建模上的輔助能力。"
+    },
+    {
+      "title": "RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵",
+      "url": "https://technews.tw/?p=1665325",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "中經院與 RE100 發布台灣再生電力市場報告，指出綠電供給與採購彈性為企業永續轉型的關鍵。",
+      "keywords": [
+        "RE100",
+        "綠電",
+        "永續發展",
+        "供應鏈合規"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "牽涉到硬體製造與代工廠的碳權與綠電合規要求，直接影響產品出口與供應鏈稽核。",
+      "action_suggestion": "配合公司永續政策，確保硬體製造與代工合作夥伴符合最新的綠電與碳排規範。"
+    },
+    {
+      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
+      "url": "https://technews.tw/?p=1665227",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "因應美國收緊 AI 晶片出口管制，輝達加強 GPU 採購審查，台廠如技嘉等配合「審過才排產」。",
+      "keywords": [
+        "NVIDIA",
+        "AI晶片",
+        "出口管制",
+        "供應鏈"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "地緣政治與美國出口管制持續收緊，直接牽動高階 AI 運算晶片的取得時程與硬體開發成本。",
+      "action_suggestion": "密切追蹤高階運算晶片的交期與合規審查流程，提早評估替代方案或降規設計的可能。"
+    },
+    {
+      "title": "AirPods 兩耳電量不一，多半是因充電接點髒污",
+      "url": "https://technews.tw/?p=1663313",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美國媒體指出，AirPods 兩耳電量不一致的常見主機問題多半是由充電接點髒污引起。",
+      "keywords": [
+        "AirPods",
+        "硬體維護",
+        "消費性電子",
+        "充電接點"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於消費性電子產品的常見使用維護問題，對研發團隊的技術創新啟發有限。",
+      "action_suggestion": "可作為未來自家穿戴式產品在機構設計與接點防污、耐候性設計上的負面表列參考。"
+    },
+    {
+      "title": "依托下代半導體封裝材料 FPIM Series，Taiyo Holdings 首次在 12 吋晶圓製備出 CD 為 500奈米的 RDL",
+      "url": "https://technews.tw/?p=1663440",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Taiyo Holdings 採用下代封裝材料 FPIM Series，在 12 吋晶圓上成功製備出 CD 為 500 奈米的 RDL。",
+      "keywords": [
+        "半導體封裝",
+        "RDL",
+        "12吋晶圓",
+        "先進封裝"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "先進封裝與高密度 RDL 技術是突破晶片效能瓶頸的關鍵，對高效能運算（HPC）與 AI 晶片設計具備高度參考價值。",
+      "action_suggestion": "追蹤新型半導體封裝材料與細線路（RDL）製程的成熟度，評估其在未來高階晶片設計中的導入可行性。"
+    },
+    {
+      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
+      "url": "https://technews.tw/?p=1663631",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "丹麥研究團隊發表能透過單張手機照片預測死亡風險的醫療 AI，精準度超越傳統急診評估。",
+      "keywords": [
+        "醫療AI",
+        "影像辨識",
+        "Edge AI",
+        "健康科技"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "展示了 AI 視覺模型在極端輕量輸入（單張照片）下的強大預測能力，對 Edge AI 終端應用的模型設計有啟發性。",
+      "action_suggestion": "評估此類高精度視覺 AI 模型在邊緣運算裝置（Edge AI）上的落地運算負載與硬體加速需求。"
+    },
+    {
+      "title": "中日團隊研發可食用機器人，送糧到災區後直接變成一餐",
+      "url": "https://technews.tw/?p=1664277",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "中日團隊以食品級餅乾條、明膠薄膜與可食用氣動系統打造可食用滾動機器人，任務完成後可作為糧食。",
+      "keywords": [
+        "機器人",
+        "可食用材料",
+        "軟性氣動",
+        "創新研發"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "高度前瞻與實驗性質的機構設計，對常規嵌入式系統與硬體研發團隊缺乏直接應用的商業價值。",
+      "action_suggestion": "作為跨領域創新思維的雜學吸收，無須投入研發資源。"
+    },
+    {
+      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
+      "url": "https://technews.tw/?p=1660026",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "探討資料代理（Data Agent）如何協助企業即時且可靠地管理資料，為 AI 應用打好基礎。",
+      "keywords": [
+        "AI",
+        "資料治理",
+        "資料代理",
+        "企業應用"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "偏向企業 IT 架構與大數據管理，對硬體及嵌入式系統研發團隊的關聯度不高。",
+      "action_suggestion": "無須採取行動。"
+    },
+    {
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "source": "The Verge",
+      "published_at": "2026-12-11T13:20:00+08:00",
+      "summary": "The Verge 的科技與文化專欄 Installer，本期涵蓋網紅動態、Meta 設計團隊及 Clicks 鍵盤等測試內容。",
+      "keywords": [
+        "消費科技",
+        "社群趨勢",
+        "網紅",
+        "科技評論"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於綜合類科技新聞與評論，對硬體研發核心技術無實質幫助。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "published_at": "2026-12-11T18:13:00+08:00",
+      "summary": "Google 的 SynthID 檢測器現在可支援檢查 C2PA 內容憑證，以標記更多 AI 生成或編輯的影音內容。",
+      "keywords": [
+        "SynthID",
+        "C2PA",
+        "AI浮水印",
+        "內容驗證"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "主要屬於軟體層面的 AI 生成內容辨識與標準制定，對硬體研發影響較低。",
+      "action_suggestion": "若未來產品涉及 AI 影像捕捉裝置，需留意產業對 C2PA 標準的支援趨勢。"
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "source": "The Verge",
+      "published_at": "2026-12-11T16:31:00+08:00",
+      "summary": "Nintendo Switch 2 採用傳輸速度快上 4.4 倍的 microSD Express 記憶卡，實測顯示平價款即具備良好性價比。",
+      "keywords": [
+        "Switch 2",
+        "microSD Express",
+        "儲存介面",
+        "硬體規格"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "反映出次世代可攜式裝置對高頻寬外部儲存介面（如 microSD Express）的普及採用，對手持式硬體設計有參考價值。",
+      "action_suggestion": "在未來規劃支援外接高速儲存的嵌入式硬體時，應將 microSD Express 納入介面評估清單。"
+    },
+    {
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "source": "The Verge",
+      "published_at": "2026-12-11T15:51:00+08:00",
+      "summary": "知名掃地機器人新創 Matic 釋出預告，正著手開發一款配備雙臂的小型家用管家機器人。",
+      "keywords": [
+        "家用機器人",
+        "機械臂",
+        "智慧家居",
+        "Edge AI"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "顯示家用機器人正從單純的移動清掃（如吸塵器）升級至具備實體操作能力的雙臂互動裝置，帶動邊緣運算與致動器需求。",
+      "action_suggestion": "追蹤家用機器人硬體架構演進，特別是小型化機械臂與車載邊緣算力的整合方案。"
+    },
+    {
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "source": "The Verge",
+      "published_at": "2026-12-11T13:10:00+08:00",
+      "summary": "微軟推出 Windows 11 全新預設桌布系列，以取代使用五年的 Bloom 經典設計。",
+      "keywords": [
+        "Windows 11",
+        "微軟",
+        "作業系統",
+        "使用者介面"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "純屬作業系統視覺與行銷更新，與硬體研發無實質關聯。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "source": "The Verge",
+      "published_at": "2026-12-11T16:37:00+08:00",
+      "summary": "羅技 Harmony 萬用遙控器因雲端伺服器故障導致連線緩慢或失靈，引發智慧家庭用戶廣泛抱怨。",
+      "keywords": [
+        "智慧家庭",
+        "IoT",
+        "雲端依賴",
+        "硬體維護"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "血淋淋的教訓：過度依賴雲端伺服器的 IoT 硬體，一旦原廠後端出問題將導致產品瞬間癱瘓，凸顯本機備援與 Edge 架構的重要性。",
+      "action_suggestion": "在設計 IoT 與智慧硬體時，務必強化「Local First（本機優先）」控制邏輯，降低對單一雲端伺服器的依賴風險。"
+    },
+    {
+      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+      "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+      "source": "The Verge",
+      "published_at": "2026-12-11T13:02:00+08:00",
+      "summary": "iFixit 拆解 Snap 的 Specs AR 智慧眼鏡發現，由於高度依賴膠水黏合，要在輕巧鏡框內塞入完整運算平台導致維修極度困難。",
+      "keywords": [
+        "AR眼鏡",
+        "機構設計",
+        "iFixit拆解",
+        "可維修性"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "提供極佳的微型化穿戴式裝置（AR 智慧眼鏡）機構與散熱設計參考，突顯極限空間下「高整合度」與「可維修性」之間的兩難。",
+      "action_suggestion": "團隊在進行 AR/VR 或微型穿戴裝置的機構設計時，應參考其空間配置，並提前評估法規（如歐盟維修權）對黏膠工藝的限制。"
+    },
+    {
+      "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+      "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+      "source": "The Verge",
+      "published_at": "2026-12-11T12:23:00+08:00",
+      "summary": "美國國會未能在國防授權法案（NDAA）中偷渡無令狀監聽授權的延長案，FISA 第 702 條續約戰仍在持續。",
+      "keywords": [
+        "資訊安全",
+        "美國國會",
+        "隱私權",
+        "法規政策"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於美國國內法規與隱私權政治角力，對硬體與晶片研發團隊無直接實質影響。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "source": "The Verge",
+      "published_at": "2026-12-11T11:41:00+08:00",
+      "summary": "資安研究員發現國際邊境管制系統漏洞，成功存取多位全球政商名流（如 Sam Altman、Bill Gates）的護照資料。",
+      "keywords": [
+        "資安漏洞",
+        "身份驗證",
+        "邊境系統",
+        "資安防護"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "凸顯大型數位身份與資料庫系統的資安防護漏洞，提醒團隊在開發連網硬體與雲端管理後台時必須嚴格把關資安。",
+      "action_suggestion": "確保團隊內部產品的韌體更新通道與雲端 API 具備高等級的資安滲透測試與防禦機制。"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge",
+      "published_at": "2026-12-10T20:02:00+08:00",
+      "summary": "主打極簡主義的手機品牌（如 Light Phone）透過逐步增加必要功能（如導航、特定實用 App），逐漸找到市場平衡點。",
+      "keywords": [
+        "極簡手機",
+        "穿戴裝置",
+        "產品定義",
+        "使用者體驗"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "對特定垂直領域（Niche Market）硬體的產品定義（Product Definition）與減法設計哲學提供良好借鏡。",
+      "action_suggestion": "在評估專案硬體功能範疇（Scope）時，可參考「極簡化核心功能」的產品定位思維。"
+    },
+    {
+      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
+      "url": "https://hackaday.com/?p=1434146",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者 [Noniv] 製作了一個僅 97 kB、無需安裝即可執行的深海世界網頁互動展示。",
+      "keywords": [
+        "網頁技術",
+        "極致優化",
+        "程式碼瘦身",
+        "創意極客"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "展現了極致的程式碼容量優化技巧，對嵌入式韌體在資源受限（Resource-constrained）環境下的思維有啟發。",
+      "action_suggestion": "作為工程師極致優化精神的參考，無須納入正式研發排程。"
+    },
+    {
+      "title": "Scanning Film Negatives Starts With Tight Color Control",
+      "url": "https://hackaday.com/?p=1434120",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "探討底片負片數位化的核心挑戰，強調數位掃描前的精確色彩控制與校準機制。",
+      "keywords": [
+        "底片掃描",
+        "色彩校準",
+        "影像處理",
+        "硬體改裝"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於小眾硬體改裝與影像工程範疇，對主流嵌入式或晶片研發團隊關聯度低。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+      "url": "https://hackaday.com/?p=1434056",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "寶鋒 DM-32 對講機被研究員透過空中（Over-the-Air）成功破解，可遠端觸發 LED 閃爍、更改螢幕顯示甚至強行發射。",
+      "keywords": [
+        "無線電",
+        "OTA破解",
+        "無線安全",
+        "韌體安全"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "這是一個典型的無線通訊裝置資安翻車案例，凸顯無線射頻（RF）與通訊協定在缺乏嚴格驗證機制下遭受空中攻擊的嚴重風險。",
+      "action_suggestion": "團隊在開發任何具備無線通訊與 OTA 更新功能的嵌入式裝置時，必須嚴加審查通訊協定的加密與防重放（Anti-replay）機制。"
+    },
+    {
+      "title": "An App Store for a Phone that Doesn’t Exist",
+      "url": "https://hackaday.com/?p=1434079",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "社群針對尚未上市的《GTA 6》遊戲背景或虛構世界，探討「不存在的手機」及其虛擬 App Store 的極客創意。",
+      "keywords": [
+        "創客創意",
+        "遊戲文化",
+        "虛擬平台",
+        "Hackaday"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "純屬極客社群的創意趣味發想，對實務硬體研發無直接幫助。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
+      "url": "https://hackaday.com/?p=1434025",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "創客 [Joshua Coleman] 在新加坡尋獲並成功修復上古時代的 22 段泡泡顯示器（Bubble Displays）。",
+      "keywords": [
+        "古董電子零件",
+        "LED顯示器",
+        "硬體修復",
+        "創客"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於電子極客的懷舊修復嗜好，對現代數位硬體設計無直接借鏡價值。",
+      "action_suggestion": "略過。"
+    },
+    {
+      "title": "The MCA Card You Always Wanted",
+      "url": "https://hackaday.com/?p=1434009",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "探討如何利用現代極為便宜且效能強大的微控制器（Microcontroller），打造出超越數十年前桌上型電腦算力的擴充卡。",
+      "keywords": [
+        "微控制器",
+        "MCU",
+        "硬體擴充卡",
+        "嵌入式系統"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "展示了現代低成本 MCU 的強大算力，提醒研發團隊應善用現代高性價比晶片來取代傳統複雜的邏輯電路設計。",
+      "action_suggestion": "在評估系統架構時，多利用現成的高效能低成本 MCU 方案以降低硬體BOM成本並簡化電路板設計。"
+    },
+    {
+      "title": "Hackaday Podcast Episode 398: Nipkow Drum Wristwatch, Snooping on Status LEDs, and Praise for Test Points",
+      "url": "https://hackaday.com/?p=1433949&preview=true&preview_id=1433949",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "Hackaday Podcast 最新一期探討尼普科夫盤手錶、從狀態 LED 監控設備狀態，以及 PCB 測試點的重要性。",
+      "keywords": [
+        "硬體除錯",
+        "PCB設計",
+        "測試點",
+        "Hackaday Podcast"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "強調硬體研發中「Test Points（測試點）」與電路板可測性設計（DFT）的重要性，有助於提升研發階段的除錯效率。",
+      "action_suggestion": "提醒電路板（PCB）設計工程師在 Layout 階段務必保留充足且配置合理的測試點，優化量產測試與韌體除錯流程。"
     }
   ]
 }
