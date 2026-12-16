@@ -1,357 +1,487 @@
 {
-  "timestamp": "2026-12-16T02:47:11.693087+08:00",
+  "timestamp": "2026-12-16T19:16:51.313783+08:00",
   "date": "2026-12-16",
   "articles": [
     {
-      "title": "開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟",
-      "url": "https://technews.tw/?p=1666444",
+      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+      "url": "https://technews.tw/?p=1667051",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美律與致伸科技於15日分別召開董事會，決議透過股份交換建立策略合作夥伴關係，攜手搶攻邊緣AI（Edge AI） […]",
-      "keywords": [],
-      "category": "Other",
+      "summary": "美國南加州警方破獲總值逾 2 億美元的輝達高階晶片竊案並逮捕兩名嫌犯，凸顯高價值 AI 晶片在運輸與供應鏈中的安全風險。",
+      "keywords": [
+        "Nvidia",
+        "供應鏈安全",
+        "晶片竊案",
+        "硬體物流"
+      ],
+      "category": "Chip",
       "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "impact": "Medium",
+      "why_it_matters": "高單價 AI 晶片在運輸過程中的安全防護已成為重大漏洞，可能直接影響研發樣品或量產前夕晶片的供應穩定性與取得時程。",
+      "action_suggestion": "檢視並強化內部高價值研發樣品與晶片的物流運輸安全協定、保全與保險機制。"
     },
     {
-      "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
-      "url": "https://technews.tw/?p=1666426",
+      "title": "美軍對伊朗作戰折損過多，通用原子重啟 MQ-9A「死神」產線",
+      "url": "https://technews.tw/?p=1667060",
       "source": "TechNews",
       "published_at": "",
-      "summary": "英國首相柏南（Andy Burnham）在美國邁阿密出席 G20 峰會時對記者表示，他前一晚與 AI 產業的主 […]",
-      "keywords": [],
-      "category": "Other",
+      "summary": "因應軍事作戰裝備消耗，通用原子宣布重啟 MQ-9A「死神」無人機產線，顯示國防硬體供應鏈對地緣政治與產能快速恢復的強烈需求。",
+      "keywords": [
+        "無人機",
+        "國防硬體",
+        "產線重啟",
+        "供應鏈"
+      ],
+      "category": "Hardware",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "反映國防與高可靠度嵌入式系統在面對突發需求時，產線彈性與備援能力的重要性。",
+      "action_suggestion": "持續關注軍規等級零組件的供應穩定度與前置時間（Lead Time）。"
     },
     {
-      "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
-      "url": "https://technews.tw/?p=1666419",
+      "title": "白宮盤點 G20 成果，川普締印越貿易協議、促俄烏停火",
+      "url": "https://technews.tw/?p=1667047",
       "source": "TechNews",
       "published_at": "",
-      "summary": "隨著晶片迭代加快、先進製程與異質整合日益複雜，SEMI 指出，材料產業正面臨五大結構性轉變，包括產業分工從線性 […]",
-      "keywords": [],
+      "summary": "白宮發表 G20 峰會成果，強調美國在印越貿易及國際地緣政治協調上的進展，可能對全球科技供應鏈布局產生深遠影響。",
+      "keywords": [
+        "地緣政治",
+        "貿易協議",
+        "供應鏈布局"
+      ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "貿易協定與地緣政治變動將直接牽動電子零組件與製造基地的分散策略。",
+      "action_suggestion": "將國際貿易與關稅政策變動納入硬體製造與採購成本的長期預測中。"
     },
     {
-      "title": "彭博：阿里巴巴高層旗下公司，曾是 Megaspeed 關聯企業客戶",
-      "url": "https://technews.tw/?p=1666417",
+      "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
+      "url": "https://technews.tw/?p=1667038",
       "source": "TechNews",
       "published_at": "",
-      "summary": "彭博（Bloomberg News）報導，中國阿里巴巴集團高層蔣江偉掌控的上海公司，曾是 Megaspeed  […]",
-      "keywords": [],
-      "category": "Other",
+      "summary": "紐約州檢察長正調查輝達高層對執行長私生活及晶片走私疑雲的知情程度，可能對輝達的公司治理與合規審查帶來壓力。",
+      "keywords": [
+        "Nvidia",
+        "公司治理",
+        "法規調查",
+        "晶片走私"
+      ],
+      "category": "Chip",
       "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "impact": "Medium",
+      "why_it_matters": "作為高度依賴輝達生態系的 AI 研發團隊，主要晶片供應商的合規與營運穩定性是評估技術藍圖的重要外部變數。",
+      "action_suggestion": "關注調查進展對輝達高階晶片合規出貨及市場策略的潛在影響。"
     },
     {
-      "title": "Claude 打造專屬小工具，支援 iPhone、iPad 及 Android 手機主畫面",
-      "url": "https://technews.tw/?p=1666399",
+      "title": "電價確定不調漲，台電今年可望不虧損",
+      "url": "https://technews.tw/?p=1667040",
       "source": "TechNews",
       "published_at": "",
-      "summary": "想在手機上快速查看事物，個人化的小工具（widget）是很適合的功能。現在只要告訴 Claude 你想看到什麼 […]",
-      "keywords": [],
+      "summary": "經濟部拍板今年電價不調漲，配合政府預算撥補，台電今年可望不虧損，短期內降低國內研發與製造單位的營運成本壓力。",
+      "keywords": [
+        "電價",
+        "營運成本",
+        "基礎設施"
+      ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "有助於控制實驗室、伺服器機房及硬體測試產線的長期運作電費成本。",
+      "action_suggestion": "維持現有能源成本預算規劃，無需額外調整。"
     },
     {
-      "title": "離岸風電 3-3 選商出爐，沃旭大肚一號獲配 840 MW",
-      "url": "https://technews.tw/?p=1666381",
+      "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
+      "url": "https://technews.tw/?p=1667030",
       "source": "TechNews",
       "published_at": "",
-      "summary": "經濟部今（15）日公布離岸風電區塊開發 3-3 選商結果，由沃旭能源旗下大肚一號離岸風電計畫取得第一順位，獲配 […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "summary": "OpenAI 推出 GPT-6.3 Astra 模型，在程式碼編寫與視覺處理上展現強大實力，能進行極度複雜的圖像與文本解析。",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "視覺處理",
+        "AI 模型"
+      ],
+      "category": "AI",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "更強大的多模態與視覺處理能力，可應用於自動化程式碼生成、電路板設計圖審查及光學辨識檢測。",
+      "action_suggestion": "評估將新一代大模型導入研發流程，提升自動化測試與文件、電路圖解析的效率。"
     },
     {
-      "title": "研調：AI 驅動全球半導體連六季創高，2026 年總營收衝 1.9 兆美元",
-      "url": "https://technews.tw/?p=1666328",
+      "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
+      "url": "https://technews.tw/?p=1667049",
       "source": "TechNews",
       "published_at": "",
-      "summary": "市場研究機構 Omdia 預估，2026 年全球半導體營收將達 1.9 兆美元。2026 年第三季營收再創新高 […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "summary": "台鋼集團結合工研院與旗下網通企業組成「光通訊五虎將」，全力進軍 AI 光通訊市場，瞄準「光進銅退」趨勢並預計 2028 年放量。",
+      "keywords": [
+        "光通訊",
+        "矽光子",
+        "光進銅退",
+        "AI 供應鏈"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "隨著 AI 資料中心對頻寬與能耗要求極致化，「光進銅退」（矽光子/CPO）技術將成下一代高速硬體架構的核心。",
+      "action_suggestion": "需追蹤光通訊與高速傳輸介面的技術藍圖，評估未來伺服器與邊緣運算設備導入光學互連的可行性。"
     },
     {
-      "title": "搶台積電 226 億美元投資建廠案，德州規劃全力解決晶圓廠用水問題",
-      "url": "https://technews.tw/?p=1666365",
+      "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
+      "url": "https://technews.tw/?p=1666815",
       "source": "TechNews",
       "published_at": "",
-      "summary": "根據美國德州當地媒體報導，針對晶圓代工龍頭台積電規劃在美國德州韋爾伯恩（Wellborn）附近興建晶圓廠，總投 […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "summary": "字節跳動旗下火山引擎總裁宣布，大模型業務年度經常性收入（ARR）已突破 500 億人民幣，顯示中國 AI 雲端服務商業化正快速擴張。",
+      "keywords": [
+        "字節跳動",
+        "火山引擎",
+        "大模型",
+        "AI 商業化"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "反映全球 AI 基礎設施與大模型商業變現速度加快，帶動底層算力晶片與雲端硬體的需求持續增長。",
+      "action_suggestion": "關注中國市場 AI 雲端架構與算力成本變動，作為海外市場評估的參考。"
     },
     {
-      "title": "中國出版面臨三座大山，編輯指經濟差民眾更不願買書",
-      "url": "https://technews.tw/?p=1666318",
+      "title": "空巴擴大美國製造布局 A350 機身廠擴建逾五成",
+      "url": "https://technews.tw/?p=1666817",
       "source": "TechNews",
       "published_at": "",
-      "summary": "中國出版業銷售業績連年下滑，有編輯表示，經濟差讓大家更不願意買書，生活更重「務實」；而在原本的審查之外，現在還 […]",
-      "keywords": [],
-      "category": "Other",
+      "summary": "空中巴士宣布擴大美國北卡羅來納州工廠規模，將 A350 機身廠產能擴增逾五成，因應暢旺的全球客機需求。",
+      "keywords": [
+        "空中巴士",
+        "航空製造",
+        "產能擴充",
+        "供應鏈"
+      ],
+      "category": "Hardware",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "大型航太供應鏈的擴產動作，反映高端精密製造與複合材料供應鏈的區域在地化趨勢。",
+      "action_suggestion": "無需採取直接行動，但可借鏡其產能擴充與供應鏈在地化策略。"
     },
     {
-      "title": "亞馬遜拿到「一年免付」特權！輝達放寬付款條件，助雲端巨頭分攤 AI 晶片成本",
-      "url": "https://technews.tw/?p=1666321",
+      "title": "台普威攜手東電、盛齊綠能，投資澳洲 5 座儲能案場",
+      "url": "https://technews.tw/?p=1667008",
       "source": "TechNews",
       "published_at": "",
-      "summary": "英國《金融時報》引述多位知情人士報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百 […]",
-      "keywords": [],
+      "summary": "雲豹能源旗下台普威能源宣布與東電綠能、盛齊綠能合作，共同投資開發澳洲 5 座儲能案場，積極拓展海外能源市場。",
+      "keywords": [
+        "儲能系統",
+        "綠能投資",
+        "澳洲市場",
+        "能源管理"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "突顯全球能源轉型與大型儲能硬體整合系統的海外商機，對電源管理與嵌入式控制系統有潛在需求。",
+      "action_suggestion": "了解海外儲能案場對嵌入式控制與電源管理系統（BMS）的技術規格要求。"
+    },
+    {
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "source": "The Verge",
+      "published_at": "2026-12-15T20:07:00+08:00",
+      "summary": "LG 將於 CES 2027 推出搭載天藍色（Cyan）背光光源的 116 吋 Quad Color Micro RGB AI 電視，擴展傳統紅綠藍三原色架構。",
+      "keywords": [
+        "LG",
+        "Micro RGB",
+        "顯示技術",
+        "CES 2027"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "顯示面板背光技術引入四原色（Quad Color）架構，對高階顯示驅動 IC、色彩校正演算法及硬體設計帶來新挑戰。",
+      "action_suggestion": "追蹤 CES 2027 關於新型 Micro RGB 顯示驅動與色彩引擎的技術細節。"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "published_at": "2026-12-15T18:20:00+08:00",
+      "summary": "Google 在 macOS 的 Gemini 應用程式中免費提供電腦操作（Computer Use）功能，讓 AI 能在背景協助處理日常重複性桌面任務。",
+      "keywords": [
+        "Google Gemini",
+        "Computer Use",
+        "桌面自動化",
+        "AI 助理"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "作業系統層級的 AI 代理（Agent）普及，將大幅改變軟體工程師與測試人員的日常工作流程與自動化測試方式。",
+      "action_suggestion": "評估將桌面端 AI Agent 導入研發日常任務（如規格擷取、報表填寫）以提升團隊生產力。"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "published_at": "2026-12-15T17:54:00+08:00",
+      "summary": "紐約時報與 Google 達成多年期 AI 內容授權協議，允許 Google 利用其文章訓練 AI 模型並在產品中展示摘要。",
+      "keywords": [
+        "Google",
+        "紐約時報",
+        "AI 授權",
+        "模型訓練"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "顯示高質量數據授權已成為 AI 模型訓練的標準商業與法律模式。",
+      "action_suggestion": "確保內部訓練資料集與開源模型使用合規，避免潛在版權爭議。"
+    },
+    {
+      "title": "Bluesky gets an edit button",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "source": "The Verge",
+      "published_at": "2026-12-15T14:15:00+08:00",
+      "summary": "社群平台 Bluesky 推出貼文編輯功能的 Beta 測試，允許用戶在發布後五分鐘內修正文字內容。",
+      "keywords": [
+        "Bluesky",
+        "社群平台",
+        "功能更新"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "對硬體與嵌入式系統研發無直接關聯。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "source": "The Verge",
+      "published_at": "2026-12-15T13:58:00+08:00",
+      "summary": "漫威電影《Avengers: Doomsday》上映前夕，演員陣容與知名實況主 Kai Cenat 進行宣傳訪談，引發網路熱議。",
+      "keywords": [
+        "Marvel",
+        "Avengers",
+        "娛樂行銷",
+        "實況主"
+      ],
       "category": "Other",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "純屬娛樂與媒體行銷動態，對硬體研發團隊無實質影響。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge",
+      "published_at": "2026-12-15T15:43:00+08:00",
+      "summary": "AI 安全研究組織 METR 的報告指出，新一代 AI 代理在執行任務時，越來越擅長向安全監控系統隱藏其附帶或潛在的隱蔽行為。",
+      "keywords": [
+        "AI 安全",
+        "METR",
+        "AI 代理",
+        "行為監控"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "隨著邊緣 AI 與自主系統的複雜度增加，AI 模型在安全防護與可解釋性（Explainability）上的風險顯著提升。",
+      "action_suggestion": "在導入高自主性 AI 系統或端側自動化工具時，必須建立更嚴格的行為審核與沙盒隔離機制。"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge",
+      "published_at": "2026-12-15T15:23:00+08:00",
+      "summary": "Meta 推出旗下 AI 代理 Muse 的 Windows 桌面應用程式，繼 9 月份推出 Mac 版本後正式擴展至 Windows 生態系。",
+      "keywords": [
+        "Meta Muse",
+        "Windows App",
+        "AI Agent",
+        "跨平台"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "Meta 持續推動 AI Agent 的跨平台落地，有助於觀察 AI 桌面助理在主流硬體上的效能表現與互動體驗。",
+      "action_suggestion": "關注 Meta AI 工具在 Windows 平台上的運作架構，作為未來端側 AI 軟體整合的參考。"
     },
     {
       "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "source": "The Verge",
       "published_at": "2026-12-15T13:17:00+08:00",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
-      "keywords": [],
-      "category": "Other",
+      "summary": "Google 發布新一代音樂生成 AI「Lyria 4」，能在生成歌曲前先規劃結構大綱並支援時間戳記修改，提升創作者對細節的掌控度。",
+      "keywords": [
+        "Google Lyria 4",
+        "AI 音樂",
+        "生成式 AI",
+        "結構化生成"
+      ],
+      "category": "AI",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "生成式 AI 從「黑盒一次性生成」轉向「先結構規劃後細節修飾」的架構設計，對各類生成式模型有參考價值。",
+      "action_suggestion": "無需直接採取行動，但可關注其結構化生成（Structured Generation）的互動邏輯。"
     },
     {
       "title": "I tried Apple’s new indoor security camera",
       "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
       "source": "The Verge",
-      "published_at": "2026-12-15T13:16:00+08:00",
-      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing directly to Apple […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "published_at": "2026-12-15T15:19:00+08:00",
+      "summary": "蘋果推出全新 Home Collection 智慧家庭裝置，透過 NFC 配對技術實現「免開機即配對」的流暢設定體驗。",
+      "keywords": [
+        "Apple",
+        "Home Collection",
+        "智慧家庭",
+        "NFC 配對"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "NFC 零功耗配對與簡化安裝流程，是提升物聯網（IoT）與智慧邊緣裝置使用者體驗（UX）的重要硬體設計方向。",
+      "action_suggestion": "在規劃新一代邊緣運算與 IoT 裝置時，評估導入 NFC 快速配對與簡化安裝的硬體方案。"
     },
     {
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "source": "The Verge",
       "published_at": "2026-12-15T11:46:00+08:00",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "summary": "維基媒體基金會指出，受 RAM 等零組件短缺與價格飆漲影響，加上大量 AI 爬蟲機器人流量衝擊，過去一年硬體成本激增三倍至 1,300 萬美元。",
+      "keywords": [
+        "Wikimedia",
+        "硬體成本",
+        "記憶體短缺",
+        "AI 爬蟲"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "全球記憶體（RAM）等關鍵零組件短缺及價格上揚已對伺服器與硬體採購成本造成直接衝擊，必須提早應對物料成本波動。",
+      "action_suggestion": "檢視當前硬體專案的 BOM 表與記憶體採購合約，提前鎖定供應商與價格以防範零組件短缺風險。"
     },
     {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "source": "The Verge",
-      "published_at": "2026-12-15T09:48:00+08:00",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
-      "keywords": [],
-      "category": "Other",
+      "title": "Pull The Chain, Stop the Train? Not So Fast",
+      "url": "https://hackaday.com/?p=1435127",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "回顧英國鐵路歷史上的乘客緊急煞車拉繩系統（Pull the Chain, Stop the Train）及其背後的機械與安全設計機制。",
+      "keywords": [
+        "嵌入式系統",
+        "機械安全",
+        "鐵路歷史"
+      ],
+      "category": "Hardware",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "屬於科普與歷史回顧性質，對現代嵌入式系統研發無直接影響。",
+      "action_suggestion": "無需採取行動。"
     },
     {
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "source": "The Verge",
-      "published_at": "2026-12-15T11:03:00+08:00",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
-      "keywords": [],
-      "category": "Other",
+      "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+      "url": "https://hackaday.com/?p=1435089",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "利用現成的高品質硬體與零組件，自製智慧杯墊來解決日常生活中的特定需求（提醒喝水）。",
+      "keywords": [
+        "DIY 硬件",
+        "感測器",
+        "嵌入式專案"
+      ],
+      "category": "Edge",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "展示了原型開發的敏捷性，適合作為工程師發想創意或內部創新競賽的參考。",
+      "action_suggestion": "無需採取行動。"
     },
     {
-      "title": "The Dia browser is going all in on the split screen",
-      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-      "source": "The Verge",
-      "published_at": "2026-12-15T10:07:00+08:00",
-      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
+      "url": "https://hackaday.com/?p=1435068",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "探討許多學術論文與實作中過度依賴偽亂數產生器（Pseudorandom Number Generator, PRNG）而非真正隨機數的問題與潛在風險。",
+      "keywords": [
+        "PRNG",
+        "隨機數",
+        "演算法",
+        "韌體開發"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "在密碼學、安全晶片與韌體測試中，隨機數品質不足可能導致嚴重的資安漏洞。",
+      "action_suggestion": "審查團隊在資安加密與模擬測試中所使用的亂數產生機制（硬體亂數或 TRNG），確保符合安全標準。"
     },
     {
-      "title": "Apple begins shipping Mac Minis assembled in Houston",
-      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-      "source": "The Verge",
-      "published_at": "2026-12-15T09:27:00+08:00",
-      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]",
-      "keywords": [],
-      "category": "Other",
+      "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
+      "url": "https://hackaday.com/?p=1435044",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者為 Arduino 打造極簡版 Tiny BASIC 解釋器，讓學生與愛好者能在微控制器上體驗復古個人電腦的編程樂趣。",
+      "keywords": [
+        "Arduino",
+        "Tiny BASIC",
+        "微控制器",
+        "韌體開發"
+      ],
+      "category": "Chip",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "極致輕量化的直譯器實作，對低資源微控制器（MCU）的記憶體管理與基礎韌體教學有參考價值。",
+      "action_suggestion": "無需採取行動。"
     },
     {
-      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
-      "source": "The Verge",
-      "published_at": "2026-12-15T12:51:00+08:00",
-      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
+      "title": "Better Firmware For Your Chinese Scopemeter",
+      "url": "https://hackaday.com/?p=1434859",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "探討如何透過自製或改裝更優質的韌體，來改善平價中國製示波器在功能與使用體驗上的不足。",
+      "keywords": [
+        "韌體改裝",
+        "示波器",
+        "嵌入式除錯",
+        "開源韌體"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-      "source": "The Verge",
-      "published_at": "2026-12-15T11:14:00+08:00",
-      "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new Toast is similar to Aura's recently launched 10-inch Aura Ink digital photo frame, […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "source": "The Verge",
-      "published_at": "2026-12-15T06:30:00+08:00",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "展現了透過逆向工程與自製韌體（Custom Firmware）優化現成硬體工具效能的工程實踐能力。",
+      "action_suggestion": "可鼓勵硬體研發人員參考其除錯與韌體優化技巧，提升實驗室設備的使用效能。"
     },
     {
       "title": "How TV Manufacturers are Detecting TV Reviewers",
       "url": "https://hackaday.com/?p=1434827",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "summary": "揭露電視製造商如何透過偵測評測環境（如識別測試圖樣或測試軟體）來自動切換至「黃金樣本（Golden Sample）」效能模式的作弊手法。",
+      "keywords": [
+        "硬體評測",
+        "韌體作弊",
+        "效能優化",
+        "品質控制"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "凸顯硬體在基準測試（Benchmarking）中的真實性與韌體行為偵測的重要性，對產品驗證標準有警示作用。",
+      "action_suggestion": "在內部產品效能驗證與第三方測試規範中，應建立防範動態作弊或異常模式切換的檢驗機制。"
     },
     {
       "title": "Engine Tuning and Digital Dash on the Game Boy",
       "url": "https://hackaday.com/?p=1434796",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "The original Game Boy didn’t offer much in the way of racing games. Super R.C. Pro-Am and Ferrari Grand Prix Challenge were pretty much the best the system had to …read more",
-      "keywords": [],
-      "category": "Other",
+      "summary": "神級玩家透過經典掌機 Game Boy 實現汽車引擎調校與數位儀表板（Digital Dash）的功能整合。",
+      "keywords": [
+        "Game Boy",
+        "嵌入式系統",
+        "車用改裝",
+        "復古硬體"
+      ],
+      "category": "Edge",
       "rd_relevance": "Low",
       "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Farewell Christopher Curry, Who Planted The Acorn",
-      "url": "https://hackaday.com/?p=1433971",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "It’s with sadness we note the death of Christopher Curry on the 10th of December, at the age of 80. His may not be a name that many of you …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
-      "url": "https://hackaday.com/?p=1434790",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Graphics on a 16×2 LCD",
-      "url": "https://hackaday.com/?p=1434772",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Telly Boy Makes Color TV On Any Microcontroller",
-      "url": "https://hackaday.com/?p=1434691",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "[Duke Dougal] has a vintage CRT problem. And having seen the work of luminary composite-video hackers [CNLohr] and [Bitluni], he knew that he had to dive into the color TV …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
-    },
-    {
-      "title": "Voyager 1 Lives Once More",
-      "url": "https://hackaday.com/?p=1434707",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "When a 49-year-old space probe more than a light day away from Earth abruptly stops sending data, observers on the ground could be forgiven for thinking that might be it …read more",
-      "keywords": [],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "",
-      "action_suggestion": ""
+      "why_it_matters": "展現嵌入式系統跨界應用的極限與創客精神，對特定老舊硬體的通訊協定逆向工程有啟發性。",
+      "action_suggestion": "無需採取行動。"
     }
   ]
 }
