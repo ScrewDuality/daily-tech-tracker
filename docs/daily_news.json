@@ -1,96 +1,120 @@
 {
-  "timestamp": "2026-12-18T12:23:16.375839+08:00",
-  "date": "2026-12-18",
+  "timestamp": "2026-12-19T12:17:37.005318+08:00",
+  "date": "2026-12-19",
   "articles": [
     {
-      "title": "美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓",
-      "url": "https://technews.tw/?p=1668152",
+      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+      "url": "https://technews.tw/?p=1668459",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美光指出出口管制與中國消費需求疲弱，導致記憶體晶片市場持續承壓。",
+      "summary": "OpenAI 更新 ChatGPT 語音功能，推出 GPT-Live-1.2，支援在聆聽與說話的同時處理相機即時影像或螢幕畫面。",
       "keywords": [
-        "美光",
-        "記憶體",
-        "晶片市場",
-        "出口管制"
-      ],
-      "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "記憶體供應鏈波動與地緣政治管制直接影響硬體成本與BOM表規劃。",
-      "action_suggestion": "評估供應鏈風險，尋找備用記憶體料源與價格對沖策略。"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "published_at": "2026-12-17T21:01:00+08:00",
-      "summary": "Meta 規劃的大型 AI 資料中心面臨嚴苛的電力基礎設施挑戰，凸顯 AI 對能源的龐大需求。",
-      "keywords": [
-        "Meta",
-        "資料中心",
-        "AI能源",
-        "基礎設施"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Low",
-      "impact": "Medium",
-      "why_it_matters": "大型 AI 算力基礎設施的電力瓶頸將影響整體產業的擴展速度與成本結構。",
-      "action_suggestion": "追蹤高功耗 AI 伺服器的散熱與電源管理技術發展。"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge",
-      "published_at": "2026-12-17T16:56:00+08:00",
-      "summary": "美國商務部長在參議院聽證會上面對先進輝達晶片走私問題遭到跨黨派嚴厲質詢。",
-      "keywords": [
-        "晶片出口管制",
-        "商務部",
-        "輝達",
-        "地緣政治"
-      ],
-      "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "高階晶片出口管制與走私查緝將持續牽動全球半導體供應鏈與合規要求。",
-      "action_suggestion": "確核團隊在先進半導體與 AI 晶片採購上的合規性與風險評估。"
-    },
-    {
-      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
-      "url": "https://hackaday.com/?p=1435634",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "ESP32 透過軟體定義無線電（SDR）技術突破進入 LTE 頻段，引發開發者關注。",
-      "keywords": [
-        "ESP32",
-        "SDR",
-        "LTE",
-        "嵌入式系統"
+        "OpenAI",
+        "GPT-Live",
+        "AI 終端",
+        "語音互動",
+        "即時多模態"
       ],
       "category": "Edge",
       "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "展示了低成本物聯網晶片在無線通訊領域的潛在擴充性與技術邊界。",
-      "action_suggestion": "需追蹤技術路線，評估低成本 MCU 在邊緣通訊應用的可行性。"
+      "impact": "High",
+      "why_it_matters": "多模態即時互動（語音+視覺）將成為下一代智慧終端與嵌入式裝置的標準規格，對邊緣端運算與即時串流處理提出更高要求。",
+      "action_suggestion": "需評估邊緣裝置在執行低延遲多模態語音視覺互動時的硬體算力需求與架構可行性。"
     },
     {
-      "title": "A Versatile Keyboard Firmware Written In Rust",
-      "url": "https://hackaday.com/?p=1435483",
+      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+      "url": "https://technews.tw/?p=1668439",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "受美國出口管制影響，華為 AI 晶片擴產面臨高頻寬記憶體（HBM）瓶頸，甚至要求客戶自備記憶體。",
+      "keywords": [
+        "HBM",
+        "記憶體瓶頸",
+        "晶片設計",
+        "供應鏈風險",
+        "AI 晶片"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "反映出高階 AI 晶片供應鏈中 HBM 資源極度稀缺且受地緣政治強烈影響，將直接衝擊整體伺服器與高算力硬體的交期與成本。",
+      "action_suggestion": "應密切監控 HBM 與先進封裝供應鏈的價格波動與供貨風險，並評估替代記憶體方案。"
+    },
+    {
+      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
+      "url": "https://technews.tw/?p=1668449",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "中國大型科技廠要求重新談判記憶體長約，顯示記憶體市場供需動態與韓系大廠優勢正遭遇變數。",
+      "keywords": [
+        "記憶體",
+        "供應鏈",
+        "長約談判",
+        "半導體",
+        "總體經濟"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "記憶體合約價與供需關係的變動，將直接影響硬體產品的BOM成本預估與庫存策略。",
+      "action_suggestion": "採購與硬體成本團隊需追蹤記憶體市場價格走勢，彈性調整採購合約與備料策略。"
+    },
+    {
+      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+      "url": "https://technews.tw/?p=1667665",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "技嘉啟用土城 AI 算力中心，推出 GB300 新機台，顯示高階 AI 伺服器與商用算力需求持續滿載。",
+      "keywords": [
+        "AI 伺服器",
+        "GB300",
+        "算力中心",
+        "硬體研發",
+        "NVIDIA"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "新一代高階 AI 伺服器（如 GB300 架構）的落地，代表資料中心硬體正加速迭代，對散熱、電源及高速傳輸設計帶來新指標。",
+      "action_suggestion": "持續關注次世代 AI 伺服器硬體架構（如液冷散熱、高功率電源）的技術發展趨勢。"
+    },
+    {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source": "The Verge",
+      "published_at": "2026-12-18T09:18:00+08:00",
+      "summary": "洩漏規格顯示 Google Pixel 11a 將搭載升級版的 Tensor G6 處理器並提升續航力。",
+      "keywords": [
+        "Google Pixel",
+        "Tensor G6",
+        "處理器",
+        "AI 終端",
+        "行動晶片"
+      ],
+      "category": "Chip",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "中階 AI 手機晶片的能效比與算力持續優化，為邊緣 AI 裝置的性價比提供了市場參考基準。",
+      "action_suggestion": "作為邊緣 AI 晶片能效優化與軟硬體協同設計的參考案例進行追蹤。"
+    },
+    {
+      "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+      "url": "https://hackaday.com/?p=1435725",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "一款以 Rust 語言編寫的通用鍵盤韌體展現了高可攜性與現代化嵌入式開發實踐。",
+      "summary": "本週安全通報指出聯發科 Wi-Fi 晶片存有漏洞，允許範圍內的設備在無密碼下連線。",
       "keywords": [
-        "Rust",
-        "韌體",
-        "嵌入式開發",
-        "MCU"
+        "資訊安全",
+        "MediaTek",
+        "Wi-Fi 漏洞",
+        "韌體安全",
+        "嵌入式系統"
       ],
       "category": "Software",
       "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "Rust 在嵌入式與韌體開發中的應用日益成熟，有助於提升系統安全性與記憶體安全。",
-      "action_suggestion": "評估將 Rust 引入現有嵌入式韌體開發專案的可行性。"
+      "impact": "High",
+      "why_it_matters": "無線通訊晶片的資安漏洞直接威脅聯網嵌入式設備的安全性，突顯韌體驗證與供應商安全稽核的重要性。",
+      "action_suggestion": "團隊需立即檢視產品線中所使用的無線通訊模組與晶片，確認是否受相關資安漏洞影響並準備修補。"
     }
   ]
 }
