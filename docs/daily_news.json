@@ -1,120 +1,479 @@
 {
-  "timestamp": "2026-12-19T12:17:37.005318+08:00",
-  "date": "2026-12-19",
+  "timestamp": "2026-12-20T11:59:32.831041+08:00",
+  "date": "2026-12-20",
   "articles": [
     {
-      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
-      "url": "https://technews.tw/?p=1668459",
+      "title": "替 AI 打造一個 Google，新創 Exa 靠不賣廣告、預測下一個連結搶占搜尋新戰場",
+      "url": "https://technews.tw/?p=1668088",
       "source": "TechNews",
       "published_at": "",
-      "summary": "OpenAI 更新 ChatGPT 語音功能，推出 GPT-Live-1.2，支援在聆聽與說話的同時處理相機即時影像或螢幕畫面。",
+      "summary": "AI 搜尋新創 Exa Labs 獲得 5 億美元融資，主打不賣廣告並以預測連結的方式開創 AI 搜尋新戰場。",
       "keywords": [
-        "OpenAI",
-        "GPT-Live",
-        "AI 終端",
-        "語音互動",
-        "即時多模態"
+        "AI搜尋",
+        "新創",
+        "LLM",
+        "資料檢索"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "反映出 AI 時代的資訊檢索與知識庫建構方式正在轉變，對開發智慧代理與工具調用（Tool Use）時的底層搜尋API選擇具有參考價值。",
+      "action_suggestion": "持續追蹤新型態 AI 搜尋與檢索技術的 API 應用，評估是否能整合至內部知識管理或具備檢索增強生成（RAG）的系統中。"
+    },
+    {
+      "title": "擔心 AI 失控也要先有退路？灣區 AI 從業者搶購高隱私避難所豪宅",
+      "url": "https://technews.tw/?p=1664928",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "舊金山灣區由 AI 財富推動，帶動當地高隱私豪宅與避難所設施的搶購熱潮。",
+      "keywords": [
+        "AI趨勢",
+        "矽谷",
+        "社會觀察"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於產業周邊的社會現象與資本流向觀察，對直接的硬體研發或晶片設計無實質技術影響。",
+      "action_suggestion": "無需採取具體行動，列為產業花絮參考即可。"
+    },
+    {
+      "title": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
+      "url": "https://technews.tw/?p=1667666",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Meta AI 代理服務 Muse 登台並獲多家夥伴支持，但部分電商選擇封鎖 AI 代購以保護自身商業權益。",
+      "keywords": [
+        "AI代理",
+        "Meta",
+        "電商",
+        "API安全"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "AI 代理（AI Agents）正快速滲透各產業，企業對於自動化代理存取內部系統的資安防護與授權邊界成為新課題。",
+      "action_suggestion": "在開發內部或對外 API 與嵌入式服務時，應提早規劃嚴格的身份驗證、流量控管與防禦 AI 自動化爬蟲的機制。"
+    },
+    {
+      "title": "Anthropic 發布受 Rust 啟發的程式語言 Rattle，可形式化驗證程式碼直到機器碼層級",
+      "url": "https://technews.tw/?p=1668499",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "Anthropic 開源程式語言 Rattle，允許開發者與 AI 以數學方法進行機器碼層級的形式化驗證。",
+      "keywords": [
+        "程式語言",
+        "形式化驗證",
+        "Anthropic",
+        "系統安全"
+      ],
+      "category": "Software",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "對於需要高可靠度的嵌入式系統、軔體開發與晶片底層邏輯驗證，形式化驗證能大幅提升安全性並減少底層 Bug。",
+      "action_suggestion": "指派資深軟體研發人員研究 Rattle 語言及其形式化驗證能力，評估未來是否能應用於高安全需求的嵌入式韌體開發。"
+    },
+    {
+      "title": "公司英文名列入美國出口管制名單，智邦重訊提 4 點釋疑",
+      "url": "https://technews.tw/?p=1668495",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美國商務部擴大出口管制實體清單，網通廠智邦等台灣實體遭列入，公司發布重訊釋疑。",
+      "keywords": [
+        "出口管制",
+        "供應鏈",
+        "網通",
+        "地緣政治"
+      ],
+      "category": "Other",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "地緣政治與美中科技戰持續升溫，直接牽動台灣網通與硬體供應鏈的合規風險與元件採購。",
+      "action_suggestion": "立即全面清查團隊目前使用的網通晶片、零組件及其供應商名單，評估潛在的出口管制與斷鏈風險，並準備替代方案。"
+    },
+    {
+      "title": "記憶體漲價衝擊 PC 買氣！宏碁陳俊聖：筆電短期難降價，消化近千億存貨成當務之急",
+      "url": "https://technews.tw/?p=1668090",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "受記憶體與固態硬碟漲價影響，PC 終端買氣受阻，消化高庫存成為供應鏈當務之急。",
+      "keywords": [
+        "記憶體漲價",
+        "PC",
+        "供應鏈",
+        "庫存管理"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "記憶體與儲存元件成本波動將直接影響硬體產品的 BOM 成本定價與毛利率，需審慎規劃產品成本結構。",
+      "action_suggestion": "與採購部門密切合作，監控 DRAM/NAND 價格走勢，並在硬體設計階段優化記憶體容量配置或尋求多源供應。"
+    },
+    {
+      "title": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
+      "url": "https://technews.tw/?p=1662108",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "新創公司 SNX 結合 AI 與去中心化技術打造軌道網路，並自建美國地面站。",
+      "keywords": [
+        "衛星通訊",
+        "AI",
+        "地面站",
+        "軌道網路"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於前瞻性衛星與通訊基礎建設，對現階段主流消費性或工業級嵌入式硬體研發關聯較低。",
+      "action_suggestion": "列為遠端通訊與邊緣網路的長期技術趨勢參考。"
+    },
+    {
+      "title": "台股鬼故事變多時，指數就可能超跌！富邦投顧喊明年上 5 萬 5，怎麼選股一表看",
+      "url": "https://technews.tw/?p=1666870",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "富邦投顧看好明年總體經濟由緊轉鬆及 AI 投資效益，預期台股表現並提供選股方向。",
+      "keywords": [
+        "總體經濟",
+        "AI投資",
+        "股市展望"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "提供總體市場與資金動能的宏觀視角，有助於理解整體科技產業的資本支出意願。",
+      "action_suggestion": "作為團隊年度預算與投資規劃的外部總體經濟參考。"
+    },
+    {
+      "title": "宇宙 22 億歲時就已成形，天文學家確認目前已知最遙遠的大質量星系團",
+      "url": "https://technews.tw/?p=1667001",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "天文學家透過觀測確認了宇宙早期形成的大質量星系團結構。",
+      "keywords": [
+        "天文學",
+        "基礎科學"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "純基礎科學研究，與商業硬體研發或嵌入式系統無直接關聯。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "為何女性普遍比男性長壽？大型研究曝新線索：血中酪胺酸偏高恐讓男性少活 0.91 年",
+      "url": "https://technews.tw/?p=1660086",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "大型基因與血液分析研究發現血液中酪胺酸濃度與男性預期壽命的關聯性。",
+      "keywords": [
+        "生醫研究",
+        "健康科學"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於生醫與基因學領域研究，與硬體工程無涉。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published_at": "2026-12-19T19:06:00+08:00",
+      "summary": "年度 AI 回顧探討了 AI 從聊天機器人轉向代理（Agents）的關鍵轉折，以及隨之而來的社會大眾反彈。",
+      "keywords": [
+        "AI代理",
+        "產業趨勢",
+        "年度回顧"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "標誌著 AI 應用正式進入 Agent 時代，對於軟硬體整合系統的互動邏輯與用戶體驗設計有指導意義。",
+      "action_suggestion": "在產品規劃中，思考如何將 Agent 概念融入智慧硬體的使用者互動流程中。"
+    },
+    {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "published_at": "2026-12-18T19:03:00+08:00",
+      "summary": "測試網站 Rtings 發現多家電視大廠（如三星、海信、TCL、LG）的韌體中存在針對測試機構優化的作弊嫌疑。",
+      "keywords": [
+        "韌體優化",
+        "效能測試",
+        "顯示器",
+        "合規"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "突顯出硬體與韌體研發在面對第三方權威測試時的合規性與誠信風險，避免內部韌體開發出現針對特定 Benchmark 的特化行為而引發公關危機。",
+      "action_suggestion": "檢視內部硬體效能測試與 Benchmark 的標準作業流程，確保韌體行為真實反映日常使用效能。"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published_at": "2026-12-19T13:42:00+08:00",
+      "summary": "科技媒體盤點 2026 年度最佳科技產品與工具推薦清單。",
+      "keywords": [
+        "科技產品",
+        "趨勢觀察"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "消費性電子產品趨勢的綜合整理，可作為產品外觀與功能設計的參考。",
+      "action_suggestion": "作為團隊日常科技視野拓展的閱讀材料。"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "published_at": "2026-12-18T18:47:00+08:00",
+      "summary": "Google 筆電設備正式支援完整的桌面級 Linux 應用程式，解決了過去行動端瀏覽器的功能侷限。",
+      "keywords": [
+        "Linux",
+        "ChromeOS",
+        "桌面應用",
+        "開發環境"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "擴展了輕量化裝置上的開發與執行能力，對於邊緣運算與輕量化工作站的佈署提供更多可能性。",
+      "action_suggestion": "評估在輕量級邊緣運算設備上導入 Linux 容器化應用的可行性。"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "published_at": "2026-12-18T18:04:00+08:00",
+      "summary": "OpenAI 將具備強大即時互動能力的 Skydive 語音控制模式擴展至 Windows 桌面端，並開放更多平價方案存取。",
+      "keywords": [
+        "語音控制",
+        "ChatGPT",
+        "Windows",
+        "AI終端"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "即時多模態語音互動正在成為主流作業系統的標準配備，對開發具備語音互動介面的 AI 終端裝置帶來示範效應。",
+      "action_suggestion": "追蹤即時語音大模型的端側落地技術，評估未來智慧硬體加入原生即時語音互動的技術門檻。"
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "source": "The Verge",
+      "published_at": "2026-12-19T09:56:00+08:00",
+      "summary": "外媒對 Snap 最新款擴增實境（AR）智慧眼鏡給予慘淡評價，指出其定位模糊且缺乏強大實用性。",
+      "keywords": [
+        "AR眼鏡",
+        "智慧穿戴",
+        "使用者體驗",
+        "Snap"
       ],
       "category": "Edge",
       "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "多模態即時互動（語音+視覺）將成為下一代智慧終端與嵌入式裝置的標準規格，對邊緣端運算與即時串流處理提出更高要求。",
-      "action_suggestion": "需評估邊緣裝置在執行低延遲多模態語音視覺互動時的硬體算力需求與架構可行性。"
-    },
-    {
-      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
-      "url": "https://technews.tw/?p=1668439",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "受美國出口管制影響，華為 AI 晶片擴產面臨高頻寬記憶體（HBM）瓶頸，甚至要求客戶自備記憶體。",
-      "keywords": [
-        "HBM",
-        "記憶體瓶頸",
-        "晶片設計",
-        "供應鏈風險",
-        "AI 晶片"
-      ],
-      "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "反映出高階 AI 晶片供應鏈中 HBM 資源極度稀缺且受地緣政治強烈影響，將直接衝擊整體伺服器與高算力硬體的交期與成本。",
-      "action_suggestion": "應密切監控 HBM 與先進封裝供應鏈的價格波動與供貨風險，並評估替代記憶體方案。"
-    },
-    {
-      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
-      "url": "https://technews.tw/?p=1668449",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "中國大型科技廠要求重新談判記憶體長約，顯示記憶體市場供需動態與韓系大廠優勢正遭遇變數。",
-      "keywords": [
-        "記憶體",
-        "供應鏈",
-        "長約談判",
-        "半導體",
-        "總體經濟"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "記憶體合約價與供需關係的變動，將直接影響硬體產品的BOM成本預估與庫存策略。",
-      "action_suggestion": "採購與硬體成本團隊需追蹤記憶體市場價格走勢，彈性調整採購合約與備料策略。"
-    },
-    {
-      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
-      "url": "https://technews.tw/?p=1667665",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "技嘉啟用土城 AI 算力中心，推出 GB300 新機台，顯示高階 AI 伺服器與商用算力需求持續滿載。",
-      "keywords": [
-        "AI 伺服器",
-        "GB300",
-        "算力中心",
-        "硬體研發",
-        "NVIDIA"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "新一代高階 AI 伺服器（如 GB300 架構）的落地，代表資料中心硬體正加速迭代，對散熱、電源及高速傳輸設計帶來新指標。",
-      "action_suggestion": "持續關注次世代 AI 伺服器硬體架構（如液冷散熱、高功率電源）的技術發展趨勢。"
+      "why_it_matters": "AR 智慧眼鏡在輕量化、功耗控制與實際應用場景（Use Case）上仍面臨嚴峻挑戰，為團隊開發 AR/XR 產品提供重要的失敗借鏡。",
+      "action_suggestion": "在評估 AR 或穿戴式硬體專案時，應高度關注「殺手級應用（Killer App）」與續航、重量的平衡，避免陷入技術導向而忽略真實市場需求。"
     },
     {
       "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
       "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
       "source": "The Verge",
       "published_at": "2026-12-18T09:18:00+08:00",
-      "summary": "洩漏規格顯示 Google Pixel 11a 將搭載升級版的 Tensor G6 處理器並提升續航力。",
+      "summary": "零售商洩漏 Google Pixel 11a 將搭載 Tensor G6 處理器，並大幅提升處理效能與電池續航力。",
       "keywords": [
         "Google Pixel",
         "Tensor G6",
-        "處理器",
-        "AI 終端",
-        "行動晶片"
+        "行動晶片",
+        "續航力"
       ],
       "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "中階 AI 手機晶片的能效比與算力持續優化，為邊緣 AI 裝置的性價比提供了市場參考基準。",
-      "action_suggestion": "作為邊緣 AI 晶片能效優化與軟硬體協同設計的參考案例進行追蹤。"
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "展示了行動端處理器在製程與能效比（Performance per Watt）上的最新進展，對評估手機級別的邊緣 AI 算力有參考價值。",
+      "action_suggestion": "持續追蹤主流手機晶片（如 Tensor、Snapdragon）在邊緣 AI 運算與功耗控制上的架構演進。"
     },
     {
-      "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
-      "url": "https://hackaday.com/?p=1435725",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "本週安全通報指出聯發科 Wi-Fi 晶片存有漏洞，允許範圍內的設備在無密碼下連線。",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "source": "The Verge",
+      "published_at": "2026-12-15T17:49:00+08:00",
+      "summary": "探討 2026 年智慧電視產業利用自動內容識別（ACR）技術收集用戶觀看數據所引發的嚴重隱私爭議。",
       "keywords": [
-        "資訊安全",
-        "MediaTek",
-        "Wi-Fi 漏洞",
-        "韌體安全",
-        "嵌入式系統"
+        "智慧電視",
+        "資料隱私",
+        "ACR",
+        "資安合規"
       ],
       "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "隨著聯網設備全面收集用戶行為數據，隱私法規（如 GDPR、CCPA）的合規性成為硬體產品能否進入歐美市場的關鍵。",
+      "action_suggestion": "確保團隊在開發具備資料收集或監測功能的聯網硬體時，落實嚴格的「隱私由設計（Privacy by Design）」原則與明確的用戶知情同意機制。"
+    },
+    {
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source": "The Verge",
+      "published_at": "2026-12-18T06:55:00+08:00",
+      "summary": "網通大廠 TP-Link 為因應美國對中國路由器的禁令，將美國子公司更名為 Arqorem 並承諾在地投資研發。",
+      "keywords": [
+        "TP-Link",
+        "網通禁令",
+        "供應鏈重組",
+        "美國市場"
+      ],
+      "category": "Hardware",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "無線通訊晶片的資安漏洞直接威脅聯網嵌入式設備的安全性，突顯韌體驗證與供應商安全稽核的重要性。",
-      "action_suggestion": "團隊需立即檢視產品線中所使用的無線通訊模組與晶片，確認是否受相關資安漏洞影響並準備修補。"
+      "why_it_matters": "突顯出硬體與網通設備在地緣政治下的供應鏈隔離與品牌重組壓力，對所有外銷美國的硬體製造商都是警惕。",
+      "action_suggestion": "檢視產品的供應鏈來源、股權結構與品牌佈局，評估是否需要採取供應鏈「去中化」或在地化生產以符合美方合規要求。"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "published_at": "2026-12-17T21:01:00+08:00",
+      "summary": "Meta 規劃的大型 AI 資料中心需新建多座天然氣發電廠，考驗美國國會的新環評與審批法律，並面臨電費成本爭議。",
+      "keywords": [
+        "AI資料中心",
+        "電力供應",
+        "永續能源",
+        "Meta"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "AI 算力擴張造成的電力與基礎設施瓶頸已從晶片延伸至發電與電網端，直接影響大型 AI 基礎建設的佈署速度與成本。",
+      "action_suggestion": "在規劃高效能邊緣伺服器或資料中心硬體方案時，必須將「能效比（PUE）」與電力供應穩定性列為核心評估指標。"
+    },
+    {
+      "title": "Useless Box Finds Its Purpose as Xmas Decor",
+      "url": "https://hackaday.com/?p=1458904",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "電子愛好者將經典的「無用盒（Useless Box）」改造為充滿節慶氣氛的聖誕裝飾。",
+      "keywords": [
+        "Maker",
+        "嵌入式DIY",
+        "微控制器"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於社群 Maker 的創意手作與開源電子專案，偏向趣味性質。",
+      "action_suggestion": "可作為團隊內部創新創客活動或激發創意發想的輕鬆讀物。"
+    },
+    {
+      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+      "url": "https://hackaday.com/?p=1458964",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者利用消費級硬體成功架設私有、自架的 5G 蜂巢式網路。",
+      "keywords": [
+        "5G",
+        "私有網路",
+        "軟體定義無線電",
+        "SDR"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "展示了利用低成本消費級硬體實現專網（Private 5G）的可行性，對於工業物聯網（IIoT）與封閉場域通訊測試提供低成本的實作參考。",
+      "action_suggestion": "鼓勵研發團隊利用開源工具（如 Open5GS 等）評估建置內部低成本 5G 測試專網的可能性，以利智慧工廠或邊緣裝置的無線通訊驗證。"
+    },
+    {
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "url": "https://hackaday.com/?p=1458881",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "創作者利用類神經網路訓練繪圖機器人，模擬出高度個人化的獨特筆跡。",
+      "keywords": [
+        "類神經網路",
+        "機器人",
+        "邊緣AI",
+        "自動化"
+      ],
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "結合邊緣運算、機械控制與深度學習的經典應用案例，展示了 AI 模型在精細化機械手臂控制上的應用潛力。",
+      "action_suggestion": "作為團隊內部探索 AI 與精確機構控制結合（Edge AI + Motion Control）的趣味案例參考。"
+    },
+    {
+      "title": "Your First Animatronics",
+      "url": "https://hackaday.com/?p=1458871",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "介紹如何使用基礎電子與機構元件製作第一個具備擬人化互動的動態模型（Animatronics）。",
+      "keywords": [
+        "機構設計",
+        "嵌入式控制",
+        "動態模型"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "偏向基礎機構與伺服馬達控制的 Maker 教學，對高階硬體研發團隊幫助有限。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "Making an Electron Source for your DIY Electron Microscope",
+      "url": "https://hackaday.com/?p=1455338",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "詳細介紹如何在業餘條件下自製電子顯微鏡所需的電子源（Electron Source）與真空系統。",
+      "keywords": [
+        "電子顯微鏡",
+        "高壓真空",
+        "實驗硬體"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "高度極端的硬體 DIY 與實驗物理範疇，與當前主流嵌入式系統或晶片研發無直接交集。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+      "url": "https://hackaday.com/?p=1450633",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者成功將開源遊戲引擎 Godot 移植到經典遊戲主機 Nintendo Wii 上。",
+      "keywords": [
+        "Godot",
+        "遊戲引擎",
+        "任天堂Wii",
+        "跨平台移植"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "展現了強大的底層跨平台移植能力與對老舊嵌入式/遊戲硬體的逆向工程技術。",
+      "action_suggestion": "可作為軟體團隊在進行底層系統移植、記憶體優化與硬體驅動適配時的技術能力參考。"
+    },
+    {
+      "title": "A Festive Ring Accelerator for the Holidays",
+      "url": "https://hackaday.com/?p=1439424",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "利用電磁學原理在節慶期間自製環形加速器（Ring Accelerator）的趣味專案。",
+      "keywords": [
+        "電磁學",
+        "硬體DIY",
+        "加速器"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "純屬電磁學原理的趣味展示專案。",
+      "action_suggestion": "無需採取行動。"
     }
   ]
 }
