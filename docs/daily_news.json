@@ -1,132 +1,493 @@
 {
-  "timestamp": "2026-12-23T13:08:59.473125+08:00",
-  "date": "2026-12-23",
+  "timestamp": "2026-12-24T13:15:37.056647+08:00",
+  "date": "2026-12-24",
   "articles": [
     {
-      "title": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
-      "url": "https://technews.tw/?p=1669975",
+      "title": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
+      "url": "https://technews.tw/?p=1670662",
       "source": "TechNews",
       "published_at": "",
-      "summary": "市場研究機構預估 2035 年全球實體 AI 與機器人裝置出貨量將突破 3,500 萬台，實體 AI 將成為未來趨勢。",
+      "summary": "OpenAI 執行長奧特曼呼籲美國成立聯邦機關監管 AI，並主張對「災難性系統」設置能力上限。",
       "keywords": [
-        "實體AI",
-        "機器人",
-        "邊緣運算",
-        "AI裝置"
+        "AI監管",
+        "OpenAI",
+        "人工智慧安全",
+        "政策法規"
       ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "預告了邊緣 AI 與機器人硬體市場的長期爆發性成長，指引了我們在嵌入式系統與邊緣晶片架構的長期研發方向。",
-      "action_suggestion": "需追蹤實體 AI 裝置的硬體規格演進，並提前評估低功耗、高效能邊緣 AI 晶片的架構設計。"
+      "category": "AI",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "未來 AI 系統的合規性與上限規範將直接影響高算力晶片與 AI 終端產品的軟體架構設計。",
+      "action_suggestion": "持續追蹤美方 AI 監管政策草案，評估未來模型能力上限對邊緣運算部署的合規風險。"
     },
     {
-      "title": "川普憂晶片法案重創股價、是否要簽「再看看」",
-      "url": "https://technews.tw/?p=1669934",
+      "title": "強聖嬰現象持續主導全球氣候，明年 1 月下旬天氣添變數",
+      "url": "https://technews.tw/?p=1670660",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美國國會通過加強管制先進 AI 晶片出口法案導致半導體類股重挫，川普對是否簽署抱持觀望態度。",
+      "summary": "強聖嬰現象主導全球大氣環流，為明年 1 月下旬的天氣走勢增添變數。",
       "keywords": [
-        "晶片法案",
-        "出口管制",
-        "半導體",
+        "聖嬰現象",
+        "全球氣候",
+        "供應鏈風險",
+        "環境變數"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "極端氣候可能對全球物流與廠房運作造成間接影響，需保持例行關注。",
+      "action_suggestion": "無需立即調整研發策略，由供應鏈管理團隊持續監控物流狀況即可。"
+    },
+    {
+      "title": "美國電網供應鏈可望洗牌，台灣重電四雄迎新商機",
+      "url": "https://technews.tw/?p=1670521",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美國能源部公布電力設備監管草案，擬針對中俄等受制裁國家實施限制，台灣重電業者迎來新商機。",
+      "keywords": [
+        "美國電網",
+        "供應鏈重組",
+        "重電設備",
+        "能源政策"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Medium",
+      "why_it_matters": "反映美國基礎設施供應鏈去中化與在地化趨勢持續擴大，影響整體硬體製造生態。",
+      "action_suggestion": "評估公司硬體產品線在美國市場的基礎設施相容性與在地供應鏈合規性。"
+    },
+    {
+      "title": "研究線蟲發現長壽關鍵！清大團隊解密 PITP-1 蛋白老化保護機制",
+      "url": "https://technews.tw/?p=1670646",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "清華大學與國衛院團隊發現線蟲體內的 PITP-1 蛋白質為影響壽命的關鍵老化保護機制。",
+      "keywords": [
+        "生醫研究",
+        "清華大學",
+        "蛋白質機制",
+        "老化保護"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於基礎生醫科學突破，與當前硬體與嵌入式系統研發無直接關聯。",
+      "action_suggestion": "無需採取任何具體行動。"
+    },
+    {
+      "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "url": "https://technews.tw/?p=1670603",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "摩根大通報告指出台積電美國客戶營收占比達七成，突顯美國推動半導體製造自主化的沉重壓力。",
+      "keywords": [
+        "台積電",
+        "半導體製造",
+        "晶片自主",
         "供應鏈"
       ],
       "category": "Chip",
-      "rd_relevance": "Medium",
+      "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "地緣政治與出口管制政策的不確定性，將直接影響高階晶片取得成本與半導體供應鏈穩定度。",
-      "action_suggestion": "評估晶片供應鏈風險，研擬關鍵零組件與晶片來源的備援方案（Dual-sourcing）。"
+      "why_it_matters": "高階晶片代工過度集中與地緣政治壓力，直接牽動先進製程晶片取得成本與晶片設計藍圖。",
+      "action_suggestion": "評估晶片設計的多源化與備案流片策略，降低單一晶圓廠與地緣政治風險。"
     },
     {
-      "title": "美收緊晶片管制，衝擊恐擴大波及設備商及美國盟友",
-      "url": "https://technews.tw/?p=1669965",
+      "title": "比特幣首見連兩年下跌  「四年週期」面臨考驗",
+      "url": "https://technews.tw/?p=1670616",
       "source": "TechNews",
       "published_at": "",
-      "summary": "美國收緊晶片出口管制的衝擊範圍擴大，不僅限於 AI 晶片設計業者，還將波及設備商及盟友。",
+      "summary": "比特幣今年重挫面臨連兩年下跌，傳統的「四年週期」理論受到市場強烈質疑。",
       "keywords": [
-        "晶片管制",
-        "半導體設備",
-        "供應鏈",
-        "科技戰"
+        "比特幣",
+        "加密貨幣",
+        "市場週期",
+        "總體經濟"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "加密貨幣市場波動與硬體研發核心業務無直接關聯。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "憂網攻癱瘓金融系統  加拿大 ATM 現金需求大增",
+      "url": "https://technews.tw/?p=1670512",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "加拿大政府警告網攻風險並呼籲備妥現鈔，帶動 ATM 現金需求與金融資安防護意識升溫。",
+      "keywords": [
+        "網路攻擊",
+        "金融資安",
+        "ATM",
+        "資安防護"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "突顯關鍵基礎設施與嵌入式終端設備的資安韌性至關重要，防範遭惡意網攻癱瘓。",
+      "action_suggestion": "檢視團隊內部開發的嵌入式韌體與聯網設備之資安防護標準（如韌體加密、安全開機）。"
+    },
+    {
+      "title": "美中延長貿易休戰半年，政策盤算與晶片法案變數一次看",
+      "url": "https://technews.tw/?p=1670492",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "美中同意將貿易休戰延長半年至明年 7 月，晶片法案與相關貿易政策仍存變數。",
+      "keywords": [
+        "美中貿易",
+        "晶片法案",
+        "出口管制",
+        "政策變數"
       ],
       "category": "Chip",
-      "rd_relevance": "Medium",
+      "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "半導體設備與材料取得門檻可能提高，影響硬體研發所需的測試與製造設備供應。",
-      "action_suggestion": "盤點研發與生產設備的供應鏈，確認未來擴充或維護是否受出口管制新規影響。"
+      "why_it_matters": "美中貿易政策直接決定了半導體零組件與開發工具的取得合規性與供應穩定度。",
+      "action_suggestion": "與法務及採購團隊合作，持續追蹤出口管制清單變動，盤點料件供應風險。"
     },
     {
-      "title": "四大科技巨頭 2025 年用電排放增加二成，Google 年增 37% 居冠",
-      "url": "https://technews.tw/?p=1669862",
+      "title": "怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制",
+      "url": "https://technews.tw/?p=1670476",
       "source": "TechNews",
       "published_at": "",
-      "summary": "四大科技巨頭受 AI 發展影響，2025 年能源使用與碳排放顯著增加，Google 年增 37% 居冠。",
+      "summary": "艾司摩爾（ASML）傳出正遊說美國修改 MATCH 法案，擔憂斷絕維修反促使核心技術遭仿製。",
       "keywords": [
-        "AI用電",
-        "碳排放",
-        "資料中心",
-        "永續發展"
+        "ASML",
+        "半導體設備",
+        "技術管制",
+        "智財權"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "半導體微影設備的維修與管制政策牽動全球先進製程產能與設備維護成本。",
+      "action_suggestion": "關注上游半導體設備商的服務政策轉變，評估晶片製造良率與設備維護成本影響。"
+    },
+    {
+      "title": "SK 海力士宣布 2027 年投資 100 億美元，布局 AI 與半導體",
+      "url": "https://technews.tw/?p=1670552",
+      "source": "TechNews",
+      "published_at": "",
+      "summary": "SK 海力士宣布將在 2027 年透過管理型基金投入 100 億美元，積極布局 AI 與半導體領域。",
+      "keywords": [
+        "SK海力士",
+        "AI記憶體",
+        "HBM",
+        "半導體投資"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "AI 晶片對高頻寬記憶體（HBM）的需求持續引爆資本支出，將左右未來 AI 硬體效能與成本。",
+      "action_suggestion": "評估次世代 AI 運算架構對高階記憶體規格的需求，預先規劃硬體選型路線。"
+    },
+    {
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "source": "The Verge",
+      "published_at": "2026-12-23T11:46:00+08:00",
+      "summary": "三星在 CES 2027 前夕預告將推出配備震動感測器的全新智慧電磁爐，能自動監控鍋具避免沸騰溢出。",
+      "keywords": [
+        "三星",
+        "智慧家電",
+        "感測器",
+        "IoT",
+        "CES 2027"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "展示了實體感測器（如震動感測）在智慧家電精準控制中的應用潛力，對 Edge AI 與嵌入式感測有參考價值。",
+      "action_suggestion": "研究其非視覺感測（如震動/聲學）在智慧終端監控上的應用，作為未來產品研發的技術參考。"
+    },
+    {
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "source": "The Verge",
+      "published_at": "2026-12-23T19:59:00+08:00",
+      "summary": "評測指出各大 PC 廠針對 MacBook Neo 推出的平價 Windows 筆電競爭力大幅提升，擺脫過去廉價劣質印象。",
+      "keywords": [
+        "Windows筆電",
+        "MacBook Neo",
+        "PC市場",
+        "平價筆電"
       ],
       "category": "Hardware",
-      "rd_relevance": "High",
+      "rd_relevance": "Low",
       "impact": "Medium",
-      "why_it_matters": "AI 算力帶動的高能耗已成為業界痛點，硬體設計必須將能源效率（Performance-per-watt）列為核心指標。",
-      "action_suggestion": "在硬體研發與晶片設計階段，嚴格導入低功耗最佳化設計與能源效率評估機制。"
+      "why_it_matters": "反映可攜式消費性硬體的性價比標準拉高，對邊緣運算硬體的成本與功耗控制帶來同儕壓力。",
+      "action_suggestion": "納入競品硬體規格與性價比分析報告，作為未來終端運算裝置定位的參考。"
     },
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "The year wearables got creepy",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
       "source": "The Verge",
-      "published_at": "2026-12-21T18:05:00+08:00",
-      "summary": "美國國會在Nvidia安全醜聞後，迅速將多項晶片出口管制法案送交總統簽署。",
+      "published_at": "2026-12-22T17:05:00+08:00",
+      "summary": "回顧 2026 年穿戴式裝置發展，智慧眼鏡等產品因臉部辨識與隨時錄影引發嚴重的隱私爭議。",
       "keywords": [
-        "Nvidia",
-        "出口管制",
-        "晶片法案",
-        "美國國會"
+        "穿戴式裝置",
+        "智慧眼鏡",
+        "隱私權",
+        "AI監控"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "AI 智慧硬體的隱私合規已成為市場痛點，直接影響使用者接受度與法規審查。",
+      "action_suggestion": "在開發具備攝影或收音功能的 Edge AI 產品時，必須將「硬體層級的隱私保護機制」列為核心設計要求。"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "published_at": "2026-12-22T17:06:00+08:00",
+      "summary": "媒體踢爆 Meta 智慧眼鏡長期具備自動隱藏路人臉部與聲音的隱私保護功能，但因溝通不足引發信任爭議。",
+      "keywords": [
+        "Meta",
+        "智慧眼鏡",
+        "隱私保護",
+        "資料遮罩"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "突顯邊緣 AI 裝置在資料擷取端進行去識別化（Privacy-by-Design）的重要性。",
+      "action_suggestion": "檢視團隊在 Edge 端資料處理的架構，評估是否需加入硬體或韌體層級的自動隱私遮罩功能。"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "published_at": "2026-12-23T11:42:00+08:00",
+      "summary": "一款售價 99 美元的 Violet Phone 搭載開源 VioletOS，允許使用者利用 AI 程式碼客製化幾乎所有系統軟體。",
+      "keywords": [
+        "AI手機",
+        "開源OS",
+        "Vibe Coding",
+        "低價硬體"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "展示了 AI 驅動客製化軟體與低成本硬體結合的新模式，可能改變嵌入式 OS 的互動邏輯。",
+      "action_suggestion": "關注 AI 生成程式碼對嵌入式系統開發流程及客製化韌體維護模式的衝擊。"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-settles-lawsuit-settlement",
+      "source": "The Verge",
+      "published_at": "2026-12-22T18:28:00+08:00",
+      "summary": "Grammarly 母公司同意支付數百萬美元，和解一場關於 AI「專家審查」功能侵權與未經授權使用專家姓名的集體訴訟。",
+      "keywords": [
+        "Grammarly",
+        "AI訴訟",
+        "智慧財產權",
+        "生成式AI"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "反映 AI 工具在訓練與功能設計上的智財權與合規風險，提醒軟體與演發團隊注意資料來源合法性。",
+      "action_suggestion": "確保團隊內部所使用的 AI 輔助開發工具與訓練集符合智慧財產權規範。"
+    },
+    {
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "source": "The Verge",
+      "published_at": "2026-12-22T09:44:00+08:00",
+      "summary": "科技媒體評選多款 50 美元以下、品質優良的平價科技小物，如控制器、充電器與藍牙追蹤器。",
+      "keywords": [
+        "平價科技",
+        "消費電子",
+        "硬體設計",
+        "配件"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "提供平價消費硬體在成本控制與品質平衡上的設計參考。",
+      "action_suggestion": "無須特別調整研發策略。"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "published_at": "2026-12-22T12:33:00+08:00",
+      "summary": "Google 坦承 AI 搜尋功能正在顯著減少導向原始內容網站的流量，衝擊網路出版生態。",
+      "keywords": [
+        "Google",
+        "AI搜尋",
+        "流量衝擊",
+        "內容生態"
+      ],
+      "category": "AI",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "主要影響網路行銷與內容產業，對底層晶片與硬體研發無直接影響。",
+      "action_suggestion": "無需採取具體行動。"
+    },
+    {
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "source": "The Verge",
+      "published_at": "2026-12-21T21:38:00+08:00",
+      "summary": "備受歡迎的創新瀏覽器 Arc 正式宣佈停止服務，其介面設計理念卻已被各大瀏覽器廣泛借鏡。",
+      "keywords": [
+        "Arc瀏覽器",
+        "軟體生命週期",
+        "UI/UX",
+        "軟體研發"
+      ],
+      "category": "Software",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "突顯軟體產品在商業化與使用者黏著度上的挑戰。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "The smart home in 2026 was all talk",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "source": "The Verge",
+      "published_at": "2026-12-22T06:17:00+08:00",
+      "summary": "專欄指出 2026 年的智慧家庭市場多數停留在「口頭對話」的行銷噱頭，實際端到端的自動化整合仍有許多痛點。",
+      "keywords": [
+        "智慧家庭",
+        "IoT",
+        "語音助理",
+        "邊緣運算"
+      ],
+      "category": "Edge",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "點出當前智慧家電與 Edge AI 整合的盲點：缺乏真正的實體端整合與高可靠度執行能力。",
+      "action_suggestion": "在設計智慧聯網與邊緣運算產品時，應避免過度依賴雲端語音，強化設備端的自主判斷與穩定性。"
+    },
+    {
+      "title": "How Animal Cells Encode Their Position in the Body",
+      "url": "https://hackaday.com/?p=1435806",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "探討動物細胞在發育過程中如何透過生物機制在體內編碼其相對位置。",
+      "keywords": [
+        "生物學",
+        "細胞機制",
+        "定位編碼",
+        "仿生科技"
+      ],
+      "category": "Other",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於跨領域的基礎生物科學探討，與目前硬體研發無直接交集。",
+      "action_suggestion": "無需採取行動。"
+    },
+    {
+      "title": "Overengineering a Router to Show off to Friends",
+      "url": "https://hackaday.com/?p=1459677",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "工程師透過過度工程化（Overengineering）改造舊路由器，打造出獨特的家用網路設備。",
+      "keywords": [
+        "路由器",
+        "嵌入式開發",
+        "過度工程",
+        "網路硬體"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "展現創客社群在硬體改造與韌體重刷上的創意，可作為工程師技術熱情的啟發。",
+      "action_suggestion": "可作為內部工程師技術交流與創新思維的趣味案例。"
+    },
+    {
+      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+      "url": "https://hackaday.com/?p=1459909",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "駭客社群成功讓經典遊戲 DOOM 在驗孕棒硬體上真正執行（非僅靠螢幕移植），展現極致的硬體逆向與效能極限榨取。",
+      "keywords": [
+        "DOOM",
+        "逆向工程",
+        "嵌入式系統",
+        "微控制器"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "展現了極限資源受限（Resource-constrained）環境下的韌體優化與硬體逆向能力。",
+      "action_suggestion": "可作為嵌入式系統極限優化與微控制器資源管理的趣味與技術參考。"
+    },
+    {
+      "title": "FLOSS Weekly Episode 886: You Got Bruced",
+      "url": "https://hackaday.com/?p=1459882&preview=true&preview_id=1459882",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開源節目深入探討針對 Flipper Zero 設備限制所開發的開源滲透測試韌體 Bruce Firmware。",
+      "keywords": [
+        "FLOSS",
+        "開源韌體",
+        "Flipper Zero",
+        "資安滲透"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Low",
+      "why_it_matters": "反映開源硬體與自定義韌體在資安防護與合規繞過上的最新動態。",
+      "action_suggestion": "關注攜帶式硬體與無線通訊設備的韌體安全防護，防範未授權韌體刷機風險。"
+    },
+    {
+      "title": "2026 Supercon Talks: Thin Films for Science",
+      "url": "https://hackaday.com/?p=1459848",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "Supercon 研討會探討科學實驗中薄膜（Thin Films）技術的應用與製造挑戰。",
+      "keywords": [
+        "薄膜技術",
+        "半導體製程",
+        "硬體材料",
+        "實驗科學"
       ],
       "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "High",
-      "why_it_matters": "反映出美國對高階運算晶片與安全漏洞的監管趨嚴，將改變全球 AI 晶片流通與取得生態。",
-      "action_suggestion": "密切追蹤後續法案執行細節，評估高算力 AI 晶片採購與研發專案的合規風險。"
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "屬於半導體與材料科學的基礎製程技術探討。",
+      "action_suggestion": "無需採取具體行動。"
     },
     {
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "source": "The Verge",
-      "published_at": "2026-12-22T05:41:00+08:00",
-      "summary": "Meta 讓 Muse 代理程式具備跨使用者溝通與協作能力，透過網路在背景交換資訊共同達成目標。",
+      "title": "Beating Minecraft via LLM",
+      "url": "https://hackaday.com/?p=1459472",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "開發者透過大型語言模型（LLM）驅動 AI 成功在遊戲《當個創世神》（Minecraft）中達成通關成就。",
       "keywords": [
+        "LLM",
         "AI代理",
-        "多代理系統",
-        "Meta",
-        "軟體協作"
+        "Minecraft",
+        "智慧體"
       ],
-      "category": "Software",
+      "category": "AI",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "多 AI 代理協同運作的架構正逐漸成熟，未來終端應用將更依賴分散式協同處理能力。",
-      "action_suggestion": "關注分散式 AI 代理架構對邊緣端運算與通訊協定帶來的實際需求。"
+      "why_it_matters": "展示了 LLM 作為具身智能或複雜環境代理（Agent）的實際執行能力與決策潛力。",
+      "action_suggestion": "評估將多模態與推理型 LLM 導入自動化測試或邊緣互動控制系統的可行性。"
     },
     {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "source": "The Verge",
-      "published_at": "2026-12-21T16:42:00+08:00",
-      "summary": "Linux 7.4 核心正式釋出，為 AMD 顯示卡帶來 HDMI 2.1 完整支援（含 VRR 與 ALLM）。",
+      "title": "A Flying Whale, Some Strings Attached",
+      "url": "https://hackaday.com/?p=1459624",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "創客製作了一隻長達 3.5 公尺的大型擬真飛行鯨魚動態機器人。",
       "keywords": [
-        "Linux",
-        "HDMI 2.1",
-        "AMD",
-        "驅動程式"
+        "動態機器人",
+        "機構設計",
+        "創客專案",
+        "硬體整合"
       ],
-      "category": "Software",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "提升了開源系統在高解析度、高更新率影音顯示及嵌入式多媒體應用的支援成熟度。",
-      "action_suggestion": "若團隊有基於 Linux 與 AMD 架構的高階顯示或嵌入式影音專案，可評估升級 Linux 7.4 核心以獲取新規支援。"
+      "category": "Hardware",
+      "rd_relevance": "Low",
+      "impact": "Low",
+      "why_it_matters": "展現複雜機構設計與輕量化結構控制的創意。",
+      "action_suggestion": "無需採取行動。"
     }
   ]
 }
