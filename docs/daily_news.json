@@ -1,465 +1,132 @@
 {
-  "timestamp": "2026-12-26T12:57:37.007165+08:00",
-  "date": "2026-12-26",
+  "timestamp": "2026-12-27T12:45:57.616143+08:00",
+  "date": "2026-12-27",
   "articles": [
     {
-      "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
-      "url": "https://technews.tw/?p=1671079",
+      "title": "OpenAI 硬體尚未亮相，OpenAI 已著手布局實體零售",
+      "url": "https://technews.tw/?p=1671108",
       "source": "TechNews",
       "published_at": "",
-      "summary": "SpaceX 旗下的 xAI 透過自研 C/C++ 架構，將 3.6 兆參數模型的訓練時間從半年大幅縮短至 20 天。",
+      "summary": "OpenAI 與 Jony Ive 合作開發的首款 AI 硬體雖然延至 2027 年亮相，但已開始布局實體零售通路。",
       "keywords": [
-        "AI 模型訓練",
-        "C/C++ 架構",
-        "SpaceX",
-        "高效運算"
-      ],
-      "category": "AI",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "展示了底層軟硬體協同設計與系統最佳化對大模型訓練效率的決定性影響，對我們在加速運算與底層架構設計上有重大參考價值。",
-      "action_suggestion": "評估團隊在底層軟體優化與異構運算架構上的技術儲備，追蹤其極致效能調校的方法論。"
-    },
-    {
-      "title": "一週要價 300 萬日圓！日本「廁所廣告」成熱門版位，為何藥廠與品牌搶著買單？",
-      "url": "https://technews.tw/?p=1670741",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "日本辦公大樓廁所隔間內的螢幕廣告因高注意力停留時間成為熱門版位，吸引各大品牌搶購。",
-      "keywords": [
-        "智慧聯網螢幕",
-        "商用顯示器",
-        "IoT 終端"
+        "OpenAI",
+        "AI硬體",
+        "Jony Ive",
+        "智慧裝置"
       ],
       "category": "Edge",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "屬於情境式智慧終端應用的商業模式創新，對硬體研發本身的技術衝擊較低。",
-      "action_suggestion": "無需特別採取行動，僅作為市場商業應用的參考。"
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "預示未來 AI 硬體生態將從純粹的軟體與雲端服務，走向高度整合的專屬實體終端，影響我們對 AI 邊緣運算裝置的產品定義。",
+      "action_suggestion": "需追蹤 OpenAI 與 Jony Ive 合作硬體的規格走向與生態系佈局，評估未來智慧終端產品的軟硬體整合策略。"
     },
     {
-      "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
-      "url": "https://technews.tw/?p=1667376",
+      "title": "像吃麵一樣幫體內裝置充電，復旦大學研發可吞服「麵條電池」",
+      "url": "https://technews.tw/?p=1668886",
       "source": "TechNews",
       "published_at": "",
-      "summary": "隨著自主式 AI 普及，資安威脅加劇，企業資安策略必須從傳統的阻絕轉為強調韌性。",
+      "summary": "復旦大學研發出可吞服的「麵條電池」，為體內醫療裝置提供全新的供電解決方案。",
       "keywords": [
-        "資安防護",
-        "自主式 AI",
-        "系統韌性"
+        "生物相容電池",
+        "體內供電",
+        "醫用嵌入式",
+        "材料科學"
       ],
-      "category": "Software",
-      "rd_relevance": "Medium",
+      "category": "Hardware",
+      "rd_relevance": "High",
       "impact": "Medium",
-      "why_it_matters": "嵌入式系統與韌體開發過程中的供應鏈與程式碼安全將面臨更智慧化的攻擊威脅。",
-      "action_suggestion": "強化韌體開發生命週期（FSDLC）的資安防護與容錯備援設計。"
+      "why_it_matters": "突破了植入式與吞服式醫療電子設備的續航與電源瓶頸，為微型化、生物相容性硬體設計提供新材料路線。",
+      "action_suggestion": "關注微型電源與生醫感測器的結合技術，評估未來在特殊健康監測硬體上的應用潛力。"
     },
     {
-      "title": "Coinbase 證實存款處理系統有漏洞！駭客搬空約 8,500 萬美元自有資金",
-      "url": "https://technews.tw/?p=1671077",
+      "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
+      "url": "https://technews.tw/?p=1671103",
       "source": "TechNews",
       "published_at": "",
-      "summary": "Coinbase 因存款處理系統出現程式漏洞，遭駭客入侵並搬空約 8,500 萬美元資金。",
+      "summary": "SK 海力士宣佈提前量產 HBM4E，推動高頻寬記憶體（HBM）市場競爭進入新階段。",
       "keywords": [
-        "資安漏洞",
-        "程式碼審查",
-        "系統安全"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Medium",
-      "why_it_matters": "突顯了核心交易與處理系統中微小程式碼缺陷可能帶來的災難性財務損失，警示內部系統開發的嚴謹性。",
-      "action_suggestion": "加強內部核心系統與韌體更新機制的自動化安全測試與多重驗證機制。"
-    },
-    {
-      "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
-      "url": "https://technews.tw/?p=1670829",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "美國通過被稱為「史上最嚴」的晶片出口管制新法案，伺服器與硬體廠將面臨更高的合規成本。",
-      "keywords": [
-        "晶片法案",
-        "出口管制",
-        "供應鏈合規"
+        "HBM4E",
+        "SK海力士",
+        "AI晶片",
+        "記憶體"
       ],
       "category": "Chip",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "直接影響高階晶片與伺服器硬體的採購、供應鏈布局及全球出貨合規性，增加專案成本與時程風險。",
-      "action_suggestion": "緊密追蹤法案細節，評估現有與未來硬體設計中關鍵零組件的供應鏈合規風險與替代方案。"
-    },
-    {
-      "title": "量子電腦真的要來了？Ripple 啟動 XRP 拚 2027 年首季交付驗證者投票",
-      "url": "https://technews.tw/?p=1671075",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "Ripple 與 XRPL 基金會為防範未來量子運算對密碼學的威脅，啟動升級計畫。",
-      "keywords": [
-        "量子運算",
-        "抗量子密碼",
-        "區塊鏈"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "抗量子加密技術的演進未來將逐步擴展至所有高安全性嵌入式與通訊裝置中。",
-      "action_suggestion": "保持關注密碼學標準演進，現階段暫不影響硬體主線研發。"
-    },
-    {
-      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
-      "url": "https://technews.tw/?p=1666847",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "美國新創推出結合雙 RTX 4090 AI 伺服器的家用熱水器概念，利用廢熱提供熱水並兼顧算力租賃。",
-      "keywords": [
-        "AI 伺服器",
-        "散熱設計",
-        "邊緣運算",
-        "能源再利用"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "展現了極具創意的分散式算力與熱能回收結合設計，對於邊緣運算設備的散熱與能源利用提供新思路。",
-      "action_suggestion": "關注高功耗邊緣 AI 設備的散熱架構與微型化能源整合技術。"
-    },
-    {
-      "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
-      "url": "https://technews.tw/?p=1670534",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "環球晶通過發行可轉債吸引美光長期認購，奠定未來 10 年半導體關鍵矽晶圓材料的穩定供應。",
-      "keywords": [
-        "半導體供應鏈",
-        "矽晶圓",
-        "美光",
-        "環球晶"
-      ],
-      "category": "Chip",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "上游關鍵半導體材料的長期固樁，攸關高階晶片與硬體製造的成本與產能穩定性。",
-      "action_suggestion": "納入硬體物料BOM表成本預測與上游關鍵原物料供應穩定度的評估考量。"
-    },
-    {
-      "title": "兩項研究從大腦連結找線索，盼減少憂鬱症用藥試錯",
-      "url": "https://technews.tw/?p=1666104",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "科學家透過大腦連結研究尋找生物標記，期盼減少憂鬱症藥物治療時的試錯過程。",
-      "keywords": [
-        "生医晶片",
-        "神經科學",
-        "AI 醫療"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "屬於生醫領域的臨床研究突破，對一般科技硬體研發團隊關聯度較低。",
-      "action_suggestion": "無需採取行動。"
-    },
-    {
-      "title": "中信金砸 310 億元併安泰銀！0.86 倍股淨比一口氣拿 50 家分行，背後真正盤算曝光",
-      "url": "https://technews.tw/?p=1670002",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "中信金砸 310 億元併購安泰銀，擴大實體通路與市場版圖。",
-      "keywords": [
-        "金融併購",
-        "市場策略"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "純商業與金融併購新聞，對硬體研發無直接影響。",
-      "action_suggestion": "無需採取行動。"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "published_at": "2026-12-24T16:52:00+08:00",
-      "summary": "科技高管分享其特製調酒配方的生活風格報導。",
-      "keywords": [
-        "生活風格"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "無研發參考價值。",
-      "action_suggestion": "略過。"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "published_at": "2026-12-25T21:00:00+08:00",
-      "summary": "探討輝達執行長黃仁勳的領導風格與創辦人神話背後的產業影響力。",
-      "keywords": [
-        "Nvidia",
-        "黃仁勳",
-        "半導體領袖"
-      ],
-      "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "有助於理解當前 AI 晶片霸主的企業決策邏輯與未來技術走向。",
-      "action_suggestion": "作為產業趨勢與高階領導力觀察的背景資料。"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "published_at": "2026-12-24T08:08:00+08:00",
-      "summary": "Meta 內部文件顯示，員工早已認知到 AI 整合回答可能對出版商流量造成負面影響，面臨版權訴訟壓力。",
-      "keywords": [
-        "AI 倫理",
-        "版權訴訟",
-        "Meta"
-      ],
-      "category": "AI",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "反映生成式 AI 在商業化與數據版權合規上面臨的法律風險。",
-      "action_suggestion": "團隊在開發 AI 相關功能時，需留意資料來源合規性。"
+      "why_it_matters": "高效能運算（HPC）與 AI 晶片的頻寬瓶頸正加速被突破，直接影響高階運算硬體的架構設計與成本結構。",
+      "action_suggestion": "評估下一代 AI 伺服器與加速卡在導入 HBM4E 時的供應鏈風險與相容性需求。"
     },
     {
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "source": "The Verge",
       "published_at": "2026-12-24T07:34:00+08:00",
-      "summary": "荷蘭法院因隱私與 GDPR 法規問題，下令 Meta 停止在該國銷售智慧眼鏡。",
+      "summary": "荷蘭法院裁定 Meta 智慧眼鏡違反 GDPR 與隱私法規，下令全面停止銷售。",
       "keywords": [
+        "Meta",
         "智慧眼鏡",
         "GDPR",
-        "隱私合規",
-        "Edge AI"
+        "隱私合規"
       ],
       "category": "Edge",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "對所有開發穿戴式裝置與邊緣攝影設備的團隊敲響警鐘，隱私保護與法規合規（如歐盟 GDPR）是產品能否順利上市的關鍵。",
-      "action_suggestion": "審視團隊在開發具備鏡頭或收音功能的 Edge 終端設備時，是否具備硬體級或韌體級的隱私防護與指示機制。"
+      "why_it_matters": "突顯具備攝影功能的穿戴式 AI 終端在海外市場面臨嚴格的法規與隱私紅線，直接衝擊產品的全球化佈局。",
+      "action_suggestion": "在開發任何具備視覺、語音採集功能的 Edge AI 產品時，必須將硬體層面的隱私保護（如即時去識別化、硬體指示燈）列為核心設計指標。"
     },
     {
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
       "source": "The Verge",
       "published_at": "2026-12-24T06:37:00+08:00",
-      "summary": "美國 FCC 開始追溯並禁售多款被視為「大疆貼牌（DJI white-label）」的相機與無人機產品。",
+      "summary": "美國 FCC 開始追溯並禁售多款被歸類為「大疆白牌」的相機與無人機產品。",
       "keywords": [
-        "FCC 禁令",
-        "無人機",
+        "FCC",
         "供應鏈安全",
+        "無人機",
         "地緣政治"
       ],
-      "category": "Hardware",
-      "rd_relevance": "High",
+      "category": "Other",
+      "rd_relevance": "Medium",
       "impact": "High",
-      "why_it_matters": "顯示美國監管機構對特定供應商（如 DJI 相關體系）的管制已從直接禁令擴大到貼牌與白牌產品，供應鏈溯源審查日趨嚴苛。",
-      "action_suggestion": "盤點團隊硬體產品的零組件與代工供應鏈，確保無潛在法規與地緣政治衝突風險。"
+      "why_it_matters": "凸顯硬體供應鏈面臨的地緣政治與合規風險已擴大至追溯性禁令，對代工與白牌供應鏈造成極大不確定性。",
+      "action_suggestion": "全面檢視團隊產品的零組件供應鏈與代工夥伴，確保符合各主要市場（特別是美國）的合規與安全標準。"
     },
     {
       "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
       "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
       "source": "The Verge",
       "published_at": "2026-12-23T11:46:00+08:00",
-      "summary": "三星預告將在 CES 發表全新感測與震動偵測技術的智慧電磁爐，防止溢鍋。",
+      "summary": "三星推出結合震動感測器的全新電磁爐，利用感測技術防止鍋具沸騰溢出。",
       "keywords": [
+        "三星",
         "智慧家電",
-        "感測器應用",
-        "IoT"
-      ],
-      "category": "Edge",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "示範了傳統家電如何透過精密感測器與演算法升級為智慧硬體，提升使用者體驗。",
-      "action_suggestion": "作為智慧家電感測器應用的設計參考。"
-    },
-    {
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "source": "The Verge",
-      "published_at": "2026-12-23T19:59:00+08:00",
-      "summary": "各大 Windows 筆電廠針對 MacBook Neo 推出的輕薄筆電競爭產品表現亮眼。",
-      "keywords": [
-        "筆記型電腦",
-        "消費性電子",
-        "PC 架構"
+        "感測器",
+        "震動偵測"
       ],
       "category": "Hardware",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "反映出高CP值、輕量化 PC 市場的競爭白熱化，對於運算晶片與低功耗架構的要求持續提升。",
-      "action_suggestion": "追蹤輕薄筆電市場的硬體規格配置與成本壓低策略。"
-    },
-    {
-      "title": "The year wearables got creepy",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "source": "The Verge",
-      "published_at": "2026-12-22T17:05:00+08:00",
-      "summary": "總結 2026 年穿戴式裝置在智慧眼鏡與隱私監控議題上的爭議與發展。",
-      "keywords": [
-        "穿戴式裝置",
-        "隱私爭議",
-        "智慧眼鏡"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "突顯穿戴式 AI 產品在「便利性」與「大眾隱私疑慮」之間的艱難平衡，影響產品設計與市場接受度。",
-      "action_suggestion": "在設計智慧穿戴或邊緣拍攝裝置時，必須將隱私防護機制列為核心規格之一。"
-    },
-    {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge",
-      "published_at": "2026-12-22T17:06:00+08:00",
-      "summary": "深入報導 Meta 智慧眼鏡在處理旁觀者臉部與語音隱私遮蔽功能上的爭議與溝通問題。",
-      "keywords": [
-        "智慧眼鏡",
-        "隱私保護",
-        "機器視覺"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "凸顯邊緣AI裝置在即時影像處理中，對於旁觀者隱私過濾技術的實作挑戰與大眾信任危機。",
-      "action_suggestion": "評估在邊緣裝置導入即時去識別化（Anonymization）技術的可行性與技術難度。"
+      "why_it_matters": "展示了傳統家電如何透過精密感測器與演算法升級（AIoT 應用），提升產品附加價值。",
+      "action_suggestion": "追蹤智慧家電中新型感測元件（如震動、熱成像）的整合方案與成本效益。"
     },
     {
       "title": "This $99 phone has a vibe-codable OS",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "source": "The Verge",
       "published_at": "2026-12-23T11:42:00+08:00",
-      "summary": "一款售價 99 美元的平價手機搭載開源 VioletOS，主打可透過 AI 自行編寫應用程式。",
+      "summary": "一款售價 99 美元的平價手機搭載開源 VioletOS，允許使用者利用 AI 隨意編寫自訂 App。",
       "keywords": [
-        "AI 作業系統",
-        "開源手機",
-        "邊緣運算"
+        "AI手機",
+        "開源作業系統",
+        "邊緣運算",
+        "軟硬整合"
       ],
       "category": "Software",
       "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "展示了 AI 輔助軟體開發在低階硬體上的創新嘗試，開源作業系統為小眾硬體帶來新的可能性。",
-      "action_suggestion": "關注 AI 生成式軟體在輕量化嵌入式 OS 上的應用趨勢。"
-    },
-    {
-      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
-      "url": "https://hackaday.com/?p=1459853",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "一款利用現代硬體計算核爆傷害與放射性落塵的模擬器專案。",
-      "keywords": [
-        "開源專案",
-        "模擬計算"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "創客社群的趣味與警世性質專案，無直接研發價值。",
-      "action_suggestion": "略過。"
-    },
-    {
-      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
-      "url": "https://hackaday.com/?p=1459925",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "創客利用低成本的 ESP8266 微控制器實現類似 Pi-Hole 的 DNS 廣告阻擋功能。",
-      "keywords": [
-        "ESP8266",
-        "嵌入式系統",
-        "DNS 攔截",
-        "微控制器"
-      ],
-      "category": "Edge",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "證明了現代低成本微控制器的運算與網路能力，足以替代傳統樹莓派執行輕量化聯網閘道任務。",
-      "action_suggestion": "作為低成本 IoT 裝置資源最佳化的創客案例參考。"
-    },
-    {
-      "title": "It’s a Christmas E-ink Bauble Miracle!",
-      "url": "https://hackaday.com/?p=1460259",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "工程師利用電子紙（E-ink）製作聖誕裝飾球的創意創客專案。",
-      "keywords": [
-        "E-ink",
-        "電子紙",
-        "低功耗顯示"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "展示了電子紙在非典型曲面與微型化應用的設計巧思。",
-      "action_suggestion": "若團隊未來有超低功耗顯示需求可作參考。"
-    },
-    {
-      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-      "url": "https://hackaday.com/?p=1460071",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "好奇號火星車打破紀錄，成為在火星表面運作時間最長的任務。",
-      "keywords": [
-        "太空探索",
-        "極端環境運算",
-        "高可靠度系統"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "突顯了太空級嵌入式系統的高可靠度設計、長壽命硬體架構與遠端除錯能力的極致表現。",
-      "action_suggestion": "作為團隊在高可靠度、長壽命嵌入式系統設計上的標竿案例。"
-    },
-    {
-      "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
-      "url": "https://hackaday.com/?p=1460023",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "一款將掌上型遊戲機微型化並結合創意造型的創客專案。",
-      "keywords": [
-        "掌機設計",
-        "微型化硬體"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "屬於趣味創客硬體設計，無商業研發迫切性。",
-      "action_suggestion": "略過。"
-    },
-    {
-      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-      "url": "https://hackaday.com/?p=1459825",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "利用擬物化介面結合實體互動，讓數位音樂操作找回實體媒介樂趣的專案。",
-      "keywords": [
-        "人機介面",
-        "實體互動"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "提供創新 HMI（人機介面）設計的發想靈感。",
-      "action_suggestion": "略過。"
-    },
-    {
-      "title": "Experimental Demonstration of Electron–Photon Entanglement",
-      "url": "https://hackaday.com/?p=1435596",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "科學家在穿透式電子顯微鏡（TEM）中實現了電子與光子的量子糾纏實驗展示。",
-      "keywords": [
-        "量子物理",
-        "電子顯微鏡",
-        "前瞻科學"
-      ],
-      "category": "Other",
-      "rd_relevance": "Low",
-      "impact": "Low",
-      "why_it_matters": "屬於前瞻基礎物理學突破，短期內對嵌入式硬體研發無直接影響。",
-      "action_suggestion": "略過。"
+      "impact": "Medium",
+      "why_it_matters": "反映出低價硬體結合 AI 軟體定義介面的新趨勢，挑戰傳統封閉作業系統的生態系。",
+      "action_suggestion": "評估輕量化 AI 模型在低功耗、低成本硬體平台上的運行可行性與開發者生態影響。"
     }
   ]
 }
