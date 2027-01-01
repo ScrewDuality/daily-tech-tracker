@@ -1,240 +1,133 @@
 {
-  "timestamp": "2026-12-31T13:26:18.640722+08:00",
-  "date": "2026-12-31",
+  "timestamp": "2027-01-01T13:47:40.403879+08:00",
+  "date": "2027-01-01",
   "articles": [
     {
-      "title": "美超微晶片走私案爆內幕，訴狀指輝達員工遭收買",
-      "url": "https://technews.tw/?p=1673447",
+      "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
+      "url": "https://technews.tw/?p=1673810",
       "source": "TechNews",
       "published_at": "",
-      "summary": "輝達前亞太地區資料中心查核員工涉嫌被收買，協助走私價值 25 億美元的科技產品。",
+      "summary": "台積電傳出先進製程價格調漲 5%~10%，使手機等晶片廠面臨利潤壓縮與成本上升的壓力。",
       "keywords": [
-        "供應鏈安全",
-        "晶片走私",
-        "輝達",
-        "硬體安全"
+        "台積電",
+        "先進製程",
+        "晶圓代工",
+        "成本控制"
       ],
       "category": "Chip",
-      "rd_relevance": "Medium",
+      "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "反映出高階 AI 晶片在地緣政治與出口管制下的黑市猖獗程度，供應鏈與通路合規審查將面臨更嚴格的監管。",
-      "action_suggestion": "需強化內部採購與供應商合規審查機制，並評估高階運算晶片取得管道的合規風險。"
+      "why_it_matters": "直接影響我們未來晶片設計的BOM成本與毛利率，需重新評估晶片架構與製程節點的性價比。",
+      "action_suggestion": "需追蹤晶片成本變動，並在研發階段優化晶片面積（Die Size）以對沖代工費調漲的衝擊。"
     },
     {
-      "title": "AI 熱潮燒向太空  全球太空產業籌資額達去年 8 倍",
-      "url": "https://technews.tw/?p=1673335",
+      "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
+      "url": "https://technews.tw/?p=1673793",
       "source": "TechNews",
       "published_at": "",
-      "summary": "因應地面資料中心興建受阻與算力需求激增，今年前 11 個月全球太空產業籌資額暴增至去年 8 倍。",
+      "summary": "晶片走私者透露有賣家提議以製造韓國資料中心火災假象來走私輝達伺服器至中國，轉手暴利加價 50%。",
       "keywords": [
-        "AI 算力",
-        "太空產業",
-        "資料中心",
-        "基礎設施"
+        "NVIDIA",
+        "伺服器",
+        "供應鏈安全",
+        "走私"
       ],
-      "category": "Edge",
+      "category": "Hardware",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "顯示邊緣運算與特殊環境（如太空）的硬體需求正在尋找新突破口，長遠可能影響衛星邊緣 AI 晶片規格。",
-      "action_suggestion": "持續追蹤太空邊緣運算（Space Edge Computing）的硬體耐受性與低功耗晶片技術發展。"
-    },
-    {
-      "title": "傳三星行動 DRAM 漲價 30% 獲蘋果點頭，2027 年 iPhone、Mac 恐再掀漲勢",
-      "url": "https://technews.tw/?p=1673371",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "受 AI 需求排擠，三星行動 DRAM 傳出大漲 30%，恐推升 2027 年消費性電子產品成本。",
-      "keywords": [
-        "記憶體漲價",
-        "DRAM",
-        "供應鏈成本",
-        "硬體成本"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "記憶體成本大幅攀升將直接壓縮硬體產品毛利率，並對物料清單（BOM Cost）預算控制造成巨大壓力。",
-      "action_suggestion": "立即評估現有產品線的記憶體庫存與未來 BOM 成本，尋找替代料源或重新規畫規格以因應成本上漲。"
-    },
-    {
-      "title": "記憶體飆漲  100 美元以下平價手機瀕臨絕跡",
-      "url": "https://technews.tw/?p=1673310",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "AI 浪潮推升記憶體價格，IDC 預估售價低於 100 美元的平價智慧型手機將走入歷史。",
-      "keywords": [
-        "記憶體",
-        "物料成本",
-        "平價手機",
-        "硬體設計"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "零組件價格結構改變，迫使低價嵌入式終端產品必須調整產品定位或提高單價。",
-      "action_suggestion": "審視入門級產品線的獲利能力，評估是否需轉向高附加價值或 AI 整合型終端裝置。"
-    },
-    {
-      "title": "營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎",
-      "url": "https://technews.tw/?p=1673347",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "Alphabet 向 SEC 申報重大資安事件，證實 Gemini 4 程式碼遭駭客竊取，FBI 已介入調查。",
-      "keywords": [
-        "資安事件",
-        "Google Gemini",
-        "原始碼外洩",
-        "智財權"
-      ],
-      "category": "Software",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "頂尖 AI 模型的原始碼外洩突顯軟硬體研發團隊在智財權保護與雲端/地端開發環境安全上的漏洞。",
-      "action_suggestion": "全面盤點內部程式碼庫（Codebase）與 AI 模型資安防護等級，落實零信任存取與加密機制。"
+      "why_it_matters": "突顯高階AI硬體供應鏈因地緣政治與出口管制導致的黑市混亂，反映算力取得的極端風險。",
+      "action_suggestion": "評估供應鏈合規風險，確保硬體採購管道合法透明，防範二手或來路不明的高階運算組件。"
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge",
       "published_at": "2026-12-30T09:28:00+08:00",
-      "summary": "聯邦調查局（FBI）正深入調查 Google AI 模型程式碼遭網路攻擊竊取的案件。",
+      "summary": "FBI正調查針對Google的網路攻擊，該攻擊導致Gemini AI模型的原始碼遭到駭客竊取。",
       "keywords": [
-        "資安",
-        "AI 程式碼",
-        "FBI",
-        "資安漏洞"
+        "Google Gemini",
+        "資安漏洞",
+        "原始碼外洩",
+        "AI安全"
       ],
       "category": "Software",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "大型AI模型與核心代碼遭受攻擊外洩，敲響了智慧財產權與軟體供應鏈安全的高級警鐘。",
+      "action_suggestion": "全面檢視團隊內部的AI資產、模型權重及源代碼存取權限，強化資安防護與程式碼加密機制。"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge",
+      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "published_at": "2026-12-28T14:59:00+08:00",
+      "summary": "輝達早期大力扶持的「Neoclouds」新型雲端服務商在2027年面臨融資與市場動盪，恐影響AI算力租賃生態。",
+      "keywords": [
+        "NVIDIA",
+        "Neocloud",
+        "算力成本",
+        "AI基礎設施"
+      ],
+      "category": "Hardware",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "突顯大型科技公司在維持快速疊代時面臨的高階資安威脅，提醒研發團隊不可忽視供應鏈與開發工具鏈的安全。",
-      "action_suggestion": "強化內部軟體開發生命週期（SDLC）的安全稽核，特別是第三方相依性與版本控制系統。"
+      "why_it_matters": "雲端AI算力供應商生態系的變動，將直接影響我們進行模型訓練與雲端推理的基礎設施成本與穩定性。",
+      "action_suggestion": "多元化算力供應來源，避免過度依賴單一小型雲端服務商，評估自建地端或混合雲架構的可能性。"
+    },
+    {
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "url": "https://hackaday.com/?p=1461484",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "深入剖析樂鑫 ESP32-S3 晶片的 Multi-Die 封裝架構，探討其在成本與高效能無線連網上的優勢。",
+      "keywords": [
+        "ESP32-S3",
+        "Multi-Die",
+        "封裝技術",
+        "MCU"
+      ],
+      "category": "Chip",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "提供低成本、高效能邊緣運算與無線連接晶片封裝設計的優秀實務參考，有助於優化IoT硬體架構。",
+      "action_suggestion": "納入硬體研發團隊的技術參考文件，研究 Multi-Die 封裝在邊緣AI晶片設計上的應用潛力。"
     },
     {
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "source": "The Verge",
       "published_at": "2026-12-23T17:52:00+08:00",
-      "summary": "SwitchBot 推出的第二代彩色電子紙藝術框結合了 AI 技術，展現出彩色 E Ink 在智慧家居應用的新潛力。",
+      "summary": "SwitchBot推出的第二代彩色電子紙結合AI相框功能，展現了彩色電子紙在智慧家居終端的成熟應用。",
       "keywords": [
-        "彩色電子紙",
         "E Ink",
+        "AI 終端",
         "智慧家居",
-        "AI 終端應用"
-      ],
-      "category": "Edge",
-      "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "展示了低功耗顯示技術與生成式 AI 在智慧物聯網（AIoT）終端產品的結合應用範例。",
-      "action_suggestion": "評估彩色電子紙在低功耗嵌入式顯示終端（如智慧面板）的應用可行性與技術成熟度。"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "published_at": "2026-12-28T14:59:00+08:00",
-      "summary": "高度依賴輝達資金與晶片支援的新興雲端服務商（Neoclouds）在 2027 年面臨融資與市場動盪挑戰。",
-      "keywords": [
-        "輝達",
-        "Neocloud",
-        "算力供應鏈",
-        "AI 基礎設施"
-      ],
-      "category": "Chip",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "算力租賃與雲端 AI 基礎設施生態系的變動，將直接影響企業端採購與租用高效能運算（HPC）資源的成本。",
-      "action_suggestion": "多元化評估雲端算力與 AI 訓練資源的供應商，避免過度集中於單一生態系。"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "published_at": "2026-12-30T06:00:00+08:00",
-      "summary": "Google 宣布將從 Pixel 10 與 11 裝置中移除上市時大力宣傳的 AI 相機教練功能。",
-      "keywords": [
-        "Google Pixel",
-        "AI 功能下架",
-        "終端 AI",
-        "軟體維護"
+        "低功耗顯示"
       ],
       "category": "Edge",
       "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "顯示邊緣 AI 功能在實際落地時可能面臨運算效能、使用者體驗或維護成本的考驗，功能過度宣傳後下架會損及品牌信任。",
-      "action_suggestion": "在規劃邊緣 AI 產品功能時，應確保端側模型的穩定性與實際效益，避免盲目追趕行銷熱潮。"
+      "impact": "Low",
+      "why_it_matters": "展示了AI與新型態低功耗顯示技術（彩色電子紙）結合在智慧物聯網（IoT）終端應用的新可能。",
+      "action_suggestion": "持續關注彩色電子紙技術在低功耗AI終端顯示介面上的應用成熟度。"
     },
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "published_at": "2026-12-29T09:14:00+08:00",
-      "summary": "Sony 更新隱私權政策，允許透過自動收集的 PlayStation 用戶個人資料來訓練 AI 系統。",
-      "keywords": [
-        "Sony PlayStation",
-        "AI 訓練",
-        "用戶隱私",
-        "數據合規"
-      ],
-      "category": "Software",
-      "rd_relevance": "Low",
-      "impact": "Medium",
-      "why_it_matters": "突顯消費性電子大廠正積極利用龐大終端用戶數據來優化 AI 模型，但同時面臨嚴峻的隱私與合規挑戰。",
-      "action_suggestion": "檢視團隊在蒐集使用者行為數據進行 AI 模型訓練時的合規性與隱私權保護政策。"
-    },
-    {
-      "title": "FPGA Tetris Does It All Without a CPU",
-      "url": "https://hackaday.com/?p=1461264",
+      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+      "url": "https://hackaday.com/?p=1461121",
       "source": "Hackaday",
       "published_at": "",
-      "summary": "開發者完全透過硬體數位邏輯（FPGA）實現俄羅斯方塊遊戲，過程中不使用任何傳統 CPU。",
+      "summary": "探討利用 AI 輔助工具（如 Claude）來撰寫驅動與修復程式，讓被廢棄的 IoT 硬體重新發揮作用。",
       "keywords": [
-        "FPGA",
-        "數位邏輯",
+        "AI 輔助編程",
         "嵌入式系統",
-        "硬體設計"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "High",
-      "impact": "Low",
-      "why_it_matters": "展示了純硬體邏輯設計在即時控制與低延遲應用的優勢，對嵌入式底層架構設計有啟發性。",
-      "action_suggestion": "鼓勵研發團隊在特定高效能、低延遲的邊緣運算專案中，評估純 FPGA 邏輯實現的可能性。"
-    },
-    {
-      "title": "Even a Pile of Matchboxes Can Learn",
-      "url": "https://hackaday.com/?p=1460935",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "探討傳統大語言模型僅能依賴網路權重，而缺乏即時學習能力的本質限制。",
-      "keywords": [
-        "機器學習",
-        "LLM",
-        "模型限制",
-        "演化運算"
+        "韌體開發",
+        "硬體重用"
       ],
       "category": "Software",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "提醒團隊在評估 AI 導入時，需認知到現有模型架構在動態學習與適應性上的侷限。",
-      "action_suggestion": "在設計邊緣 AI 系統時，應納入端側微調（Fine-tuning）或輕量化增強式學習的架構思維。"
-    },
-    {
-      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
-      "url": "https://hackaday.com/?p=1461193",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "透過對底層硬體運作的深厚理解，開發者讓未經修改的任天堂手把直接相容於古老的 Apple II 電腦。",
-      "keywords": [
-        "硬體逆向",
-        "協定分析",
-        "嵌入式開發",
-        "介面相容"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "展現了資深工程師對底層通訊協定與硬體介面的掌握能力，有助於激發團隊在周邊整合上的創新思維。",
-      "action_suggestion": "作為內部工程師培訓與激發硬體除錯、協定解析能力的極佳技術案例。"
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "證明了AI大模型在嵌入式韌體逆向工程、舊設備維護與驅動程式編寫上的巨大實用價值。",
+      "action_suggestion": "評估在內部韌體研發與自動化測試中導入 AI 輔助編程工具，以提升研發效率。"
     }
   ]
 }
