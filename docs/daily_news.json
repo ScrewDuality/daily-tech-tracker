@@ -1,133 +1,150 @@
 {
-  "timestamp": "2027-01-01T13:47:40.403879+08:00",
-  "date": "2027-01-01",
+  "timestamp": "2027-01-02T13:14:21.170314+08:00",
+  "date": "2027-01-02",
   "articles": [
     {
-      "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
-      "url": "https://technews.tw/?p=1673810",
+      "title": "全球探針卡大廠 Technoprobe 出手！砸 7.8 億入股景美科技私募鎖股三年",
+      "url": "https://technews.tw/?p=1673868",
       "source": "TechNews",
       "published_at": "",
-      "summary": "台積電傳出先進製程價格調漲 5%~10%，使手機等晶片廠面臨利潤壓縮與成本上升的壓力。",
+      "summary": "全球探針卡大廠 Technoprobe 砸 7.8 億元台幣入股台灣景美科技私募並鎖股三年，深化雙方在半導體測試領域的合作。",
       "keywords": [
-        "台積電",
-        "先進製程",
-        "晶圓代工",
-        "成本控制"
+        "探針卡",
+        "半導體測試",
+        "供應鏈",
+        "Technoprobe"
       ],
       "category": "Chip",
       "rd_relevance": "High",
       "impact": "High",
-      "why_it_matters": "直接影響我們未來晶片設計的BOM成本與毛利率，需重新評估晶片架構與製程節點的性價比。",
-      "action_suggestion": "需追蹤晶片成本變動，並在研發階段優化晶片面積（Die Size）以對沖代工費調漲的衝擊。"
+      "why_it_matters": "探針卡為晶片測試關鍵耗材與設備，國際大廠的資本佈局反映出高階晶片測試供應鏈的在地化與重組，影響我們未來晶片下線與測試成本。",
+      "action_suggestion": "需追蹤高階晶片測試載具的供應鏈變動，並評估與關鍵測試夥伴的合作策略。"
     },
     {
-      "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
-      "url": "https://technews.tw/?p=1673793",
-      "source": "TechNews",
-      "published_at": "",
-      "summary": "晶片走私者透露有賣家提議以製造韓國資料中心火災假象來走私輝達伺服器至中國，轉手暴利加價 50%。",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published_at": "2027-01-01T16:55:00+08:00",
+      "summary": "知名 AI 語音錄音與摘要裝置品牌 Plaud 發生資料外洩事件，駭客可能存取了用戶的私密錄音、逐字稿與 AI 摘要。",
       "keywords": [
-        "NVIDIA",
-        "伺服器",
-        "供應鏈安全",
-        "走私"
+        "AI 錄音設備",
+        "資安漏洞",
+        "資料外洩",
+        "Edge AI"
+      ],
+      "category": "Edge",
+      "rd_relevance": "High",
+      "impact": "High",
+      "why_it_matters": "突顯了 AI 終端裝置在雲端同步與資料儲存上的資安隱患，對開發具備語音或隱私敏感功能的 Edge AI 產品具有高度警惕作用。",
+      "action_suggestion": "強化團隊在終端硬體產品上的資料加密機制，並評估改採本地端（On-device）運算以降低雲端資安風險。"
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "published_at": "2027-01-01T13:03:00+08:00",
+      "summary": "Google 調高 Pixel 11 系列手機售價，部分高容量與 Pro 機型漲幅高達 350 美元。",
+      "keywords": [
+        "Pixel 11",
+        "硬體定價",
+        "消費電子",
+        "零組件成本"
       ],
       "category": "Hardware",
       "rd_relevance": "Medium",
       "impact": "Medium",
-      "why_it_matters": "突顯高階AI硬體供應鏈因地緣政治與出口管制導致的黑市混亂，反映算力取得的極端風險。",
-      "action_suggestion": "評估供應鏈合規風險，確保硬體採購管道合法透明，防範二手或來路不明的高階運算組件。"
+      "why_it_matters": "反映出高階 AI 手機與先進製程零組件成本持續攀升，終端硬體的毛利與定價策略正面臨結構性壓力。",
+      "action_suggestion": "評估當前硬體設計的BOM成本結構，預先規劃因應零組件漲價的替代方案。"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published_at": "2027-01-01T11:56:00+08:00",
+      "summary": "Anthropic 坦承在過去兩年中，因疏失「非故意」將 Claude 的對話標題與位置資料發送給第三方防詐平台 Sift。",
+      "keywords": [
+        "Anthropic",
+        "隱私保護",
+        "AI 服務",
+        "資料合規"
+      ],
+      "category": "Software",
+      "rd_relevance": "Medium",
+      "impact": "Medium",
+      "why_it_matters": "突顯 API 整合與第三方服務鏈中的隱私漏洞，對於開發整合雲端 AI 服務的嵌入式系統是一大警示。",
+      "action_suggestion": "檢視團隊內部使用的 AI 工具與雲端 API 數據傳輸協定，確保符合嚴格的資料隱私規範。"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published_at": "2026-12-23T17:19:00+08:00",
+      "summary": "2027 年新法規生效，針對前沿 AI 模型透明度、兒童網路安全、演算法內容及能源成本做出更嚴格限制。",
+      "keywords": [
+        "科技法規",
+        "AI 合規",
+        "資安政策",
+        "全球佈局"
+      ],
+      "category": "Other",
+      "rd_relevance": "Medium",
+      "impact": "High",
+      "why_it_matters": "新法規直接影響 AI 終端產品與演算法設計的合規性，不符規範將面臨市場禁入或高額罰款。",
+      "action_suggestion": "法務與研發團隊須共同追蹤目標市場的最新科技法規，將 AI 演算法透明度與資安合規納入產品設計規格書。"
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge",
       "published_at": "2026-12-30T09:28:00+08:00",
-      "summary": "FBI正調查針對Google的網路攻擊，該攻擊導致Gemini AI模型的原始碼遭到駭客竊取。",
+      "summary": "FBI 正式介入調查針對 Google 的網路攻擊事件，駭客成功竊取了 Gemini AI 模型相關的原始碼。",
       "keywords": [
         "Google Gemini",
-        "資安漏洞",
         "原始碼外洩",
-        "AI安全"
-      ],
-      "category": "Software",
-      "rd_relevance": "High",
-      "impact": "High",
-      "why_it_matters": "大型AI模型與核心代碼遭受攻擊外洩，敲響了智慧財產權與軟體供應鏈安全的高級警鐘。",
-      "action_suggestion": "全面檢視團隊內部的AI資產、模型權重及源代碼存取權限，強化資安防護與程式碼加密機制。"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge",
-      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "published_at": "2026-12-28T14:59:00+08:00",
-      "summary": "輝達早期大力扶持的「Neoclouds」新型雲端服務商在2027年面臨融資與市場動盪，恐影響AI算力租賃生態。",
-      "keywords": [
-        "NVIDIA",
-        "Neocloud",
-        "算力成本",
-        "AI基礎設施"
-      ],
-      "category": "Hardware",
-      "rd_relevance": "Medium",
-      "impact": "Medium",
-      "why_it_matters": "雲端AI算力供應商生態系的變動，將直接影響我們進行模型訓練與雲端推理的基礎設施成本與穩定性。",
-      "action_suggestion": "多元化算力供應來源，避免過度依賴單一小型雲端服務商，評估自建地端或混合雲架構的可能性。"
-    },
-    {
-      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
-      "url": "https://hackaday.com/?p=1461484",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "深入剖析樂鑫 ESP32-S3 晶片的 Multi-Die 封裝架構，探討其在成本與高效能無線連網上的優勢。",
-      "keywords": [
-        "ESP32-S3",
-        "Multi-Die",
-        "封裝技術",
-        "MCU"
+        "資安事件",
+        "FBI 調查"
       ],
       "category": "Chip",
       "rd_relevance": "High",
-      "impact": "Medium",
-      "why_it_matters": "提供低成本、高效能邊緣運算與無線連接晶片封裝設計的優秀實務參考，有助於優化IoT硬體架構。",
-      "action_suggestion": "納入硬體研發團隊的技術參考文件，研究 Multi-Die 封裝在邊緣AI晶片設計上的應用潛力。"
+      "impact": "High",
+      "why_it_matters": "顯示頂尖 AI 巨頭的核心智慧財產權與源碼亦遭受高強度攻擊，敲響了企業資安與原始碼防護的警鐘。",
+      "action_suggestion": "全面檢視團隊的程式碼版本控制系統（如 Git 權限）、雲端協作平台及內部資安防護壁壘。"
     },
     {
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "source": "The Verge",
       "published_at": "2026-12-23T17:52:00+08:00",
-      "summary": "SwitchBot推出的第二代彩色電子紙結合AI相框功能，展現了彩色電子紙在智慧家居終端的成熟應用。",
+      "summary": "SwitchBot 推出第二代彩色電子紙藝術框（AI Art Frame），展現了彩色電子紙在智慧家居與 AI 應用上的新突破。",
       "keywords": [
-        "E Ink",
-        "AI 終端",
+        "彩色電子紙",
         "智慧家居",
+        "AI 終端",
         "低功耗顯示"
       ],
       "category": "Edge",
-      "rd_relevance": "Medium",
-      "impact": "Low",
-      "why_it_matters": "展示了AI與新型態低功耗顯示技術（彩色電子紙）結合在智慧物聯網（IoT）終端應用的新可能。",
-      "action_suggestion": "持續關注彩色電子紙技術在低功耗AI終端顯示介面上的應用成熟度。"
-    },
-    {
-      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
-      "url": "https://hackaday.com/?p=1461121",
-      "source": "Hackaday",
-      "published_at": "",
-      "summary": "探討利用 AI 輔助工具（如 Claude）來撰寫驅動與修復程式，讓被廢棄的 IoT 硬體重新發揮作用。",
-      "keywords": [
-        "AI 輔助編程",
-        "嵌入式系統",
-        "韌體開發",
-        "硬體重用"
-      ],
-      "category": "Software",
       "rd_relevance": "High",
       "impact": "Medium",
-      "why_it_matters": "證明了AI大模型在嵌入式韌體逆向工程、舊設備維護與驅動程式編寫上的巨大實用價值。",
-      "action_suggestion": "評估在內部韌體研發與自動化測試中導入 AI 輔助編程工具，以提升研發效率。"
+      "why_it_matters": "展示了低功耗彩色 E Ink 顯示技術結合 AI 生成內容在智慧物聯網（IoT）終端應用的成熟度與市場潛力。",
+      "action_suggestion": "評估低功耗彩色電子紙技術在我們團隊智慧物聯網或穿戴式邊緣裝置介面設計中的導入可行性。"
+    },
+    {
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "url": "https://hackaday.com/?p=1461638",
+      "source": "Hackaday",
+      "published_at": "",
+      "summary": "研究人員開發出 3D 列印、開源的奈米定位器（XYZ nanopositioner），具備奈米級解析度與長工作距離。",
+      "keywords": [
+        "奈米定位",
+        "開源硬體",
+        "3D 列印",
+        "精密機械"
+      ],
+      "category": "Hardware",
+      "rd_relevance": "High",
+      "impact": "Medium",
+      "why_it_matters": "提供了一種低成本、高精度的硬體研發輔助工具，對於需微米或奈米級校準的硬體實驗與測試治具開發極具參考價值。",
+      "action_suggestion": "轉發給硬體實驗室與治具開發團隊，評估是否可應用於高精度光學或晶片封裝測試的自製治具中。"
     }
   ]
 }
